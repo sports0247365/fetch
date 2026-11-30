@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-11-30T08:35:22.637Z"
+    "last_update_time": "2026-11-30T08:40:28.635Z"
   },
   "live_matches": [
     {
@@ -387,66 +387,6 @@
       ]
     },
     {
-      "match_id": 1807746718,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "new-zealand-vs-india-1807746718",
-      "title": "New Zealand vs India",
-      "status": "LIVE",
-      "league": {
-        "league_name": "India tour of New Zealand 2026 - 2nd Test",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "New Zealand",
-        "away_name": "India",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/13/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1795987800,
-        "start_time_local": 1795987800,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "Amazon Server",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "bc9a3702a01b3be164436b8954a2fbbb",
-          "required_referer2": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "server_name": "Fistly Server",
-          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "bc9a3702a01b3be164436b8954a2fbbb",
-          "required_referer2": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "server_name": "Akamai Server",
-          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "bc9a3702a01b3be164436b8954a2fbbb",
-          "required_referer2": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "server_name": "Cloudfront Server 1",
-          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "bc9a3702a01b3be164436b8954a2fbbb",
-          "required_referer2": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "server_name": "Cloudfront Server 2",
-          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "bc9a3702a01b3be164436b8954a2fbbb",
-          "required_referer2": "2416a00c47bd045286c8592295865bd7"
-        }
-      ]
-    },
-    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -464,8 +404,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796027722,
-        "start_time_local": 1796027722,
+        "start_time_timestamp": 1796028028,
+        "start_time_local": 1796028028,
         "countdown_seconds": null
       },
       "streams": [
@@ -503,8 +443,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796027722,
-        "start_time_local": 1796027722,
+        "start_time_timestamp": 1796028028,
+        "start_time_local": 1796028028,
         "countdown_seconds": null
       },
       "streams": [
@@ -542,8 +482,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796027722,
-        "start_time_local": 1796027722,
+        "start_time_timestamp": 1796028028,
+        "start_time_local": 1796028028,
         "countdown_seconds": null
       },
       "streams": [
@@ -564,7 +504,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 151,
+  "total_upcoming_matches": 152,
   "upcoming_matches": [
     {
       "match_id": 1021702180,
@@ -745,6 +685,30 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1807746718,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "new-zealand-vs-india-1807746718",
+      "title": "New Zealand vs India",
+      "status": "NS",
+      "league": {
+        "league_name": "India tour of New Zealand 2026 - 2nd Test",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "New Zealand",
+        "away_name": "India",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/13/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1796076000,
+        "start_time_local": 1796076000,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1526188249,
