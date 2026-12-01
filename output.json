@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-01T19:00:46.908Z"
+    "last_update_time": "2026-12-01T19:05:25.521Z"
   },
   "live_matches": [
     {
@@ -404,8 +404,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796151646,
-        "start_time_local": 1796151646,
+        "start_time_timestamp": 1796151925,
+        "start_time_local": 1796151925,
         "countdown_seconds": null
       },
       "streams": [
@@ -443,8 +443,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796151646,
-        "start_time_local": 1796151646,
+        "start_time_timestamp": 1796151925,
+        "start_time_local": 1796151925,
         "countdown_seconds": null
       },
       "streams": [
@@ -482,8 +482,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796151646,
-        "start_time_local": 1796151646,
+        "start_time_timestamp": 1796151925,
+        "start_time_local": 1796151925,
         "countdown_seconds": null
       },
       "streams": [
@@ -502,69 +502,9 @@
           "required_referer2": null
         }
       ]
-    },
-    {
-      "match_id": 1583659950,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "sharjah-warriorz-vs-gulf-giants-1583659950",
-      "title": "Sharjah Warriorz vs Gulf Giants",
-      "status": "LIVE",
-      "league": {
-        "league_name": "International League T20 2026 - 14th Match",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Sharjah Warriorz",
-        "away_name": "Gulf Giants",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8e7f8a55-9bd6-4d0f-9af6-3282789dabb8/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1796220000,
-        "start_time_local": 1796220000,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "Amazon Server",
-          "play_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "9f58364bbb1f2c14db49f15e689f822e",
-          "required_referer2": "f65989dac8cd65c4c125b777d7a46195"
-        },
-        {
-          "server_name": "Fistly Server",
-          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "9f58364bbb1f2c14db49f15e689f822e",
-          "required_referer2": "f65989dac8cd65c4c125b777d7a46195"
-        },
-        {
-          "server_name": "Akamai Server",
-          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "9f58364bbb1f2c14db49f15e689f822e",
-          "required_referer2": "f65989dac8cd65c4c125b777d7a46195"
-        },
-        {
-          "server_name": "Cloudfront Server 1",
-          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "9f58364bbb1f2c14db49f15e689f822e",
-          "required_referer2": "f65989dac8cd65c4c125b777d7a46195"
-        },
-        {
-          "server_name": "Cloudfront Server 2",
-          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "9f58364bbb1f2c14db49f15e689f822e",
-          "required_referer2": "f65989dac8cd65c4c125b777d7a46195"
-        }
-      ]
     }
   ],
-  "total_upcoming_matches": 167,
+  "total_upcoming_matches": 168,
   "upcoming_matches": [
     {
       "match_id": 1149191522,
@@ -6975,6 +6915,30 @@
       "timing": {
         "start_time_timestamp": 1797078600,
         "start_time_local": 1797078600,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1166208338,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "abu-dhabi-knight-riders-vs-desert-vipers-1166208338",
+      "title": "Abu Dhabi Knight Riders vs Desert Vipers",
+      "status": "NS",
+      "league": {
+        "league_name": "International League T20 2026 - 27th Match",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Abu Dhabi Knight Riders",
+        "away_name": "Desert Vipers",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.55c54b93-a714-4ccc-866a-3f0bf1382c05/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797085800,
+        "start_time_local": 1797085800,
         "countdown_seconds": null
       },
       "streams": []
