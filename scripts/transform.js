@@ -14,6 +14,13 @@ const WILLOW_URL =
 // (baad mein ppv cricket wapas chahiye ho to isay false kar dein)
 const HIDE_PPV_CRICKET = true;
 
+// Source 3: footystreams.pk (website se scrape, sab matches Football mein)
+const FOOTY_BASE_URL = "https://footystreams.pk";
+
+// true = footystreams se football mile to ppv.st ka football hide,
+// footystreams se kuch na mile to ppv.st ka football dikhega
+const HIDE_PPV_FOOTBALL_WHEN_FOOTY = true;
+
 // Willow ka "time" (jaise "Tomorrow 8 AM BDT") BDT yani UTC+6 mein hota hai
 const WILLOW_TZ_OFFSET_HOURS = 6;
 
@@ -61,9 +68,7 @@ const CATEGORY_ALIASES = {
   wrestling: "fight",
 };
 
-
 const KNOWN_GENERIC_SPORTS = Object.keys(SPORT_ID_MAP);
-
 
 const LEAGUE_KEYWORDS = [
   // Cricket
@@ -316,7 +321,6 @@ const MONTH_NAMES = [
 // =================================
 
 async function fetchSourceJson(url, extraHeaders = {}) {
-
   const headers = {
     "User-Agent":
       "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
@@ -418,7 +422,6 @@ function slugify(text, fallbackId) {
   return `${base}-${fallbackId}`;
 }
 
-
 function generateMatchId(key) {
   const hash = crypto
     .createHash("md5")
@@ -444,7 +447,6 @@ function buildTiming(isLive, startAt) {
   };
 }
 
-
 function isLiveMatch(m) {
   if (Number(m.always_live) === 1) return true;
   const now = Math.floor(Date.now() / 1000);
@@ -454,7 +456,6 @@ function isLiveMatch(m) {
   return now >= start && (!end || now < end);
 }
 
-
 function getReferer(iframeUrl) {
   try {
     return new URL(iframeUrl).origin + "/";
@@ -462,7 +463,6 @@ function getReferer(iframeUrl) {
     return null;
   }
 }
-
 
 function buildServer(name, iframeUrl, index) {
   return {
@@ -527,7 +527,6 @@ function transformMatch(m) {
     m.tag,
   );
 
- 
   let home = "";
   let away = "";
   if (/\s(vs|at)\.?\s/i.test(title)) {
@@ -536,7 +535,6 @@ function transformMatch(m) {
     away = (parts[1] || "").trim();
   }
 
- 
   const candidates = [{ name: m.source_tag, iframe: m.iframe }];
   if (Array.isArray(m.substreams)) {
     for (const sub of m.substreams) {
@@ -577,7 +575,6 @@ function transformMatch(m) {
   };
 }
 
-
 function extractMatches(data) {
   const groups = Array.isArray(data)
     ? data
@@ -600,7 +597,6 @@ function extractMatches(data) {
 
 // ================= WILLOW (Source 2) =================
 
-
 function willowReferenceDate(headerInfo) {
   const raw = (headerInfo && headerInfo.LastUpdate) || "";
   const m = String(raw).match(/(\d{1,2})-(\d{1,2})-(\d{4})/);
@@ -615,7 +611,6 @@ function willowReferenceDate(headerInfo) {
     d: bdt.getUTCDate(),
   };
 }
-
 
 function parseWillowTime(str, ref) {
   if (!str) return null;
@@ -650,7 +645,6 @@ function parseWillowTime(str, ref) {
   return Math.floor(ms / 1000);
 }
 
-
 function getWillowLinks(value) {
   let entries = [];
   if (value && typeof value === "object" && !Array.isArray(value)) {
@@ -669,7 +663,6 @@ function getWillowLinks(value) {
     }))
     .filter((e) => /^https?:\/\//i.test(e.url));
 }
-
 
 function splitDrmKey(drmKey) {
   const raw = String(drmKey || "").trim();
@@ -691,7 +684,6 @@ function transformWillowMatch(m, ref) {
   const matchId = generateMatchId(`willow-${m.match_id || fullTitle}`);
   const isLive = isWillowLive(m);
 
-
   const segments = fullTitle.split(/\s+-\s+/);
   const lastPart = segments[segments.length - 1] || "";
   let home = "";
@@ -706,7 +698,6 @@ function transformWillowMatch(m, ref) {
       ? segments.slice(0, -1).join(" - ")
       : fullTitle;
 
- 
   const title = home && away ? `${home} vs ${away}` : fullTitle;
 
   const { first, second } = splitDrmKey(m.drm_key);
@@ -765,7 +756,260 @@ function transformWillow(data) {
 
 // =====================================================
 
-function transformPlaylist(ppvData, willowData) {
+// ================= FOOTYSTREAMS (Source 3) =================
+// footy.py wali Python script ka JavaScript version
+
+// Wahi headers jo Python script bhejti thi
+const FOOTY_HEADERS = {
+  "User-Agent":
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+  Referer: FOOTY_BASE_URL + "/",
+};
+
+// Python mein bhi yahi Referer tha, wahi play ke liye required_referer
+const FOOTY_REFERER = FOOTY_BASE_URL + "/";
+
+async function footyGet(url, timeoutMs) {
+  const res = await fetch(url, {
+    headers: FOOTY_HEADERS,
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+  return res.text();
+}
+
+function footyCleanText(html) {
+  return String(html || "")
+    .replace(/<[^>]+>/g, "")
+    .trim();
+}
+
+function footyAbsolute(url) {
+  if (!url) return url;
+  if (url.startsWith("http")) return url;
+  if (url.startsWith("//")) return "https:" + url;
+  return FOOTY_BASE_URL + (url.startsWith("/") ? "" : "/") + url;
+}
+
+// Watch page se asal player ka embed URL (iframe), warna .m3u8 link
+function footyExtractEmbedUrl(watchHtml) {
+  const iframe = watchHtml.match(/<iframe[^>]*src=["']([^"']+)["']/i);
+  if (iframe) return footyAbsolute(iframe[1]);
+  const m3u8 = watchHtml.match(/["'](https?:\/\/[^"']+\.m3u8[^"']*)["']/i);
+  if (m3u8) return m3u8[1];
+  return null;
+}
+
+// Kai kaam ek saath, magar ek waqt mein zyada se zyada `limit`
+async function mapLimit(items, limit, fn) {
+  const results = new Array(items.length);
+  let next = 0;
+  async function worker() {
+    while (next < items.length) {
+      const i = next++;
+      results[i] = await fn(items[i], i);
+    }
+  }
+  await Promise.all(
+    Array.from({ length: Math.min(limit, items.length) }, worker),
+  );
+  return results;
+}
+
+// Event page ki links table: har row ek source (channel, mobile, quality, ads, language)
+async function footyExtractStreams(eventHtml) {
+  const rows = [
+    ...eventHtml.matchAll(
+      /<tr[^>]*class=["'][^"']*hover:bg-neutral-600[^"']*["'][^>]*>([\s\S]*?)<\/tr>/gi,
+    ),
+  ].map((m) => m[1]);
+
+  const parsed = [];
+  for (const row of rows) {
+    const link = row.match(/<a[^>]*href=["']([^"']+)["']/i);
+    if (!link) continue;
+    const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)]
+      .map((m) => footyCleanText(m[1]))
+      .filter((c) => c && c.toLowerCase() !== "watch");
+    parsed.push({
+      watchUrl: footyAbsolute(link[1]),
+      channel: cells[0] || null,
+      mobile: cells[1] || null,
+      quality: cells[2] || null,
+      ads: cells[3] || null,
+      language: cells[4] || null,
+    });
+  }
+
+  // Har Watch page khol kar embed URL nikalo
+  return mapLimit(parsed, 4, async (st) => {
+    let embedUrl = null;
+    try {
+      embedUrl = footyExtractEmbedUrl(await footyGet(st.watchUrl, 15000));
+    } catch (e) {
+      console.log(`  [footy] Watch page fail: ${st.watchUrl} (${e.message})`);
+    }
+    return { ...st, embedUrl };
+  });
+}
+
+// Homepage -> matches -> event pages -> streams
+async function getFootyMatches() {
+  const homeHtml = await footyGet(FOOTY_BASE_URL + "/", 20000);
+
+  const events = [
+    ...homeHtml.matchAll(
+      /<a[^>]*href=["'](?:https:\/\/footystreams\.pk)?\/events\/([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi,
+    ),
+  ];
+
+  const now = Date.now();
+  const seenSlugs = new Set();
+  const candidates = [];
+
+  for (const [, slug, content] of events) {
+    if (!slug.includes("-vs-")) continue;
+    if (seenSlugs.has(slug)) continue;
+
+    // Sirf live ya agle 24 ghante wale matches (Python jaisa)
+    const startM = content.match(/data-start=["']([^"']+)["']/);
+    const endM = content.match(/data-end=["']([^"']+)["']/);
+    const startMs = startM ? Date.parse(startM[1]) : NaN;
+    const endMs = endM ? Date.parse(endM[1]) : NaN;
+    if (!isNaN(startMs) && !isNaN(endMs)) {
+      if (!(startMs - 24 * 3600 * 1000 <= now && now <= endMs)) continue;
+    }
+
+    const teamBlocks = [
+      ...content.matchAll(
+        /<div[^>]*class=["'][^"']*flex gap-2 items-center[^"']*["'][^>]*>([\s\S]*?)<\/div>/g,
+      ),
+    ].map((m) => m[1]);
+
+    const teams = [];
+    const images = [];
+    for (const block of teamBlocks) {
+      const name = footyCleanText(block);
+      if (name) teams.push(name);
+      const img = block.match(/<img[^>]*src=["']([^"']+)["']/i);
+      if (img) images.push(footyAbsolute(img[1]));
+    }
+    if (teams.length < 2 || images.length < 2) continue;
+
+    seenSlugs.add(slug);
+    candidates.push({
+      slug,
+      home: teams[0],
+      away: teams[1],
+      homeLogo: images[0],
+      awayLogo: images[1],
+      startMs: isNaN(startMs) ? null : startMs,
+      endMs: isNaN(endMs) ? null : endMs,
+      eventUrl: footyAbsolute(`/events/${slug}`),
+    });
+  }
+
+  console.log(
+    `[footy] ${candidates.length} match(es) mile, streams nikal raha hoon...`,
+  );
+
+  return mapLimit(candidates, 3, async (c) => {
+    let streams = [];
+    try {
+      streams = await footyExtractStreams(await footyGet(c.eventUrl, 15000));
+    } catch (e) {
+      console.log(`  [footy] Event page fail: ${c.eventUrl} (${e.message})`);
+    }
+    return { ...c, streams };
+  });
+}
+
+function isFootyLive(c) {
+  if (!c.startMs) return false;
+  const now = Date.now();
+  return now >= c.startMs && (!c.endMs || now <= c.endMs);
+}
+
+function transformFootyMatch(c) {
+  const title = `${c.home} vs ${c.away}`;
+  const matchId = generateMatchId(`footy-${c.slug}`);
+  const isLive = isFootyLive(c);
+
+  // Embed URL wale links hi rakho (duplicate hata kar)
+  const seen = new Set();
+  const usable = c.streams.filter(
+    (st) => st.embedUrl && !seen.has(st.embedUrl) && seen.add(st.embedUrl),
+  );
+
+  // Har channel ke andar SD pehle, HD baad mein (ppv.st jaisa)
+  const channelOrder = new Map();
+  usable.forEach((st) => {
+    const key = String(st.channel || "")
+      .toLowerCase()
+      .trim();
+    if (!channelOrder.has(key)) channelOrder.set(key, channelOrder.size);
+  });
+  const ordered = usable
+    .map((st, i) => ({ st, i }))
+    .sort((a, b) => {
+      const ka = channelOrder.get(
+        String(a.st.channel || "")
+          .toLowerCase()
+          .trim(),
+      );
+      const kb = channelOrder.get(
+        String(b.st.channel || "")
+          .toLowerCase()
+          .trim(),
+      );
+      if (ka !== kb) return ka - kb;
+      const qa = ppvQualityRank(a.st.quality);
+      const qb = ppvQualityRank(b.st.quality);
+      if (qa !== qb) return qa - qb;
+      return a.i - b.i;
+    })
+    .map((x) => x.st);
+
+  const streams = ordered.map((st, i) => {
+    let name = st.channel || `Link ${i + 1}`;
+    if (st.quality) name += ` (${st.quality})`;
+    if (st.language) name += ` - ${st.language}`;
+    return {
+      server_name: name,
+      play_url: st.embedUrl, // <- Watch page ka embed URL
+      is_new_format: true,
+      required_referer: FOOTY_REFERER, // <- Python script wala Referer
+      required_referer2: null,
+    };
+  });
+
+  const startAt = c.startMs ? Math.floor(c.startMs / 1000) : null;
+
+  return {
+    match_id: matchId,
+    sport_name: "Football", // footystreams ke sab matches football mein
+    sport_id: getSportId("football"),
+    slug: slugify(title, matchId),
+    title: title,
+    status: isLive ? "LIVE" : "NS",
+    league: {
+      league_name: "Football",
+      league_logo: "",
+    },
+    venue: "TBA",
+    teams: {
+      home_name: c.home,
+      away_name: c.away,
+      combined_logo: c.homeLogo || DEFAULT_LOGO, // <- team 1 ka logo
+    },
+    timing: buildTiming(isLive, startAt), // <- data-start
+    streams: streams,
+  };
+}
+
+// ===========================================================
+
+function transformPlaylist(ppvData, willowData, footyMatches) {
   const byStart = (a, b) =>
     (a.timing.start_time_timestamp || 0) - (b.timing.start_time_timestamp || 0);
 
@@ -777,15 +1021,37 @@ function transformPlaylist(ppvData, willowData) {
       }))
     : [];
 
-
-  const ppvFiltered = HIDE_PPV_CRICKET
+  let ppvFiltered = HIDE_PPV_CRICKET
     ? ppvAll.filter((x) => x.out.sport_id !== getSportId("cricket"))
     : ppvAll;
+
+  // Source 3 (footystreams) - football
+  const footyAll = (footyMatches || []).map((c) => ({
+    live: isFootyLive(c),
+    out: transformFootyMatch(c),
+  }));
+
+  // footystreams se kam az kam ek chalne wala link mila -> ppv.st ka football hide
+  // kuch na mila -> ppv.st ka football dikhao
+  const footyHasData = footyAll.some((x) => x.out.streams.length > 0);
+  if (HIDE_PPV_FOOTBALL_WHEN_FOOTY && footyHasData) {
+    ppvFiltered = ppvFiltered.filter(
+      (x) => x.out.sport_id !== getSportId("football"),
+    );
+  }
+  console.log(
+    footyHasData
+      ? "[footy] Data mila: football footystreams se, ppv.st ka football hide"
+      : "[footy] Data nahi mila: ppv.st ka football dikhaya ja raha hai",
+  );
 
   // Source 2 (Willow) - cricket
   const willowAll = willowData ? transformWillow(willowData) : [];
 
-  const all = [...ppvFiltered, ...willowAll];
+  // footystreams se link na mile to us ke matches bhi na dikhao (double na hon)
+  const footyUsed = footyHasData ? footyAll : [];
+
+  const all = [...ppvFiltered, ...willowAll, ...footyUsed];
   const liveMatches = all
     .filter((x) => x.live)
     .map((x) => x.out)
@@ -808,13 +1074,14 @@ function transformPlaylist(ppvData, willowData) {
 async function main() {
   try {
     // Dono sources ek saath fetch; ek fail ho to doosre ka data phir bhi aaye
-    console.log("Fetching source JSON (ppv.st + Willow)...");
-    const [ppvResult, willowResult] = await Promise.allSettled([
+    console.log("Fetching sources (ppv.st + Willow + footystreams)...");
+    const [ppvResult, willowResult, footyResult] = await Promise.allSettled([
       fetchSourceJson(SOURCE_URL, {
         Referer: "https://ppv.st/",
         Origin: "https://ppv.st",
       }),
       fetchSourceJson(WILLOW_URL),
+      getFootyMatches(),
     ]);
 
     const ppvData = ppvResult.status === "fulfilled" ? ppvResult.value : null;
@@ -824,12 +1091,17 @@ async function main() {
     if (!ppvData) console.error("ppv.st failed:", ppvResult.reason.message);
     if (!willowData)
       console.error("Willow failed:", willowResult.reason.message);
-    if (!ppvData && !willowData) {
-      throw new Error("Dono sources fail ho gaye, output update nahi hua");
+    const footyMatches =
+      footyResult.status === "fulfilled" ? footyResult.value : null;
+    if (!footyMatches)
+      console.error("footystreams failed:", footyResult.reason.message);
+
+    if (!ppvData && !willowData && !footyMatches) {
+      throw new Error("Saare sources fail ho gaye, output update nahi hua");
     }
 
     console.log("Transforming to app model format...");
-    const transformed = transformPlaylist(ppvData, willowData);
+    const transformed = transformPlaylist(ppvData, willowData, footyMatches);
 
     fs.writeFileSync(
       OUTPUT_PATH,
