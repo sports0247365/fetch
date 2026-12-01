@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-01T18:20:28.260Z"
+    "last_update_time": "2026-12-01T18:25:25.892Z"
   },
   "live_matches": [
     {
@@ -404,8 +404,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796149228,
-        "start_time_local": 1796149228,
+        "start_time_timestamp": 1796149525,
+        "start_time_local": 1796149525,
         "countdown_seconds": null
       },
       "streams": [
@@ -443,8 +443,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796149228,
-        "start_time_local": 1796149228,
+        "start_time_timestamp": 1796149525,
+        "start_time_local": 1796149525,
         "countdown_seconds": null
       },
       "streams": [
@@ -482,8 +482,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796149228,
-        "start_time_local": 1796149228,
+        "start_time_timestamp": 1796149525,
+        "start_time_local": 1796149525,
         "countdown_seconds": null
       },
       "streams": [
@@ -564,7 +564,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 166,
+  "total_upcoming_matches": 167,
   "upcoming_matches": [
     {
       "match_id": 1149191522,
@@ -3888,6 +3888,45 @@
         {
           "server_name": "HD | SkyCast",
           "play_url": "https://taifood-blog.asia/embed/cfb/2026-12-04/ttu-utah/skycast",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1808049609,
+      "sport_name": "American Football",
+      "sport_id": 10,
+      "slug": "san-diego-state-aztecs-at-boise-state-broncos-1808049609",
+      "title": "San Diego State Aztecs at Boise State Broncos",
+      "status": "NS",
+      "league": {
+        "league_name": "CFB Pac-12 Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "San Diego State Aztecs",
+        "away_name": "Boise State Broncos",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/1ec5880baade157cb28df3f340797d7f-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1796432400,
+        "start_time_local": 1796432400,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | CBS",
+          "play_url": "https://taifood-blog.asia/embed/cfb/2026-12-05/sdsu-bois_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | CBS",
+          "play_url": "https://taifood-blog.asia/embed/cfb/2026-12-05/sdsu-bois",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
