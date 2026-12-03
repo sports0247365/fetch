@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-03T02:25:26.786Z"
+    "last_update_time": "2026-12-03T02:30:38.370Z"
   },
   "live_matches": [
     {
@@ -380,45 +380,6 @@
         {
           "server_name": "HD | Fox News",
           "play_url": "https://taifood-blog.asia/embed/fox-news-31730",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1323386670,
-      "sport_name": "Basketball",
-      "sport_id": 2,
-      "slug": "minnesota-golden-gophers-at-michigan-state-spartans-1323386670",
-      "title": "Minnesota Golden Gophers at Michigan State Spartans",
-      "status": "LIVE",
-      "league": {
-        "league_name": "College Basketball",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Minnesota Golden Gophers",
-        "away_name": "Michigan State Spartans",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/2bc70c6c8973b14f6c27ee5454179f48-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1796254200,
-        "start_time_local": 1796254200,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | BTN",
-          "play_url": "https://taifood-blog.asia/embed/cbb/2026-12-02/minn-msu_540p",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | BTN",
-          "play_url": "https://taifood-blog.asia/embed/cbb/2026-12-02/minn-msu",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
@@ -1301,6 +1262,45 @@
       ]
     },
     {
+      "match_id": 1439918169,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "winnipeg-jets-vs-utah-mammoth-1439918169",
+      "title": "Winnipeg Jets vs. Utah Mammoth",
+      "status": "LIVE",
+      "league": {
+        "league_name": "NHL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Winnipeg Jets",
+        "away_name": "Utah Mammoth",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/cda7d44bee4ccb8d0adfdacb3c58cc2b-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1796265000,
+        "start_time_local": 1796265000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Utah 16",
+          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-02/wpg-uta_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Utah 16",
+          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-02/wpg-uta",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -1318,8 +1318,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796264726,
-        "start_time_local": 1796264726,
+        "start_time_timestamp": 1796265038,
+        "start_time_local": 1796265038,
         "countdown_seconds": null
       },
       "streams": [
@@ -1357,8 +1357,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796264726,
-        "start_time_local": 1796264726,
+        "start_time_timestamp": 1796265038,
+        "start_time_local": 1796265038,
         "countdown_seconds": null
       },
       "streams": [
@@ -1396,8 +1396,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796264726,
-        "start_time_local": 1796264726,
+        "start_time_timestamp": 1796265038,
+        "start_time_local": 1796265038,
         "countdown_seconds": null
       },
       "streams": [
@@ -1418,47 +1418,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 111,
+  "total_upcoming_matches": 110,
   "upcoming_matches": [
-    {
-      "match_id": 1439918169,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "winnipeg-jets-vs-utah-mammoth-1439918169",
-      "title": "Winnipeg Jets vs. Utah Mammoth",
-      "status": "NS",
-      "league": {
-        "league_name": "NHL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Winnipeg Jets",
-        "away_name": "Utah Mammoth",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/cda7d44bee4ccb8d0adfdacb3c58cc2b-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1796265000,
-        "start_time_local": 1796265000,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | Utah 16",
-          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-02/wpg-uta_540p",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | Utah 16",
-          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-02/wpg-uta",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        }
-      ]
-    },
     {
       "match_id": 1565610299,
       "sport_name": "Football",
