@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-03T08:00:38.550Z"
+    "last_update_time": "2026-12-03T08:05:25.931Z"
   },
   "live_matches": [
     {
@@ -387,6 +387,66 @@
       ]
     },
     {
+      "match_id": 1713151441,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "perth-scorchers-women-vs-brisbane-heat-women-1713151441",
+      "title": "Perth Scorchers Women vs Brisbane Heat Women",
+      "status": "LIVE",
+      "league": {
+        "league_name": "Womens Big Bash League 2026 - Challenger",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Perth Scorchers Women",
+        "away_name": "Brisbane Heat Women",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b106dfa4-57dd-4cc0-84ce-089bcc76bf93/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1796284200,
+        "start_time_local": 1796284200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "465923850088267c809cd7eed6f7e3f2",
+          "required_referer2": "f6d81cac26c3f60b8da2f8cec8ed41fa"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "465923850088267c809cd7eed6f7e3f2",
+          "required_referer2": "f6d81cac26c3f60b8da2f8cec8ed41fa"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "465923850088267c809cd7eed6f7e3f2",
+          "required_referer2": "f6d81cac26c3f60b8da2f8cec8ed41fa"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "465923850088267c809cd7eed6f7e3f2",
+          "required_referer2": "f6d81cac26c3f60b8da2f8cec8ed41fa"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "465923850088267c809cd7eed6f7e3f2",
+          "required_referer2": "f6d81cac26c3f60b8da2f8cec8ed41fa"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -404,8 +464,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796284838,
-        "start_time_local": 1796284838,
+        "start_time_timestamp": 1796285125,
+        "start_time_local": 1796285125,
         "countdown_seconds": null
       },
       "streams": [
@@ -443,8 +503,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796284838,
-        "start_time_local": 1796284838,
+        "start_time_timestamp": 1796285125,
+        "start_time_local": 1796285125,
         "countdown_seconds": null
       },
       "streams": [
@@ -482,8 +542,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796284838,
-        "start_time_local": 1796284838,
+        "start_time_timestamp": 1796285125,
+        "start_time_local": 1796285125,
         "countdown_seconds": null
       },
       "streams": [
@@ -504,32 +564,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 125,
+  "total_upcoming_matches": 124,
   "upcoming_matches": [
-    {
-      "match_id": 1713151441,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "perth-scorchers-women-vs-brisbane-heat-women-1713151441",
-      "title": "Perth Scorchers Women vs Brisbane Heat Women",
-      "status": "NS",
-      "league": {
-        "league_name": "Womens Big Bash League 2026 - Challenger",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Perth Scorchers Women",
-        "away_name": "Brisbane Heat Women",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b106dfa4-57dd-4cc0-84ce-089bcc76bf93/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1796285400,
-        "start_time_local": 1796285400,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1453585029,
       "sport_name": "Basketball",
