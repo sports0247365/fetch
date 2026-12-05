@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-05T19:00:46.416Z"
+    "last_update_time": "2026-12-05T19:05:26.786Z"
   },
   "live_matches": [
     {
@@ -1031,8 +1031,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796497246,
-        "start_time_local": 1796497246,
+        "start_time_timestamp": 1796497526,
+        "start_time_local": 1796497526,
         "countdown_seconds": null
       },
       "streams": [
@@ -1070,8 +1070,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796497246,
-        "start_time_local": 1796497246,
+        "start_time_timestamp": 1796497526,
+        "start_time_local": 1796497526,
         "countdown_seconds": null
       },
       "streams": [
@@ -1109,8 +1109,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796497246,
-        "start_time_local": 1796497246,
+        "start_time_timestamp": 1796497526,
+        "start_time_local": 1796497526,
         "countdown_seconds": null
       },
       "streams": [
@@ -1129,69 +1129,9 @@
           "required_referer2": null
         }
       ]
-    },
-    {
-      "match_id": 1454801611,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "abu-dhabi-knight-riders-vs-gulf-giants-1454801611",
-      "title": "Abu Dhabi Knight Riders vs Gulf Giants",
-      "status": "LIVE",
-      "league": {
-        "league_name": "International League T20 2026 - 19th Match",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Abu Dhabi Knight Riders",
-        "away_name": "Gulf Giants",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2376076b-277d-4ef9-8ac3-afd1a4634513/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1796565600,
-        "start_time_local": 1796565600,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "Amazon Server",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "dd92bce775a85a38a6b48f79f0f25890",
-          "required_referer2": "4c33db536d4c230a7e8127994ce8561b"
-        },
-        {
-          "server_name": "Fistly Server",
-          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "dd92bce775a85a38a6b48f79f0f25890",
-          "required_referer2": "4c33db536d4c230a7e8127994ce8561b"
-        },
-        {
-          "server_name": "Akamai Server",
-          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "dd92bce775a85a38a6b48f79f0f25890",
-          "required_referer2": "4c33db536d4c230a7e8127994ce8561b"
-        },
-        {
-          "server_name": "Cloudfront Server 1",
-          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "dd92bce775a85a38a6b48f79f0f25890",
-          "required_referer2": "4c33db536d4c230a7e8127994ce8561b"
-        },
-        {
-          "server_name": "Cloudfront Server 2",
-          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "dd92bce775a85a38a6b48f79f0f25890",
-          "required_referer2": "4c33db536d4c230a7e8127994ce8561b"
-        }
-      ]
     }
   ],
-  "total_upcoming_matches": 99,
+  "total_upcoming_matches": 100,
   "upcoming_matches": [
     {
       "match_id": 1098376996,
@@ -4894,6 +4834,30 @@
       "timing": {
         "start_time_timestamp": 1797136200,
         "start_time_local": 1797136200,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1832738731,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "india-women-u19-vs-pakistan-women-u19-1832738731",
+      "title": "India Women U19 vs Pakistan Women U19",
+      "status": "NS",
+      "league": {
+        "league_name": "ACC Women's U19 Asia Cup 2026 - 6th Match",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "India Women U19",
+        "away_name": "Pakistan Women U19",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.14498fdc-69eb-4b68-85c6-84a901393e53/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797152400,
+        "start_time_local": 1797152400,
         "countdown_seconds": null
       },
       "streams": []
