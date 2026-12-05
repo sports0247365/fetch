@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-05T07:35:27.826Z"
+    "last_update_time": "2026-12-05T07:40:31.324Z"
   },
   "live_matches": [
     {
@@ -443,8 +443,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796456127,
-        "start_time_local": 1796456127,
+        "start_time_timestamp": 1796456431,
+        "start_time_local": 1796456431,
         "countdown_seconds": null
       },
       "streams": [
@@ -482,8 +482,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796456127,
-        "start_time_local": 1796456127,
+        "start_time_timestamp": 1796456431,
+        "start_time_local": 1796456431,
         "countdown_seconds": null
       },
       "streams": [
@@ -521,8 +521,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796456127,
-        "start_time_local": 1796456127,
+        "start_time_timestamp": 1796456431,
+        "start_time_local": 1796456431,
         "countdown_seconds": null
       },
       "streams": [
@@ -563,11 +563,47 @@
         "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1921f270-cd9c-469c-a447-c2463d1e2e28/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
       },
       "timing": {
-        "start_time_timestamp": 1796458800,
-        "start_time_local": 1796458800,
+        "start_time_timestamp": 1796456100,
+        "start_time_local": 1796456100,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "ecae1f7bba739b93c481f5fd984d9fb6",
+          "required_referer2": "15e45cfe8446d2f559e7213065dc6fc9"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "ecae1f7bba739b93c481f5fd984d9fb6",
+          "required_referer2": "15e45cfe8446d2f559e7213065dc6fc9"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "ecae1f7bba739b93c481f5fd984d9fb6",
+          "required_referer2": "15e45cfe8446d2f559e7213065dc6fc9"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "ecae1f7bba739b93c481f5fd984d9fb6",
+          "required_referer2": "15e45cfe8446d2f559e7213065dc6fc9"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "ecae1f7bba739b93c481f5fd984d9fb6",
+          "required_referer2": "15e45cfe8446d2f559e7213065dc6fc9"
+        }
+      ]
     },
     {
       "match_id": 1681391159,
