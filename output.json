@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-11T08:35:24.921Z"
+    "last_update_time": "2026-12-11T08:40:27.814Z"
   },
   "live_matches": [
     {
@@ -606,6 +606,66 @@
       ]
     },
     {
+      "match_id": 1683634829,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "india-women-u19-vs-indonesia-women-u19-1683634829",
+      "title": "India Women U19 vs Indonesia Women U19",
+      "status": "LIVE",
+      "league": {
+        "league_name": "ACC Women's U19 Asia Cup 2026 - 2nd Match",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "India Women U19",
+        "away_name": "Indonesia Women U19",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.498c63ed-9b80-43f0-83a5-d343f6d29b27/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1796977800,
+        "start_time_local": 1796977800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "35544d33f4281d660fc6e1ba7fec2dc1",
+          "required_referer2": "e77e078120a78136c0ad34ceb5a3235d"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "35544d33f4281d660fc6e1ba7fec2dc1",
+          "required_referer2": "e77e078120a78136c0ad34ceb5a3235d"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "35544d33f4281d660fc6e1ba7fec2dc1",
+          "required_referer2": "e77e078120a78136c0ad34ceb5a3235d"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "35544d33f4281d660fc6e1ba7fec2dc1",
+          "required_referer2": "e77e078120a78136c0ad34ceb5a3235d"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "35544d33f4281d660fc6e1ba7fec2dc1",
+          "required_referer2": "e77e078120a78136c0ad34ceb5a3235d"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -623,8 +683,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796978124,
-        "start_time_local": 1796978124,
+        "start_time_timestamp": 1796978427,
+        "start_time_local": 1796978427,
         "countdown_seconds": null
       },
       "streams": [
@@ -662,8 +722,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796978124,
-        "start_time_local": 1796978124,
+        "start_time_timestamp": 1796978427,
+        "start_time_local": 1796978427,
         "countdown_seconds": null
       },
       "streams": [
@@ -701,8 +761,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796978124,
-        "start_time_local": 1796978124,
+        "start_time_timestamp": 1796978427,
+        "start_time_local": 1796978427,
         "countdown_seconds": null
       },
       "streams": [
@@ -723,32 +783,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 121,
+  "total_upcoming_matches": 120,
   "upcoming_matches": [
-    {
-      "match_id": 1683634829,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "india-women-u19-vs-indonesia-women-u19-1683634829",
-      "title": "India Women U19 vs Indonesia Women U19",
-      "status": "NS",
-      "league": {
-        "league_name": "ACC Women's U19 Asia Cup 2026 - 2nd Match",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "India Women U19",
-        "away_name": "Indonesia Women U19",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.498c63ed-9b80-43f0-83a5-d343f6d29b27/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1796977800,
-        "start_time_local": 1796977800,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1007216031,
       "sport_name": "Cricket",
