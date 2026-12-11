@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-11T11:30:42.530Z"
+    "last_update_time": "2026-12-11T11:35:31.388Z"
   },
   "live_matches": [
     {
@@ -387,66 +387,6 @@
       ]
     },
     {
-      "match_id": 1136401874,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "australia-vs-new-zealand-1136401874",
-      "title": "Australia vs New Zealand",
-      "status": "LIVE",
-      "league": {
-        "league_name": "New Zealand tour of Australia 2026-27 - 1st Test",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Australia",
-        "away_name": "New Zealand",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/6/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1796954400,
-        "start_time_local": 1796954400,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "Amazon Server",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "c3b159f13e02f418a94b826ab7c1777a",
-          "required_referer2": "713b7e644cfc2cc25debf2d34363c0bb"
-        },
-        {
-          "server_name": "Fistly Server",
-          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "c3b159f13e02f418a94b826ab7c1777a",
-          "required_referer2": "713b7e644cfc2cc25debf2d34363c0bb"
-        },
-        {
-          "server_name": "Akamai Server",
-          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "c3b159f13e02f418a94b826ab7c1777a",
-          "required_referer2": "713b7e644cfc2cc25debf2d34363c0bb"
-        },
-        {
-          "server_name": "Cloudfront Server 1",
-          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "c3b159f13e02f418a94b826ab7c1777a",
-          "required_referer2": "713b7e644cfc2cc25debf2d34363c0bb"
-        },
-        {
-          "server_name": "Cloudfront Server 2",
-          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "c3b159f13e02f418a94b826ab7c1777a",
-          "required_referer2": "713b7e644cfc2cc25debf2d34363c0bb"
-        }
-      ]
-    },
-    {
       "match_id": 1493092639,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -584,8 +524,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796988642,
-        "start_time_local": 1796988642,
+        "start_time_timestamp": 1796988931,
+        "start_time_local": 1796988931,
         "countdown_seconds": null
       },
       "streams": [
@@ -623,8 +563,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796988642,
-        "start_time_local": 1796988642,
+        "start_time_timestamp": 1796988931,
+        "start_time_local": 1796988931,
         "countdown_seconds": null
       },
       "streams": [
@@ -662,8 +602,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1796988642,
-        "start_time_local": 1796988642,
+        "start_time_timestamp": 1796988931,
+        "start_time_local": 1796988931,
         "countdown_seconds": null
       },
       "streams": [
@@ -684,7 +624,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 121,
+  "total_upcoming_matches": 122,
   "upcoming_matches": [
     {
       "match_id": 1007216031,
@@ -1099,6 +1039,30 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1136401874,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "australia-vs-new-zealand-1136401874",
+      "title": "Australia vs New Zealand",
+      "status": "NS",
+      "league": {
+        "league_name": "New Zealand tour of Australia 2026-27 - 1st Test",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Australia",
+        "away_name": "New Zealand",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/6/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797042000,
+        "start_time_local": 1797042000,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1260744572,
