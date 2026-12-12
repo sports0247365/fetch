@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-12T09:50:34.124Z"
+    "last_update_time": "2026-12-12T09:55:25.002Z"
   },
   "live_matches": [
     {
@@ -623,8 +623,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797069034,
-        "start_time_local": 1797069034,
+        "start_time_timestamp": 1797069324,
+        "start_time_local": 1797069324,
         "countdown_seconds": null
       },
       "streams": [
@@ -662,8 +662,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797069034,
-        "start_time_local": 1797069034,
+        "start_time_timestamp": 1797069324,
+        "start_time_local": 1797069324,
         "countdown_seconds": null
       },
       "streams": [
@@ -701,8 +701,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797069034,
-        "start_time_local": 1797069034,
+        "start_time_timestamp": 1797069324,
+        "start_time_local": 1797069324,
         "countdown_seconds": null
       },
       "streams": [
@@ -723,7 +723,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 138,
+  "total_upcoming_matches": 140,
   "upcoming_matches": [
     {
       "match_id": 1795935467,
@@ -857,6 +857,45 @@
         {
           "server_name": "HD | PDC.TV",
           "play_url": "https://taifood-blog.asia/embed/world-darts-championship-d2-aft-33662",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1775916934,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "stoke-city-vs-west-bromwich-albion-1775916934",
+      "title": "Stoke City vs. West Bromwich Albion",
+      "status": "NS",
+      "league": {
+        "league_name": "EFL Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Stoke City",
+        "away_name": "West Bromwich Albion",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/5c6153db04e39695e6fc3c546979ef9f-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797078600,
+        "start_time_local": 1797078600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | EFL Championship",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/stk-wba_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | EFL Championship",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/stk-wba",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
@@ -1145,14 +1184,14 @@
       },
       "streams": [
         {
-          "server_name": "SD | Premier League",
+          "server_name": "SD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/ful-bre_540p",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | Premier League",
+          "server_name": "HD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/ful-bre",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
@@ -1184,14 +1223,14 @@
       },
       "streams": [
         {
-          "server_name": "SD | Premier League",
+          "server_name": "SD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/ips-new_540p",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | Premier League",
+          "server_name": "HD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/ips-new",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
@@ -1223,14 +1262,14 @@
       },
       "streams": [
         {
-          "server_name": "SD | Premier League",
+          "server_name": "SD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/liv-lee_540p",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | Premier League",
+          "server_name": "HD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/liv-lee",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
@@ -1301,14 +1340,14 @@
       },
       "streams": [
         {
-          "server_name": "SD | ESPN",
+          "server_name": "SD | ESPN2",
           "play_url": "https://taifood-blog.asia/embed/eredivisie/2026-12-12/utr-for_540p",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | ESPN",
+          "server_name": "HD | ESPN2",
           "play_url": "https://taifood-blog.asia/embed/eredivisie/2026-12-12/utr-for",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
@@ -1559,14 +1598,14 @@
       },
       "streams": [
         {
-          "server_name": "SD | Bundesliga",
+          "server_name": "SD | Fandango",
           "play_url": "https://taifood-blog.asia/embed/bundesliga/2026-12-12/bmg-sge_540p",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | Bundesliga",
+          "server_name": "HD | Fandango",
           "play_url": "https://taifood-blog.asia/embed/bundesliga/2026-12-12/bmg-sge",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
@@ -1598,14 +1637,14 @@
       },
       "streams": [
         {
-          "server_name": "SD | Premier League",
+          "server_name": "SD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/mci-che_540p",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | Premier League",
+          "server_name": "HD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/mci-che",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
@@ -2479,6 +2518,73 @@
         {
           "server_name": "HD | Away",
           "play_url": "https://taifood-blog.asia/embed/nba/2026-12-12/mil-mem/away",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1295872446,
+      "sport_name": "Combat Sports",
+      "sport_id": 99,
+      "slug": "ufc-335-oliveira-vs-lopes-1295872446",
+      "title": "UFC 335: Oliveira vs Lopes",
+      "status": "NS",
+      "league": {
+        "league_name": "Mixed Martial Arts",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "UFC 335: Oliveira",
+        "away_name": "Lopes",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/eab32ef0996852f9de69bc33963114f1-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797112800,
+        "start_time_local": 1797112800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/ufc-335-oliveira-vs-lopes-33694_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/ufc-335-oliveira-vs-lopes-33695_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/ufc-335-oliveira-vs-lopes-33696_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/ufc-335-oliveira-vs-lopes-33694",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/ufc-335-oliveira-vs-lopes-33695",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/ufc-335-oliveira-vs-lopes-33696",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
