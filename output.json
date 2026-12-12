@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-12T04:05:27.707Z"
+    "last_update_time": "2026-12-12T04:10:27.334Z"
   },
   "live_matches": [
     {
@@ -525,6 +525,66 @@
       ]
     },
     {
+      "match_id": 1693711935,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "united-arab-emirates-women-u19-vs-nepal-women-u19-1693711935",
+      "title": "United Arab Emirates Women U19 vs Nepal Women U19",
+      "status": "LIVE",
+      "league": {
+        "league_name": "ACC Women's U19 Asia Cup 2026 - 3rd Match",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "United Arab Emirates Women U19",
+        "away_name": "Nepal Women U19",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e832bd6b-f077-4532-974e-9eb25ead3568/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797048000,
+        "start_time_local": 1797048000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d558fc98e5c9a9af977c8e2548aeebd9",
+          "required_referer2": "38965d0cf54bef90049023ed6806f9d9"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d558fc98e5c9a9af977c8e2548aeebd9",
+          "required_referer2": "38965d0cf54bef90049023ed6806f9d9"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d558fc98e5c9a9af977c8e2548aeebd9",
+          "required_referer2": "38965d0cf54bef90049023ed6806f9d9"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d558fc98e5c9a9af977c8e2548aeebd9",
+          "required_referer2": "38965d0cf54bef90049023ed6806f9d9"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d558fc98e5c9a9af977c8e2548aeebd9",
+          "required_referer2": "38965d0cf54bef90049023ed6806f9d9"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -542,8 +602,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797048327,
-        "start_time_local": 1797048327,
+        "start_time_timestamp": 1797048627,
+        "start_time_local": 1797048627,
         "countdown_seconds": null
       },
       "streams": [
@@ -581,8 +641,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797048327,
-        "start_time_local": 1797048327,
+        "start_time_timestamp": 1797048627,
+        "start_time_local": 1797048627,
         "countdown_seconds": null
       },
       "streams": [
@@ -620,8 +680,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797048327,
-        "start_time_local": 1797048327,
+        "start_time_timestamp": 1797048627,
+        "start_time_local": 1797048627,
         "countdown_seconds": null
       },
       "streams": [
@@ -642,32 +702,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 116,
+  "total_upcoming_matches": 115,
   "upcoming_matches": [
-    {
-      "match_id": 1693711935,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "united-arab-emirates-women-u19-vs-nepal-women-u19-1693711935",
-      "title": "United Arab Emirates Women U19 vs Nepal Women U19",
-      "status": "NS",
-      "league": {
-        "league_name": "ACC Women's U19 Asia Cup 2026 - 3rd Match",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "United Arab Emirates Women U19",
-        "away_name": "Nepal Women U19",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e832bd6b-f077-4532-974e-9eb25ead3568/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797049800,
-        "start_time_local": 1797049800,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1534180768,
       "sport_name": "Basketball",
