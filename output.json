@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-12T20:55:29.951Z"
+    "last_update_time": "2026-12-12T21:00:41.500Z"
   },
   "live_matches": [
     {
@@ -380,84 +380,6 @@
         {
           "server_name": "HD | Fox News",
           "play_url": "https://taifood-blog.asia/embed/fox-news-31730",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1170200472,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "new-jersey-devils-vs-boston-bruins-1170200472",
-      "title": "New Jersey Devils vs. Boston Bruins",
-      "status": "LIVE",
-      "league": {
-        "league_name": "NHL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "New Jersey Devils",
-        "away_name": "Boston Bruins",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4af54765297affa3268c6849e4556fef-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797098400,
-        "start_time_local": 1797098400,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NESN",
-          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-12/nj-bos_540p",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NESN",
-          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-12/nj-bos",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1309930080,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "montreal-canadiens-vs-columbus-blue-jackets-1309930080",
-      "title": "Montreal Canadiens vs. Columbus Blue Jackets",
-      "status": "LIVE",
-      "league": {
-        "league_name": "NHL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Montreal Canadiens",
-        "away_name": "Columbus Blue Jackets",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/28fdbf1aeb867ad8265000c87f389787-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797098400,
-        "start_time_local": 1797098400,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | CBJNHL",
-          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-12/mtl-cbj_540p",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | CBJNHL",
-          "play_url": "https://taifood-blog.asia/embed/nhl/2026-12-12/mtl-cbj",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
@@ -1128,6 +1050,45 @@
       ]
     },
     {
+      "match_id": 1548978222,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "louisville-cardinals-at-kentucky-wildcats-1548978222",
+      "title": "Louisville Cardinals at Kentucky Wildcats",
+      "status": "LIVE",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Louisville Cardinals",
+        "away_name": "Kentucky Wildcats",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/311b5a941602397266927e462c6f7545-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797109200,
+        "start_time_local": 1797109200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ABC",
+          "play_url": "https://taifood-blog.asia/embed/cbb/2026-12-12/lou-uk_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ABC",
+          "play_url": "https://taifood-blog.asia/embed/cbb/2026-12-12/lou-uk",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -1145,8 +1106,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797108929,
-        "start_time_local": 1797108929,
+        "start_time_timestamp": 1797109241,
+        "start_time_local": 1797109241,
         "countdown_seconds": null
       },
       "streams": [
@@ -1184,8 +1145,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797108929,
-        "start_time_local": 1797108929,
+        "start_time_timestamp": 1797109241,
+        "start_time_local": 1797109241,
         "countdown_seconds": null
       },
       "streams": [
@@ -1223,8 +1184,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797108929,
-        "start_time_local": 1797108929,
+        "start_time_timestamp": 1797109241,
+        "start_time_local": 1797109241,
         "countdown_seconds": null
       },
       "streams": [
@@ -1245,47 +1206,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 103,
+  "total_upcoming_matches": 102,
   "upcoming_matches": [
-    {
-      "match_id": 1548978222,
-      "sport_name": "Basketball",
-      "sport_id": 2,
-      "slug": "louisville-cardinals-at-kentucky-wildcats-1548978222",
-      "title": "Louisville Cardinals at Kentucky Wildcats",
-      "status": "NS",
-      "league": {
-        "league_name": "College Basketball",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Louisville Cardinals",
-        "away_name": "Kentucky Wildcats",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/311b5a941602397266927e462c6f7545-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797109200,
-        "start_time_local": 1797109200,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | ABC",
-          "play_url": "https://taifood-blog.asia/embed/cbb/2026-12-12/lou-uk_540p",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | ABC",
-          "play_url": "https://taifood-blog.asia/embed/cbb/2026-12-12/lou-uk",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        }
-      ]
-    },
     {
       "match_id": 1594321016,
       "sport_name": "Basketball",
