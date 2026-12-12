@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-12T09:55:25.002Z"
+    "last_update_time": "2026-12-12T10:00:40.217Z"
   },
   "live_matches": [
     {
@@ -623,8 +623,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797069324,
-        "start_time_local": 1797069324,
+        "start_time_timestamp": 1797069640,
+        "start_time_local": 1797069640,
         "countdown_seconds": null
       },
       "streams": [
@@ -662,8 +662,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797069324,
-        "start_time_local": 1797069324,
+        "start_time_timestamp": 1797069640,
+        "start_time_local": 1797069640,
         "countdown_seconds": null
       },
       "streams": [
@@ -701,8 +701,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797069324,
-        "start_time_local": 1797069324,
+        "start_time_timestamp": 1797069640,
+        "start_time_local": 1797069640,
         "countdown_seconds": null
       },
       "streams": [
@@ -723,7 +723,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 140,
+  "total_upcoming_matches": 146,
   "upcoming_matches": [
     {
       "match_id": 1795935467,
@@ -887,15 +887,54 @@
       },
       "streams": [
         {
-          "server_name": "SD | EFL Championship",
+          "server_name": "SD | Paramount+",
           "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/stk-wba_540p",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | EFL Championship",
+          "server_name": "HD | Paramount+",
           "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/stk-wba",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1077954796,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "preston-north-end-vs-middlesbrough-1077954796",
+      "title": "Preston North End vs. Middlesbrough",
+      "status": "NS",
+      "league": {
+        "league_name": "EFL Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Preston North End",
+        "away_name": "Middlesbrough",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/3e8a5249363174310157ed7cf20d9d83-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797078600,
+        "start_time_local": 1797078600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/pne-mid_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/pne-mid",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
@@ -1271,6 +1310,201 @@
         {
           "server_name": "HD | Stan Sport",
           "play_url": "https://taifood-blog.asia/embed/pl/2026-12-12/liv-lee",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1218240119,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "charlton-athletic-vs-swansea-city-1218240119",
+      "title": "Charlton Athletic vs. Swansea City",
+      "status": "NS",
+      "league": {
+        "league_name": "EFL Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Charlton Athletic",
+        "away_name": "Swansea City",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/bbcde5d86ebb373796fd60d666a57bcc-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797087600,
+        "start_time_local": 1797087600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/cha-swa_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/cha-swa",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1710137801,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "wolverhampton-wanderers-vs-millwall-1710137801",
+      "title": "Wolverhampton Wanderers vs. Millwall",
+      "status": "NS",
+      "league": {
+        "league_name": "EFL Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Wolverhampton Wanderers",
+        "away_name": "Millwall",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/80fbb08192a4648d12118c408e006a6c-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797087600,
+        "start_time_local": 1797087600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/wol-mil_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/wol-mil",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1532449867,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "west-ham-united-vs-bristol-city-1532449867",
+      "title": "West Ham United vs. Bristol City",
+      "status": "NS",
+      "league": {
+        "league_name": "EFL Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "West Ham United",
+        "away_name": "Bristol City",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/7308911565a6293cb84c5a982c600d6f-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797087600,
+        "start_time_local": 1797087600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/whu-brc_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/whu-brc",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1193194913,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "sheffield-united-vs-burnley-1193194913",
+      "title": "Sheffield United vs. Burnley",
+      "status": "NS",
+      "league": {
+        "league_name": "EFL Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Sheffield United",
+        "away_name": "Burnley",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/d2972a47c059d0f8bfd713d9071eb1ae-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797087600,
+        "start_time_local": 1797087600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/shu-bur_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/shu-bur",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1749521677,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "cardiff-city-vs-southampton-1749521677",
+      "title": "Cardiff City vs. Southampton",
+      "status": "NS",
+      "league": {
+        "league_name": "EFL Championship",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Cardiff City",
+        "away_name": "Southampton",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/a8ac13244c89a2b1f4a0ebad442d5044-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797087600,
+        "start_time_local": 1797087600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/car-sou_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Paramount+",
+          "play_url": "https://taifood-blog.asia/embed/efl-championship/2026-12-12/car-sou",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
