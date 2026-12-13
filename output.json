@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-13T04:35:26.831Z"
+    "last_update_time": "2026-12-13T04:40:31.351Z"
   },
   "live_matches": [
     {
@@ -840,6 +840,66 @@
       ]
     },
     {
+      "match_id": 1724873199,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "indonesia-women-u19-vs-thailand-women-u19-1724873199",
+      "title": "Indonesia Women U19 vs Thailand Women U19",
+      "status": "LIVE",
+      "league": {
+        "league_name": "ACC Women's U19 Asia Cup 2026 - 5th Match",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Indonesia Women U19",
+        "away_name": "Thailand Women U19",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797135300,
+        "start_time_local": 1797135300,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "91dc514239d76de65f22329317fe8107",
+          "required_referer2": "c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "91dc514239d76de65f22329317fe8107",
+          "required_referer2": "c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "91dc514239d76de65f22329317fe8107",
+          "required_referer2": "c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "91dc514239d76de65f22329317fe8107",
+          "required_referer2": "c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "91dc514239d76de65f22329317fe8107",
+          "required_referer2": "c162eb55b9beded4b20f2e4a106dc3c6"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -857,8 +917,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797136526,
-        "start_time_local": 1797136526,
+        "start_time_timestamp": 1797136831,
+        "start_time_local": 1797136831,
         "countdown_seconds": null
       },
       "streams": [
@@ -896,8 +956,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797136526,
-        "start_time_local": 1797136526,
+        "start_time_timestamp": 1797136831,
+        "start_time_local": 1797136831,
         "countdown_seconds": null
       },
       "streams": [
@@ -935,8 +995,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797136526,
-        "start_time_local": 1797136526,
+        "start_time_timestamp": 1797136831,
+        "start_time_local": 1797136831,
         "countdown_seconds": null
       },
       "streams": [
@@ -957,32 +1017,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 75,
+  "total_upcoming_matches": 74,
   "upcoming_matches": [
-    {
-      "match_id": 1724873199,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "indonesia-women-u19-vs-thailand-women-u19-1724873199",
-      "title": "Indonesia Women U19 vs Thailand Women U19",
-      "status": "NS",
-      "league": {
-        "league_name": "ACC Women's U19 Asia Cup 2026 - 5th Match",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Indonesia Women U19",
-        "away_name": "Thailand Women U19",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797136200,
-        "start_time_local": 1797136200,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1666072489,
       "sport_name": "Basketball",
