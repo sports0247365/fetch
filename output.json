@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-13T17:40:28.785Z"
+    "last_update_time": "2026-12-13T17:45:41.008Z"
   },
   "live_matches": [
     {
@@ -507,45 +507,6 @@
       ]
     },
     {
-      "match_id": 1564095495,
-      "sport_name": "Football",
-      "sport_id": 1,
-      "slug": "deportivo-vs-athletic-club-1564095495",
-      "title": "Deportivo vs. Athletic Club",
-      "status": "LIVE",
-      "league": {
-        "league_name": "LaLiga",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Deportivo",
-        "away_name": "Athletic Club",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/ac68c7bfdf57529c2ca55649b85649b5-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797174900,
-        "start_time_local": 1797174900,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | ESPN+",
-          "play_url": "https://taifood-blog.asia/embed/laliga/2026-12-13/dep-ath_540p",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | ESPN+",
-          "play_url": "https://taifood-blog.asia/embed/laliga/2026-12-13/dep-ath",
-          "is_new_format": true,
-          "required_referer": "https://taifood-blog.asia/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
       "match_id": 1663121187,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -896,8 +857,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797183628,
-        "start_time_local": 1797183628,
+        "start_time_timestamp": 1797183941,
+        "start_time_local": 1797183941,
         "countdown_seconds": null
       },
       "streams": [
@@ -935,8 +896,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797183628,
-        "start_time_local": 1797183628,
+        "start_time_timestamp": 1797183941,
+        "start_time_local": 1797183941,
         "countdown_seconds": null
       },
       "streams": [
@@ -974,8 +935,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797183628,
-        "start_time_local": 1797183628,
+        "start_time_timestamp": 1797183941,
+        "start_time_local": 1797183941,
         "countdown_seconds": null
       },
       "streams": [
@@ -996,7 +957,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 67,
+  "total_upcoming_matches": 68,
   "upcoming_matches": [
     {
       "match_id": 1282406793,
@@ -1343,6 +1304,45 @@
         {
           "server_name": "HD | Fox",
           "play_url": "https://taifood-blog.asia/embed/nfl/2026-12-13/tb-bal",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1127584081,
+      "sport_name": "American Football",
+      "sport_id": 10,
+      "slug": "nfl-redzone-1127584081",
+      "title": "NFL RedZone",
+      "status": "NS",
+      "league": {
+        "league_name": "NFL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/d4261a5d4992a5fc45aaa6686bca632e-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797184800,
+        "start_time_local": 1797184800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NFL RedZone",
+          "play_url": "https://taifood-blog.asia/embed/nfl-redzone-33726_540p",
+          "is_new_format": true,
+          "required_referer": "https://taifood-blog.asia/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NFL RedZone",
+          "play_url": "https://taifood-blog.asia/embed/nfl-redzone-33726",
           "is_new_format": true,
           "required_referer": "https://taifood-blog.asia/",
           "required_referer2": null
