@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-16T07:35:22.143Z"
+    "last_update_time": "2026-12-16T07:40:27.992Z"
   },
   "live_matches": [
     {
@@ -507,6 +507,66 @@
       ]
     },
     {
+      "match_id": 1735914279,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "south-africa-women-vs-india-women-1735914279",
+      "title": "South Africa Women vs India Women",
+      "status": "LIVE",
+      "league": {
+        "league_name": "South Africa Women vs. India Women",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "South Africa Women",
+        "away_name": "India Women",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797406200,
+        "start_time_local": 1797406200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8aa1a32d572bc6b01d6c63ec5e6be0e5",
+          "required_referer2": "b65ce3f2a8e1d0c0b888a3f0f1ea6329"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8aa1a32d572bc6b01d6c63ec5e6be0e5",
+          "required_referer2": "b65ce3f2a8e1d0c0b888a3f0f1ea6329"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8aa1a32d572bc6b01d6c63ec5e6be0e5",
+          "required_referer2": "b65ce3f2a8e1d0c0b888a3f0f1ea6329"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8aa1a32d572bc6b01d6c63ec5e6be0e5",
+          "required_referer2": "b65ce3f2a8e1d0c0b888a3f0f1ea6329"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8aa1a32d572bc6b01d6c63ec5e6be0e5",
+          "required_referer2": "b65ce3f2a8e1d0c0b888a3f0f1ea6329"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -524,8 +584,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797406522,
-        "start_time_local": 1797406522,
+        "start_time_timestamp": 1797406827,
+        "start_time_local": 1797406827,
         "countdown_seconds": null
       },
       "streams": [
@@ -563,8 +623,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797406522,
-        "start_time_local": 1797406522,
+        "start_time_timestamp": 1797406827,
+        "start_time_local": 1797406827,
         "countdown_seconds": null
       },
       "streams": [
@@ -602,8 +662,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797406522,
-        "start_time_local": 1797406522,
+        "start_time_timestamp": 1797406827,
+        "start_time_local": 1797406827,
         "countdown_seconds": null
       },
       "streams": [
@@ -624,32 +684,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 145,
+  "total_upcoming_matches": 144,
   "upcoming_matches": [
-    {
-      "match_id": 1735914279,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "south-africa-women-vs-india-women-1735914279",
-      "title": "South Africa Women vs India Women",
-      "status": "NS",
-      "league": {
-        "league_name": "South Africa Women vs. India Women",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "South Africa Women",
-        "away_name": "India Women",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797408000,
-        "start_time_local": 1797408000,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1556615605,
       "sport_name": "Cricket",
