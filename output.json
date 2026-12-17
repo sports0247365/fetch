@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-17T08:00:36.585Z"
+    "last_update_time": "2026-12-17T08:05:21.562Z"
   },
   "live_matches": [
     {
@@ -461,7 +461,7 @@
       "teams": {
         "home_name": "South Africa",
         "away_name": "England",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_.jpeg"
       },
       "timing": {
         "start_time_timestamp": 1797492600,
@@ -507,6 +507,66 @@
       ]
     },
     {
+      "match_id": 1664680651,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "hobart-hurricanes-vs-brisbane-heat-1664680651",
+      "title": "Hobart Hurricanes vs Brisbane Heat",
+      "status": "LIVE",
+      "league": {
+        "league_name": "Big Bash League 2026-27 - 4th Match",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Hobart Hurricanes",
+        "away_name": "Brisbane Heat",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797493500,
+        "start_time_local": 1797493500,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "95f85943eea03f64b65d988d4f0e2db8",
+          "required_referer2": "8937c65e0700dc0b69e9f10e066da092"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "95f85943eea03f64b65d988d4f0e2db8",
+          "required_referer2": "8937c65e0700dc0b69e9f10e066da092"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "95f85943eea03f64b65d988d4f0e2db8",
+          "required_referer2": "8937c65e0700dc0b69e9f10e066da092"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "95f85943eea03f64b65d988d4f0e2db8",
+          "required_referer2": "8937c65e0700dc0b69e9f10e066da092"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "95f85943eea03f64b65d988d4f0e2db8",
+          "required_referer2": "8937c65e0700dc0b69e9f10e066da092"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -524,8 +584,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797494436,
-        "start_time_local": 1797494436,
+        "start_time_timestamp": 1797494721,
+        "start_time_local": 1797494721,
         "countdown_seconds": null
       },
       "streams": [
@@ -563,8 +623,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797494436,
-        "start_time_local": 1797494436,
+        "start_time_timestamp": 1797494721,
+        "start_time_local": 1797494721,
         "countdown_seconds": null
       },
       "streams": [
@@ -602,8 +662,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797494436,
-        "start_time_local": 1797494436,
+        "start_time_timestamp": 1797494721,
+        "start_time_local": 1797494721,
         "countdown_seconds": null
       },
       "streams": [
@@ -624,32 +684,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 143,
+  "total_upcoming_matches": 142,
   "upcoming_matches": [
-    {
-      "match_id": 1664680651,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "hobart-hurricanes-vs-brisbane-heat-1664680651",
-      "title": "Hobart Hurricanes vs Brisbane Heat",
-      "status": "NS",
-      "league": {
-        "league_name": "Big Bash League 2026-27 - 4th Match",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Hobart Hurricanes",
-        "away_name": "Brisbane Heat",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797493500,
-        "start_time_local": 1797493500,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1172206109,
       "sport_name": "Basketball",
