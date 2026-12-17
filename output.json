@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-17T16:35:30.105Z"
+    "last_update_time": "2026-12-17T16:40:31.808Z"
   },
   "live_matches": [
     {
@@ -426,66 +426,6 @@
       ]
     },
     {
-      "match_id": 1470365058,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "south-africa-vs-england-1470365058",
-      "title": "South Africa vs England",
-      "status": "LIVE",
-      "league": {
-        "league_name": "England tour of South Africa 2026-27 - 1st Test",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "South Africa",
-        "away_name": "England",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797492600,
-        "start_time_local": 1797492600,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "Amazon Server",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "3536c872ece65a3a436ad8e9abb25c88",
-          "required_referer2": "758b23919cd1d9f80a04bad83eb11abb"
-        },
-        {
-          "server_name": "Fistly Server",
-          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "3536c872ece65a3a436ad8e9abb25c88",
-          "required_referer2": "758b23919cd1d9f80a04bad83eb11abb"
-        },
-        {
-          "server_name": "Akamai Server",
-          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "3536c872ece65a3a436ad8e9abb25c88",
-          "required_referer2": "758b23919cd1d9f80a04bad83eb11abb"
-        },
-        {
-          "server_name": "Cloudfront Server 1",
-          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "3536c872ece65a3a436ad8e9abb25c88",
-          "required_referer2": "758b23919cd1d9f80a04bad83eb11abb"
-        },
-        {
-          "server_name": "Cloudfront Server 2",
-          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "3536c872ece65a3a436ad8e9abb25c88",
-          "required_referer2": "758b23919cd1d9f80a04bad83eb11abb"
-        }
-      ]
-    },
-    {
       "match_id": 1361957738,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -563,8 +503,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797525330,
-        "start_time_local": 1797525330,
+        "start_time_timestamp": 1797525631,
+        "start_time_local": 1797525631,
         "countdown_seconds": null
       },
       "streams": [
@@ -602,8 +542,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797525330,
-        "start_time_local": 1797525330,
+        "start_time_timestamp": 1797525631,
+        "start_time_local": 1797525631,
         "countdown_seconds": null
       },
       "streams": [
@@ -641,8 +581,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797525330,
-        "start_time_local": 1797525330,
+        "start_time_timestamp": 1797525631,
+        "start_time_local": 1797525631,
         "countdown_seconds": null
       },
       "streams": [
@@ -663,7 +603,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 147,
+  "total_upcoming_matches": 148,
   "upcoming_matches": [
     {
       "match_id": 1761918630,
@@ -2276,6 +2216,30 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1470365058,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "south-africa-vs-england-1470365058",
+      "title": "South Africa vs England",
+      "status": "NS",
+      "league": {
+        "league_name": "England tour of South Africa 2026-27 - 1st Test",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "South Africa",
+        "away_name": "England",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797580800,
+        "start_time_local": 1797580800,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1843637861,
