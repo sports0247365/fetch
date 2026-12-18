@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-18T04:30:35.063Z"
+    "last_update_time": "2026-12-18T04:35:29.012Z"
   },
   "live_matches": [
     {
@@ -642,6 +642,66 @@
       ]
     },
     {
+      "match_id": 1812396928,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "sri-lanka-women-u19-vs-pakistan-women-u19-1812396928",
+      "title": "Sri Lanka Women U19 vs Pakistan Women U19",
+      "status": "LIVE",
+      "league": {
+        "league_name": "ACC Women's U19 Asia Cup 2026 - Semi Final 1",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Sri Lanka Women U19",
+        "away_name": "Pakistan Women U19",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c6063006-8262-4663-837a-1d26f821cf99/3/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797568200,
+        "start_time_local": 1797568200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "cb9a18b0dba2a871afd861b42f03e7f4",
+          "required_referer2": "b4d3623359b55b3d16800490da97d8da"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "cb9a18b0dba2a871afd861b42f03e7f4",
+          "required_referer2": "b4d3623359b55b3d16800490da97d8da"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "cb9a18b0dba2a871afd861b42f03e7f4",
+          "required_referer2": "b4d3623359b55b3d16800490da97d8da"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "cb9a18b0dba2a871afd861b42f03e7f4",
+          "required_referer2": "b4d3623359b55b3d16800490da97d8da"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "cb9a18b0dba2a871afd861b42f03e7f4",
+          "required_referer2": "b4d3623359b55b3d16800490da97d8da"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -659,8 +719,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797568235,
-        "start_time_local": 1797568235,
+        "start_time_timestamp": 1797568529,
+        "start_time_local": 1797568529,
         "countdown_seconds": null
       },
       "streams": [
@@ -698,8 +758,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797568235,
-        "start_time_local": 1797568235,
+        "start_time_timestamp": 1797568529,
+        "start_time_local": 1797568529,
         "countdown_seconds": null
       },
       "streams": [
@@ -737,8 +797,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797568235,
-        "start_time_local": 1797568235,
+        "start_time_timestamp": 1797568529,
+        "start_time_local": 1797568529,
         "countdown_seconds": null
       },
       "streams": [
@@ -759,32 +819,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 109,
+  "total_upcoming_matches": 108,
   "upcoming_matches": [
-    {
-      "match_id": 1812396928,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "sri-lanka-women-u19-vs-pakistan-women-u19-1812396928",
-      "title": "Sri Lanka Women U19 vs Pakistan Women U19",
-      "status": "NS",
-      "league": {
-        "league_name": "ACC Women's U19 Asia Cup 2026 - Semi Final 1",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Sri Lanka Women U19",
-        "away_name": "Pakistan Women U19",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c6063006-8262-4663-837a-1d26f821cf99/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797570000,
-        "start_time_local": 1797570000,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1062531136,
       "sport_name": "Basketball",
