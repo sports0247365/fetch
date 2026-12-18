@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-18T00:35:27.380Z"
+    "last_update_time": "2026-12-18T00:40:27.685Z"
   },
   "live_matches": [
     {
@@ -819,7 +819,7 @@
       "teams": {
         "home_name": "Australia",
         "away_name": "New Zealand",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/6/BOXART-16X9/en-US._UR1920,1080_.jpeg"
       },
       "timing": {
         "start_time_timestamp": 1797552000,
@@ -828,11 +828,39 @@
       },
       "streams": [
         {
-          "server_name": "Original Server",
-          "play_url": "https://a179live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprOD6XBhprJHgXA2Zha2FtYWkCeChmaWQ6MDFhMjg2NzUtMWNjNS03NGU2LWJmMjAtMDZiNjE2YmJjYmUzGQE4oQWhAngzL3V0Z2wzaThiN2wvb3V0L3YxLzQzOWYwMGZlM2FmOTQwYTQ5NjMxMDdiNmJjZTJkZDMyWCAxMKZafIcXFHGdFDJBTuB-9zgGvQLBUWgoYOTcwaKupw/CMH/55605b08d3c54071afdae7d6f9fe0e24/v1/dash/746463508834/willowtvus_live_amzn1_dv_live_csid_46416e87-4200-4ca7-83de-5346407c3cc1_us-east-1_cmh_dash_h264_none_stereo/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd?aws.sessionId=09d50b6f-3ca1-47f8-8af9-1d40081e3bfd",
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
           "is_new_format": true,
-          "required_referer": null,
-          "required_referer2": null
+          "required_referer": "8bb96423f859ec58a97490c7ce1c07fb",
+          "required_referer2": "f8739c4c4f285662a89e54a39d806a94"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8bb96423f859ec58a97490c7ce1c07fb",
+          "required_referer2": "f8739c4c4f285662a89e54a39d806a94"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8bb96423f859ec58a97490c7ce1c07fb",
+          "required_referer2": "f8739c4c4f285662a89e54a39d806a94"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8bb96423f859ec58a97490c7ce1c07fb",
+          "required_referer2": "f8739c4c4f285662a89e54a39d806a94"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "8bb96423f859ec58a97490c7ce1c07fb",
+          "required_referer2": "f8739c4c4f285662a89e54a39d806a94"
         }
       ]
     },
@@ -893,8 +921,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797554127,
-        "start_time_local": 1797554127,
+        "start_time_timestamp": 1797554427,
+        "start_time_local": 1797554427,
         "countdown_seconds": null
       },
       "streams": [
@@ -932,8 +960,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797554127,
-        "start_time_local": 1797554127,
+        "start_time_timestamp": 1797554427,
+        "start_time_local": 1797554427,
         "countdown_seconds": null
       },
       "streams": [
@@ -971,8 +999,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797554127,
-        "start_time_local": 1797554127,
+        "start_time_timestamp": 1797554427,
+        "start_time_local": 1797554427,
         "countdown_seconds": null
       },
       "streams": [
@@ -1228,6 +1256,30 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1812396928,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "sri-lanka-women-u19-vs-pakistan-women-u19-1812396928",
+      "title": "Sri Lanka Women U19 vs Pakistan Women U19",
+      "status": "NS",
+      "league": {
+        "league_name": "ACC Women's U19 Asia Cup 2026 - Semi Final 1",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Sri Lanka Women U19",
+        "away_name": "Pakistan Women U19",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c6063006-8262-4663-837a-1d26f821cf99/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797570000,
+        "start_time_local": 1797570000,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1062531136,
@@ -5084,30 +5136,6 @@
       "timing": {
         "start_time_timestamp": 1798280100,
         "start_time_local": 1798280100,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
-    {
-      "match_id": 1052615590,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "south-africa-women-vs-india-women-1052615590",
-      "title": "South Africa Women vs India Women",
-      "status": "NS",
-      "league": {
-        "league_name": "India Women tour of South Africa 2026 - 1st T20I",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "South Africa Women",
-        "away_name": "India Women",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a2b0461-d222-4ec5-a89b-a3717efc421f/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798300800,
-        "start_time_local": 1798300800,
         "countdown_seconds": null
       },
       "streams": []
