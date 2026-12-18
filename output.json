@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-18T08:05:26.396Z"
+    "last_update_time": "2026-12-18T08:10:29.784Z"
   },
   "live_matches": [
     {
@@ -645,6 +645,66 @@
       ]
     },
     {
+      "match_id": 1843637861,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "melbourne-stars-vs-adelaide-strikers-1843637861",
+      "title": "Melbourne Stars vs Adelaide Strikers",
+      "status": "LIVE",
+      "league": {
+        "league_name": "Big Bash League 2026-27 - 5th Match",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Melbourne Stars",
+        "away_name": "Adelaide Strikers",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.220cb998-b3ed-4281-b99f-ea6bb5d897cb/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1797579900,
+        "start_time_local": 1797579900,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "c8b0d490b13aa90e5f317e74fcdd6c74",
+          "required_referer2": "e570f606b1839bf1e4a746d729114c74"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "c8b0d490b13aa90e5f317e74fcdd6c74",
+          "required_referer2": "e570f606b1839bf1e4a746d729114c74"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "c8b0d490b13aa90e5f317e74fcdd6c74",
+          "required_referer2": "e570f606b1839bf1e4a746d729114c74"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "c8b0d490b13aa90e5f317e74fcdd6c74",
+          "required_referer2": "e570f606b1839bf1e4a746d729114c74"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "c8b0d490b13aa90e5f317e74fcdd6c74",
+          "required_referer2": "e570f606b1839bf1e4a746d729114c74"
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -662,8 +722,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797581126,
-        "start_time_local": 1797581126,
+        "start_time_timestamp": 1797581429,
+        "start_time_local": 1797581429,
         "countdown_seconds": null
       },
       "streams": [
@@ -701,8 +761,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797581126,
-        "start_time_local": 1797581126,
+        "start_time_timestamp": 1797581429,
+        "start_time_local": 1797581429,
         "countdown_seconds": null
       },
       "streams": [
@@ -740,8 +800,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797581126,
-        "start_time_local": 1797581126,
+        "start_time_timestamp": 1797581429,
+        "start_time_local": 1797581429,
         "countdown_seconds": null
       },
       "streams": [
@@ -762,32 +822,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 121,
+  "total_upcoming_matches": 120,
   "upcoming_matches": [
-    {
-      "match_id": 1843637861,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "melbourne-stars-vs-adelaide-strikers-1843637861",
-      "title": "Melbourne Stars vs Adelaide Strikers",
-      "status": "NS",
-      "league": {
-        "league_name": "Big Bash League 2026-27 - 5th Match",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Melbourne Stars",
-        "away_name": "Adelaide Strikers",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.220cb998-b3ed-4281-b99f-ea6bb5d897cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797581700,
-        "start_time_local": 1797581700,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1621939172,
       "sport_name": "Cricket",
