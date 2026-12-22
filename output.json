@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-22T06:25:28.879Z"
+    "last_update_time": "2026-12-22T06:30:35.532Z"
   },
   "live_matches": [
     {
@@ -426,52 +426,38 @@
       ]
     },
     {
-      "match_id": 1700769099,
+      "match_id": 1597384562,
       "sport_name": "Basketball",
       "sport_id": 2,
-      "slug": "denver-nuggets-vs-la-clippers-1700769099",
-      "title": "Denver Nuggets vs. LA Clippers",
+      "slug": "new-zealand-breakers-vs-brisbane-bullets-1597384562",
+      "title": "New Zealand Breakers vs. Brisbane Bullets",
       "status": "LIVE",
       "league": {
-        "league_name": "NBA",
+        "league_name": "NBL",
         "league_logo": ""
       },
       "venue": "TBA",
       "teams": {
-        "home_name": "Denver Nuggets",
-        "away_name": "LA Clippers",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/e17e34175e765c260952b0f0d2c24b11-thumbnail.jpg"
+        "home_name": "New Zealand Breakers",
+        "away_name": "Brisbane Bullets",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/4ceecc6bac4435e7e691f5dcd288cca5-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797910200,
-        "start_time_local": 1797910200,
+        "start_time_timestamp": 1797921000,
+        "start_time_local": 1797921000,
         "countdown_seconds": null
       },
       "streams": [
         {
-          "server_name": "SD | Home",
-          "play_url": "https://streamer.st/embed/nba/2026-12-21/den-lac_540p",
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2026-12-22/nzl-bri_540p",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
         },
         {
-          "server_name": "HD | Home",
-          "play_url": "https://streamer.st/embed/nba/2026-12-21/den-lac",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "SD | Away",
-          "play_url": "https://streamer.st/embed/nba/2026-12-21/den-lac/away_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | Away",
-          "play_url": "https://streamer.st/embed/nba/2026-12-21/den-lac/away",
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2026-12-22/nzl-bri",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -496,8 +482,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797920728,
-        "start_time_local": 1797920728,
+        "start_time_timestamp": 1797921035,
+        "start_time_local": 1797921035,
         "countdown_seconds": null
       },
       "streams": [
@@ -535,8 +521,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797920728,
-        "start_time_local": 1797920728,
+        "start_time_timestamp": 1797921035,
+        "start_time_local": 1797921035,
         "countdown_seconds": null
       },
       "streams": [
@@ -574,8 +560,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797920728,
-        "start_time_local": 1797920728,
+        "start_time_timestamp": 1797921035,
+        "start_time_local": 1797921035,
         "countdown_seconds": null
       },
       "streams": [
@@ -596,47 +582,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 99,
+  "total_upcoming_matches": 98,
   "upcoming_matches": [
-    {
-      "match_id": 1597384562,
-      "sport_name": "Basketball",
-      "sport_id": 2,
-      "slug": "new-zealand-breakers-vs-brisbane-bullets-1597384562",
-      "title": "New Zealand Breakers vs. Brisbane Bullets",
-      "status": "NS",
-      "league": {
-        "league_name": "NBL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "New Zealand Breakers",
-        "away_name": "Brisbane Bullets",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4ceecc6bac4435e7e691f5dcd288cca5-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797921000,
-        "start_time_local": 1797921000,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | ESPN",
-          "play_url": "https://streamer.st/embed/nbl/2026-12-22/nzl-bri_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | ESPN",
-          "play_url": "https://streamer.st/embed/nbl/2026-12-22/nzl-bri",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
     {
       "match_id": 1735103026,
       "sport_name": "Cricket",
