@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-22T19:05:34.690Z"
+    "last_update_time": "2026-12-22T19:10:33.224Z"
   },
   "live_matches": [
     {
@@ -521,8 +521,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797966334,
-        "start_time_local": 1797966334,
+        "start_time_timestamp": 1797966633,
+        "start_time_local": 1797966633,
         "countdown_seconds": null
       },
       "streams": [
@@ -560,8 +560,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797966334,
-        "start_time_local": 1797966334,
+        "start_time_timestamp": 1797966633,
+        "start_time_local": 1797966633,
         "countdown_seconds": null
       },
       "streams": [
@@ -599,8 +599,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1797966334,
-        "start_time_local": 1797966334,
+        "start_time_timestamp": 1797966633,
+        "start_time_local": 1797966633,
         "countdown_seconds": null
       },
       "streams": [
@@ -619,69 +619,9 @@
           "required_referer2": null
         }
       ]
-    },
-    {
-      "match_id": 1543865548,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "south-africa-women-vs-india-women-1543865548",
-      "title": "South Africa Women vs India Women",
-      "status": "LIVE",
-      "league": {
-        "league_name": "South Africa Women vs. India Women",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "South Africa Women",
-        "away_name": "India Women",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.603297bc-d8ae-4730-a543-c12089589c27/3/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798025400,
-        "start_time_local": 1798025400,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "Amazon Server",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "445055d3364cbadf122c7b396c2784ea",
-          "required_referer2": "aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "server_name": "Fistly Server",
-          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "445055d3364cbadf122c7b396c2784ea",
-          "required_referer2": "aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "server_name": "Akamai Server",
-          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "445055d3364cbadf122c7b396c2784ea",
-          "required_referer2": "aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "server_name": "Cloudfront Server 1",
-          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "445055d3364cbadf122c7b396c2784ea",
-          "required_referer2": "aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "server_name": "Cloudfront Server 2",
-          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "445055d3364cbadf122c7b396c2784ea",
-          "required_referer2": "aeda5eb22576b790f5b510785bcd60c5"
-        }
-      ]
     }
   ],
-  "total_upcoming_matches": 96,
+  "total_upcoming_matches": 97,
   "upcoming_matches": [
     {
       "match_id": 1815221433,
@@ -4287,6 +4227,30 @@
       "timing": {
         "start_time_timestamp": 1798644600,
         "start_time_local": 1798644600,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1081338311,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "south-africa-women-vs-india-women-1081338311",
+      "title": "South Africa Women vs India Women",
+      "status": "NS",
+      "league": {
+        "league_name": "India Women tour of South Africa 2026 - 3rd T20I",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "South Africa Women",
+        "away_name": "India Women",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d0e6fd55-363d-4901-b42c-7febafb04da0/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798646400,
+        "start_time_local": 1798646400,
         "countdown_seconds": null
       },
       "streams": []
