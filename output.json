@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-23T04:55:24.660Z"
+    "last_update_time": "2026-12-23T05:00:47.975Z"
   },
   "live_matches": [
     {
@@ -479,45 +479,6 @@
       ]
     },
     {
-      "match_id": 1095370139,
-      "sport_name": "Basketball",
-      "sport_id": 2,
-      "slug": "la-salle-explorers-at-byu-cougars-1095370139",
-      "title": "La Salle Explorers at BYU Cougars",
-      "status": "LIVE",
-      "league": {
-        "league_name": "College Basketball",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "La Salle Explorers",
-        "away_name": "BYU Cougars",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/fe0ff054ff5163ef1306502a55af08a8-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1797991200,
-        "start_time_local": 1797991200,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | ESPN+",
-          "play_url": "https://streamer.st/embed/cbb/2026-12-22/las-byu_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | ESPN+",
-          "play_url": "https://streamer.st/embed/cbb/2026-12-22/las-byu",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
       "match_id": 1788994328,
       "sport_name": "Ice Hockey",
       "sport_id": 4,
@@ -705,8 +666,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798001724,
-        "start_time_local": 1798001724,
+        "start_time_timestamp": 1798002047,
+        "start_time_local": 1798002047,
         "countdown_seconds": null
       },
       "streams": [
@@ -744,8 +705,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798001724,
-        "start_time_local": 1798001724,
+        "start_time_timestamp": 1798002047,
+        "start_time_local": 1798002047,
         "countdown_seconds": null
       },
       "streams": [
@@ -783,8 +744,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798001724,
-        "start_time_local": 1798001724,
+        "start_time_timestamp": 1798002047,
+        "start_time_local": 1798002047,
         "countdown_seconds": null
       },
       "streams": [
@@ -805,7 +766,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 73,
+  "total_upcoming_matches": 74,
   "upcoming_matches": [
     {
       "match_id": 1845186777,
@@ -1762,6 +1723,45 @@
         {
           "server_name": "HD | Away",
           "play_url": "https://streamer.st/embed/nba/2026-12-23/gs-lac/away",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1181352341,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "adelaide-36ers-vs-perth-wildcats-1181352341",
+      "title": "Adelaide 36ers vs. Perth Wildcats",
+      "status": "NS",
+      "league": {
+        "league_name": "NBL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Adelaide 36ers",
+        "away_name": "Perth Wildcats",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/3acd432d7a6819c5ce4ea3af02c557d8-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798099200,
+        "start_time_local": 1798099200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2026-12-24/adl-per_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2026-12-24/adl-per",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
