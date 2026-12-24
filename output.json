@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-24T08:00:43.663Z"
+    "last_update_time": "2026-12-24T08:05:41.739Z"
   },
   "live_matches": [
     {
@@ -387,6 +387,66 @@
       ]
     },
     {
+      "match_id": 1007338645,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "11th-match-melbourne-renegades-vs-hobart-hurricanes-1007338645",
+      "title": "11th Match -Melbourne Renegades vs Hobart Hurricanes",
+      "status": "LIVE",
+      "league": {
+        "league_name": "Big Bash League 2026-27",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "11th Match -Melbourne Renegades",
+        "away_name": "Hobart Hurricanes",
+        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.935fa4ae-1ab2-469a-8238-6b98ddb3c93b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798098300,
+        "start_time_local": 1798098300,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "Amazon Server",
+          "play_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "2717c045e3e42c1b729fdb1cdf7e374d",
+          "required_referer2": "621d1c57998329407ed3579751ff20d6"
+        },
+        {
+          "server_name": "Fistly Server",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "2717c045e3e42c1b729fdb1cdf7e374d",
+          "required_referer2": "621d1c57998329407ed3579751ff20d6"
+        },
+        {
+          "server_name": "Akamai Server",
+          "play_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "2717c045e3e42c1b729fdb1cdf7e374d",
+          "required_referer2": "621d1c57998329407ed3579751ff20d6"
+        },
+        {
+          "server_name": "Cloudfront Server 1",
+          "play_url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "2717c045e3e42c1b729fdb1cdf7e374d",
+          "required_referer2": "621d1c57998329407ed3579751ff20d6"
+        },
+        {
+          "server_name": "Cloudfront Server 2",
+          "play_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "2717c045e3e42c1b729fdb1cdf7e374d",
+          "required_referer2": "621d1c57998329407ed3579751ff20d6"
+        }
+      ]
+    },
+    {
       "match_id": 1181352341,
       "sport_name": "Basketball",
       "sport_id": 2,
@@ -443,8 +503,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798099243,
-        "start_time_local": 1798099243,
+        "start_time_timestamp": 1798099541,
+        "start_time_local": 1798099541,
         "countdown_seconds": null
       },
       "streams": [
@@ -482,8 +542,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798099243,
-        "start_time_local": 1798099243,
+        "start_time_timestamp": 1798099541,
+        "start_time_local": 1798099541,
         "countdown_seconds": null
       },
       "streams": [
@@ -521,8 +581,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798099243,
-        "start_time_local": 1798099243,
+        "start_time_timestamp": 1798099541,
+        "start_time_local": 1798099541,
         "countdown_seconds": null
       },
       "streams": [
@@ -543,32 +603,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 69,
+  "total_upcoming_matches": 68,
   "upcoming_matches": [
-    {
-      "match_id": 1007338645,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "11th-match-melbourne-renegades-vs-hobart-hurricanes-1007338645",
-      "title": "11th Match -Melbourne Renegades vs Hobart Hurricanes",
-      "status": "NS",
-      "league": {
-        "league_name": "Big Bash League 2026-27",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "11th Match -Melbourne Renegades",
-        "away_name": "Hobart Hurricanes",
-        "combined_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.935fa4ae-1ab2-469a-8238-6b98ddb3c93b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798098300,
-        "start_time_local": 1798098300,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1234859104,
       "sport_name": "Cricket",
