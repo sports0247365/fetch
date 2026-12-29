@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-29T19:10:45.573Z"
+    "last_update_time": "2026-12-29T19:20:45.407Z"
   },
   "live_matches": [
     {
@@ -712,8 +712,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798571445,
-        "start_time_local": 1798571445,
+        "start_time_timestamp": 1798572045,
+        "start_time_local": 1798572045,
         "countdown_seconds": null
       },
       "streams": [
@@ -751,8 +751,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798571445,
-        "start_time_local": 1798571445,
+        "start_time_timestamp": 1798572045,
+        "start_time_local": 1798572045,
         "countdown_seconds": null
       },
       "streams": [
@@ -790,8 +790,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798571445,
-        "start_time_local": 1798571445,
+        "start_time_timestamp": 1798572045,
+        "start_time_local": 1798572045,
         "countdown_seconds": null
       },
       "streams": [
@@ -810,17 +810,14 @@
           "required_referer2": null
         }
       ]
-    }
-  ],
-  "total_upcoming_matches": 110,
-  "upcoming_matches": [
+    },
     {
       "match_id": 1571191677,
       "sport_name": "Football",
       "sport_id": 1,
       "slug": "hull-city-vs-leeds-united-1571191677",
       "title": "Hull City vs Leeds United",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Premier League",
         "league_logo": ""
@@ -836,7 +833,22 @@
         "start_time_local": 1798572600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63602/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.50/hls/KGGG.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1257811533,
@@ -844,7 +856,7 @@
       "sport_id": 1,
       "slug": "tottenham-hotspur-vs-brighton-hove-albion-1257811533",
       "title": "Tottenham Hotspur vs Brighton & Hove Albion",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Premier League",
         "league_logo": ""
@@ -860,8 +872,33 @@
         "start_time_local": 1798572600,
         "countdown_seconds": null
       },
-      "streams": []
-    },
+      "streams": [
+        {
+          "server_name": "SKY SPORT MIX FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "fa23a7c0d9c82f0c7b113506e202af8c",
+          "required_referer2": "a883237ef30932b731f71aa59a0805c0"
+        },
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63603/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/KGGGA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 108,
+  "upcoming_matches": [
     {
       "match_id": 1161555022,
       "sport_name": "Football",
