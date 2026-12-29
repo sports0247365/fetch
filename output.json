@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-29T18:20:36.636Z"
+    "last_update_time": "2026-12-29T18:30:40.686Z"
   },
   "live_matches": [
     {
@@ -602,8 +602,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798568436,
-        "start_time_local": 1798568436,
+        "start_time_timestamp": 1798569040,
+        "start_time_local": 1798569040,
         "countdown_seconds": null
       },
       "streams": [
@@ -641,8 +641,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798568436,
-        "start_time_local": 1798568436,
+        "start_time_timestamp": 1798569040,
+        "start_time_local": 1798569040,
         "countdown_seconds": null
       },
       "streams": [
@@ -680,8 +680,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798568436,
-        "start_time_local": 1798568436,
+        "start_time_timestamp": 1798569040,
+        "start_time_local": 1798569040,
         "countdown_seconds": null
       },
       "streams": [
@@ -700,17 +700,14 @@
           "required_referer2": null
         }
       ]
-    }
-  ],
-  "total_upcoming_matches": 113,
-  "upcoming_matches": [
+    },
     {
       "match_id": 1239590912,
       "sport_name": "Football",
       "sport_id": 1,
       "slug": "casa-pia-vs-famalic-o-1239590912",
       "title": "Casa Pia vs Famalicão",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Liga Portugal Betclic",
         "league_logo": ""
@@ -726,8 +723,19 @@
         "start_time_local": 1798569900,
         "countdown_seconds": null
       },
-      "streams": []
-    },
+      "streams": [
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "http://193.47.62.41/hls/FRRRAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 112,
+  "upcoming_matches": [
     {
       "match_id": 1474712979,
       "sport_name": "Basketball",
