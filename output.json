@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-29T10:20:33.185Z"
+    "last_update_time": "2026-12-29T10:31:07.914Z"
   },
   "live_matches": [
     {
@@ -387,52 +387,6 @@
       ]
     },
     {
-      "match_id": 1167659789,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "d3-t20-trophy-1167659789",
-      "title": "D3 T20 Trophy",
-      "status": "LIVE",
-      "league": {
-        "league_name": "D3 T20 Trophy",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "D3 T20",
-        "away_name": "D3 T20",
-        "combined_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MheMFoNtBRqNeqnN9S5I_DgpodvZfeY2rKiSE3HbAiy86HI_ULlE1utu&s=10"
-      },
-      "timing": {
-        "start_time_timestamp": 1798525833,
-        "start_time_local": 1798525833,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "T SPORTS FHD",
-          "play_url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "T SPORTS HD",
-          "play_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "T SPORTS SD",
-          "play_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        }
-      ]
-    },
-    {
       "match_id": 1565061189,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -623,8 +577,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798539633,
-        "start_time_local": 1798539633,
+        "start_time_timestamp": 1798540267,
+        "start_time_local": 1798540267,
         "countdown_seconds": null
       },
       "streams": [
@@ -662,8 +616,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798539633,
-        "start_time_local": 1798539633,
+        "start_time_timestamp": 1798540267,
+        "start_time_local": 1798540267,
         "countdown_seconds": null
       },
       "streams": [
@@ -701,8 +655,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798539633,
-        "start_time_local": 1798539633,
+        "start_time_timestamp": 1798540267,
+        "start_time_local": 1798540267,
         "countdown_seconds": null
       },
       "streams": [
@@ -723,8 +677,32 @@
       ]
     }
   ],
-  "total_upcoming_matches": 112,
+  "total_upcoming_matches": 113,
   "upcoming_matches": [
+    {
+      "match_id": 1167659789,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "d3-t20-trophy-1167659789",
+      "title": "D3 T20 Trophy",
+      "status": "NS",
+      "league": {
+        "league_name": "D3 T20 Trophy",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "D3 T20",
+        "away_name": "D3 T20",
+        "combined_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MheMFoNtBRqNeqnN9S5I_DgpodvZfeY2rKiSE3HbAiy86HI_ULlE1utu&s=10"
+      },
+      "timing": {
+        "start_time_timestamp": 1798545656,
+        "start_time_local": 1798545656,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
     {
       "match_id": 1034269475,
       "sport_name": "Darts",
