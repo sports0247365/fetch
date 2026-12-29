@@ -662,7 +662,10 @@ function transformXoMatch(ev) {
     const url = cleanXoStreamUrl(src.streamURL);
     if (!/^https?:\/\//i.test(url) || seen.has(url)) return;
     seen.add(url);
-    const { first, second } = getXoClearKey(src.clearKeys);
+    // clearKeys na hon to null ki jagah "no"
+    const keys = getXoClearKey(src.clearKeys);
+    const first = keys.first || "no";
+    const second = keys.second || "no";
     streams.push({
       server_name: (src.title || "").trim() || `Server ${i + 1}`, // <- sources[].title
       play_url: url, // <- streamURL ("|" ke baad wala hissa hata kar)
