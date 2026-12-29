@@ -6,16 +6,17 @@ const crypto = require("crypto");
 // Source 1: ppv.st (sab sports)
 const SOURCE_URL = "https://api.ppv.st/api/streams";
 
-// Source 2: Willow events (ye sab matches Cricket category mein jayenge)
-const WILLOW_URL =
-  "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json";
+// Source 2: XO API (is mein saari sports hain, abhi sirf Cricket uthate hain)
+const XO_URL =
+  "https://xo.livexoapp10.workers.dev/api/public/tonight-events?fresh=true";
 
-// true = ppv.st ke cricket matches nahi dikhenge, cricket sirf Willow se aayega
-// (baad mein ppv cricket wapas chahiye ho to isay false kar dein)
+// true = XO se cricket mile to ppv.st ka cricket hide,
+// XO fail ho (ya cricket na de) to ppv.st ka cricket dikhega
 const HIDE_PPV_CRICKET = true;
 
-// Willow ka "time" (jaise "Tomorrow 8 AM BDT") BDT yani UTC+6 mein hota hai
-const WILLOW_TZ_OFFSET_HOURS = 6;
+// XO ke cricket matches ka combined_logo (sirf cricket par)
+const CRICKET_LOGO =
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MheMFoNtBRqNeqnN9S5I_DgpodvZfeY2rKiSE3HbAiy86HI_ULlE1utu&s=10";
 
 const OUTPUT_PATH = path.join(__dirname, "..", "output.json");
 
@@ -298,20 +299,6 @@ const LEAGUE_KEYWORDS = [
   ["Liga 1", "football"],
   ["Campionato Primavera", "football"],
   ["world cup", "football"],
-];
-const MONTH_NAMES = [
-  "jan",
-  "feb",
-  "mar",
-  "apr",
-  "may",
-  "jun",
-  "jul",
-  "aug",
-  "sep",
-  "oct",
-  "nov",
-  "dec",
 ];
 // =================================
 
@@ -598,174 +585,128 @@ function extractMatches(data) {
   return matches;
 }
 
-// ================= WILLOW (Source 2) =================
+// ================= XO API (Source 2) =================
 
-
-function willowReferenceDate(headerInfo) {
-  const raw = (headerInfo && headerInfo.LastUpdate) || "";
-  const m = String(raw).match(/(\d{1,2})-(\d{1,2})-(\d{4})/);
-  if (m) {
-    return { y: +m[3], mo: +m[2] - 1, d: +m[1] };
+// Response mein "live" jaisi lists hoti hain; root ki saari lists se
+// matches nikal lete hain (ek hi match do lists mein ho to ek baar)
+function extractXoEvents(data) {
+  const lists = [];
+  if (Array.isArray(data)) lists.push(data);
+  else if (data && typeof data === "object") {
+    for (const v of Object.values(data)) {
+      if (Array.isArray(v)) lists.push(v);
+      else if (v && typeof v === "object") {
+        for (const w of Object.values(v)) if (Array.isArray(w)) lists.push(w);
+      }
+    }
   }
-  // Fallback: abhi ka waqt, BDT mein
-  const bdt = new Date(Date.now() + WILLOW_TZ_OFFSET_HOURS * 3600 * 1000);
-  return {
-    y: bdt.getUTCFullYear(),
-    mo: bdt.getUTCMonth(),
-    d: bdt.getUTCDate(),
-  };
-}
-
-
-function parseWillowTime(str, ref) {
-  if (!str) return null;
-  const text = String(str).toLowerCase();
-
-  const t = text.match(/(\d{1,2})(?::(\d{2}))?\s*(am|pm)/);
-  if (!t) return null;
-  let hour = parseInt(t[1], 10) % 12;
-  if (t[3] === "pm") hour += 12;
-  const minute = t[2] ? parseInt(t[2], 10) : 0;
-
-  let y = ref.y;
-  let mo = ref.mo;
-  let d = ref.d;
-
-  const md = text.match(
-    /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\b/,
-  );
-  if (md) {
-    mo = MONTH_NAMES.indexOf(md[1]);
-    d = parseInt(md[2], 10);
-    // Saal nahi diya hota: reference se 6 mahine se zyada peeche ho to agla saal
-    const refMs = Date.UTC(ref.y, ref.mo, ref.d);
-    if (refMs - Date.UTC(y, mo, d) > 182 * 24 * 3600 * 1000) y += 1;
-  } else if (/\btomorrow\b/.test(text)) {
-    d += 1; // Date.UTC khud month/year aage kar deta hai
+  const seen = new Set();
+  const events = [];
+  for (const list of lists) {
+    for (const ev of list) {
+      if (!ev || typeof ev !== "object" || !Array.isArray(ev.sources)) continue;
+      const key = String(ev.id || ev.slug || ev.title || "");
+      if (seen.has(key)) continue;
+      seen.add(key);
+      events.push(ev);
+    }
   }
-  // Na din likha ho na date (jaise "7:30 AM BDT" ya "Today ...") = aaj
-
-  const ms =
-    Date.UTC(y, mo, d, hour, minute) - WILLOW_TZ_OFFSET_HOURS * 3600 * 1000;
-  return Math.floor(ms / 1000);
+  return events;
 }
 
+function isXoCricket(ev) {
+  return /cricket/i.test(ev.sport || "");
+}
 
-function getWillowLinks(value) {
-  let entries = [];
-  if (value && typeof value === "object" && !Array.isArray(value)) {
-    entries = Object.entries(value).map(([name, url]) => ({ name, url }));
-  } else if (Array.isArray(value)) {
-    entries = value.map((url) => ({ name: "", url }));
-  } else {
-    entries = String(value || "")
-      .split(/[\s,]+/)
-      .map((url) => ({ name: "", url }));
+function isXoLive(ev) {
+  return /live/i.test(ev.status || "");
+}
+
+// "https://...cenc.mpd|user-agent=Mozilla/5.0..." -> sirf link
+function cleanXoStreamUrl(url) {
+  return String(url || "")
+    .split("|")[0]
+    .trim();
+}
+
+// clearKeys { "kid": "key" } -> kid = required_referer, key = required_referer2
+function getXoClearKey(clearKeys) {
+  if (clearKeys && typeof clearKeys === "object" && !Array.isArray(clearKeys)) {
+    const first = Object.entries(clearKeys)[0];
+    if (first) return { first: first[0] || null, second: first[1] || null };
   }
-  return entries
-    .map((e) => ({
-      name: String(e.name || "").trim(),
-      url: String(e.url || "").trim(),
-    }))
-    .filter((e) => /^https?:\/\//i.test(e.url));
-}
-
-
-function splitDrmKey(drmKey) {
-  const raw = String(drmKey || "").trim();
-  if (!raw) return { first: null, second: null };
-  const i = raw.indexOf(":");
-  if (i === -1) return { first: raw, second: null };
-  return {
-    first: raw.slice(0, i).trim() || null,
-    second: raw.slice(i + 1).trim() || null,
-  };
-}
-
-function isWillowLive(m) {
-  return /live/i.test(m.status || "");
-}
-
-function transformWillowMatch(m, ref) {
-  const fullTitle = (m.title || m.synopsis || "").trim() || "Unknown Match";
-  const matchId = generateMatchId(`willow-${m.match_id || fullTitle}`);
-  const isLive = isWillowLive(m);
-
-
-  const segments = fullTitle.split(/\s+-\s+/);
-  const lastPart = segments[segments.length - 1] || "";
-  let home = "";
-  let away = "";
-  if (/\s(vs|v)\.?\s/i.test(lastPart)) {
-    const parts = lastPart.split(/\s+(?:vs|v)\.?\s+/i);
-    home = (parts[0] || "").trim();
-    away = (parts[1] || "").trim();
+  if (typeof clearKeys === "string" && clearKeys.includes(":")) {
+    const i = clearKeys.indexOf(":");
+    return {
+      first: clearKeys.slice(0, i).trim() || null,
+      second: clearKeys.slice(i + 1).trim() || null,
+    };
   }
-  const leagueName =
-    segments.length > 1 && (home || away)
-      ? segments.slice(0, -1).join(" - ")
-      : fullTitle;
+  return { first: null, second: null };
+}
 
- 
-  const title = home && away ? `${home} vs ${away}` : fullTitle;
+function transformXoMatch(ev) {
+  const home = (ev.homeTeam || (ev.teamA && ev.teamA.name) || "").trim();
+  const away = (ev.awayTeam || (ev.teamB && ev.teamB.name) || "").trim();
+  const title =
+    (ev.title || "").trim() ||
+    (home && away ? `${home} vs ${away}` : "Unknown Match");
+  const matchId = generateMatchId(`xo-${ev.id || ev.slug || title}`);
+  const isLive = isXoLive(ev);
 
-  const { first, second } = splitDrmKey(m.drm_key);
-  const links = getWillowLinks(m.stream_url_alpha);
-  // Amazon wala server sab se pehle, baqi usi order mein jo source mein hai
-  const isAmazon = (l) => /amazon/i.test(l.name);
-  const ordered = [
-    ...links.filter(isAmazon),
-    ...links.filter((l) => !isAmazon(l)),
-  ];
-
-  const seenUrls = new Set();
-  const streams = ordered
-    .filter((l) => !seenUrls.has(l.url) && seenUrls.add(l.url))
-    .map((l, i, arr) => ({
-      server_name: l.name || (arr.length > 1 ? `Willow ${i + 1}` : "Willow"),
-      play_url: l.url, // <- stream_url_alpha ki value
+  // Sources usi order mein jo API mein hain (duplicate link hata kar)
+  const seen = new Set();
+  const streams = [];
+  ev.sources.forEach((src, i) => {
+    if (!src) return;
+    const url = cleanXoStreamUrl(src.streamURL);
+    if (!/^https?:\/\//i.test(url) || seen.has(url)) return;
+    seen.add(url);
+    const { first, second } = getXoClearKey(src.clearKeys);
+    streams.push({
+      server_name: (src.title || "").trim() || `Server ${i + 1}`, // <- sources[].title
+      play_url: url, // <- streamURL ("|" ke baad wala hissa hata kar)
       is_new_format: true,
-      required_referer: first, // <- drm_key colon se pehle
-      required_referer2: second, // <- drm_key colon ke baad
-    }));
+      required_referer: first, // <- clearKeys ki key
+      required_referer2: second, // <- clearKeys ki value
+    });
+  });
+
+  const startMs = Date.parse(ev.startTime || "");
+  const startAt = isNaN(startMs) ? null : Math.floor(startMs / 1000);
 
   return {
     match_id: matchId,
-    sport_name: "Cricket", // Willow ke sab matches cricket mein
+    sport_name: "Cricket",
     sport_id: getSportId("cricket"),
     slug: slugify(title, matchId),
-    title: title, // <- sirf "Team A vs Team B"
+    title: title, // <- title
     status: isLive ? "LIVE" : "NS", // <- status
     league: {
-      league_name: leagueName,
+      league_name: (ev.eventType || "").trim() || "Cricket", // <- eventType
       league_logo: "",
     },
     venue: "TBA",
     teams: {
-      home_name: home || "Unknown",
-      away_name: away || "Unknown",
-      combined_logo: m.cover_image || DEFAULT_LOGO, // <- cover_image
+      home_name: home || "Unknown", // <- homeTeam
+      away_name: away || "Unknown", // <- awayTeam
+      combined_logo: CRICKET_LOGO, // <- sab cricket matches ka ek logo
     },
-    timing: buildTiming(isLive, parseWillowTime(m.time, ref)), // <- time
+    timing: buildTiming(isLive, startAt), // <- startTime
     streams: streams,
   };
 }
 
-function transformWillow(data) {
-  const matches = Array.isArray(data && data.Matches)
-    ? data.Matches
-    : Array.isArray(data)
-      ? data
-      : [];
-  const ref = willowReferenceDate(data && data.HeaderInfo);
-  return matches
-    .filter(Boolean)
-    .map((m) => ({ live: isWillowLive(m), out: transformWillowMatch(m, ref) }));
+// Sirf Cricket wale matches
+function transformXo(data) {
+  return extractXoEvents(data)
+    .filter(isXoCricket)
+    .map((ev) => ({ live: isXoLive(ev), out: transformXoMatch(ev) }));
 }
 
 // =====================================================
 
-function transformPlaylist(ppvData, willowData) {
+function transformPlaylist(ppvData, xoData) {
   const byStart = (a, b) =>
     (a.timing.start_time_timestamp || 0) - (b.timing.start_time_timestamp || 0);
 
@@ -778,14 +719,23 @@ function transformPlaylist(ppvData, willowData) {
     : [];
 
 
-  const ppvFiltered = HIDE_PPV_CRICKET
-    ? ppvAll.filter((x) => x.out.sport_id !== getSportId("cricket"))
-    : ppvAll;
+  // Source 2 (XO) - sirf cricket
+  const xoAll = xoData ? transformXo(xoData) : [];
 
-  // Source 2 (Willow) - cricket
-  const willowAll = willowData ? transformWillow(willowData) : [];
+  // XO se cricket mila -> ppv.st ka cricket hide
+  // XO fail ho gaya ya cricket nahi diya -> ppv.st ka cricket dikhao
+  const xoHasCricket = xoAll.length > 0;
+  const ppvFiltered =
+    HIDE_PPV_CRICKET && xoHasCricket
+      ? ppvAll.filter((x) => x.out.sport_id !== getSportId("cricket"))
+      : ppvAll;
+  console.log(
+    xoHasCricket
+      ? `[xo] ${xoAll.length} cricket match(es): cricket XO se, ppv.st ka cricket hide`
+      : "[xo] Cricket nahi mila: ppv.st ka cricket dikhaya ja raha hai",
+  );
 
-  const all = [...ppvFiltered, ...willowAll];
+  const all = [...ppvFiltered, ...xoAll];
   const liveMatches = all
     .filter((x) => x.live)
     .map((x) => x.out)
@@ -808,28 +758,26 @@ function transformPlaylist(ppvData, willowData) {
 async function main() {
   try {
     // Dono sources ek saath fetch; ek fail ho to doosre ka data phir bhi aaye
-    console.log("Fetching source JSON (ppv.st + Willow)...");
-    const [ppvResult, willowResult] = await Promise.allSettled([
+    console.log("Fetching source JSON (ppv.st + XO)...");
+    const [ppvResult, xoResult] = await Promise.allSettled([
       fetchSourceJson(SOURCE_URL, {
         Referer: "https://ppv.st/",
         Origin: "https://ppv.st",
       }),
-      fetchSourceJson(WILLOW_URL),
+      fetchSourceJson(XO_URL),
     ]);
 
     const ppvData = ppvResult.status === "fulfilled" ? ppvResult.value : null;
-    const willowData =
-      willowResult.status === "fulfilled" ? willowResult.value : null;
+    const xoData = xoResult.status === "fulfilled" ? xoResult.value : null;
 
     if (!ppvData) console.error("ppv.st failed:", ppvResult.reason.message);
-    if (!willowData)
-      console.error("Willow failed:", willowResult.reason.message);
-    if (!ppvData && !willowData) {
+    if (!xoData) console.error("XO failed:", xoResult.reason.message);
+    if (!ppvData && !xoData) {
       throw new Error("Dono sources fail ho gaye, output update nahi hua");
     }
 
     console.log("Transforming to app model format...");
-    const transformed = transformPlaylist(ppvData, willowData);
+    const transformed = transformPlaylist(ppvData, xoData);
 
     fs.writeFileSync(
       OUTPUT_PATH,
