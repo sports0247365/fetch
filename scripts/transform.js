@@ -6,7 +6,7 @@ const crypto = require("crypto");
 // Source 1: ppv.st (sab sports)
 const SOURCE_URL = "https://api.ppv.st/api/streams";
 
-// Source 2: XO API (is mein saari sports hain, abhi sirf Cricket uthate hain)
+// Source 2: XO API (is mein saari sports hain, abhi sirf Cricket aur Football uthate hain)
 const XO_URL =
   "https://xo.livexoapp10.workers.dev/api/public/tonight-events?fresh=true";
 
@@ -14,9 +14,24 @@ const XO_URL =
 // XO fail ho (ya cricket na de) to ppv.st ka cricket dikhega
 const HIDE_PPV_CRICKET = true;
 
+// true = XO se football mile to ppv.st ka football hide,
+// XO fail ho (ya football na de) to ppv.st ka football dikhega
+const HIDE_PPV_FOOTBALL = true;
+
 // XO ke cricket matches ka combined_logo (sirf cricket par)
 const CRICKET_LOGO =
   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MheMFoNtBRqNeqnN9S5I_DgpodvZfeY2rKiSE3HbAiy86HI_ULlE1utu&s=10";
+
+// XO ke football matches ka combined_logo (sirf football par)
+const FOOTBALL_LOGO =
+  "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg";
+
+// XO ki kaunsi sports uthani hain: API ka "sport" naam -> category aur logo
+// (naam pura match hota hai, is liye "American Football" football mein nahi aata)
+const XO_SPORTS = {
+  cricket: { sportName: "Cricket", logo: CRICKET_LOGO },
+  football: { sportName: "Football", logo: FOOTBALL_LOGO },
+};
 
 const OUTPUT_PATH = path.join(__dirname, "..", "output.json");
 
@@ -614,8 +629,10 @@ function extractXoEvents(data) {
   return events;
 }
 
-function isXoCricket(ev) {
-  return /cricket/i.test(ev.sport || "");
+// API ka "sport" ("Cricket", "Football") -> XO_SPORTS wali setting, warna null
+function getXoSport(ev) {
+  const key = String(ev.sport || "").trim().toLowerCase();
+  return XO_SPORTS[key] || null;
 }
 
 function isXoLive(ev) {
@@ -645,7 +662,7 @@ function getXoClearKey(clearKeys) {
   return { first: null, second: null };
 }
 
-function transformXoMatch(ev) {
+function transformXoMatch(ev, sport) {
   const home = (ev.homeTeam || (ev.teamA && ev.teamA.name) || "").trim();
   const away = (ev.awayTeam || (ev.teamB && ev.teamB.name) || "").trim();
   const title =
@@ -680,31 +697,35 @@ function transformXoMatch(ev) {
 
   return {
     match_id: matchId,
-    sport_name: "Cricket",
-    sport_id: getSportId("cricket"),
+    sport_name: sport.sportName, // <- "Cricket" ya "Football"
+    sport_id: getSportId(sport.sportName),
     slug: slugify(title, matchId),
     title: title, // <- title
     status: isLive ? "LIVE" : "NS", // <- status
     league: {
-      league_name: (ev.eventType || "").trim() || "Cricket", // <- eventType
+      league_name: (ev.eventType || "").trim() || sport.sportName, // <- eventType
       league_logo: "",
     },
     venue: "TBA",
     teams: {
       home_name: home || "Unknown", // <- homeTeam
       away_name: away || "Unknown", // <- awayTeam
-      combined_logo: CRICKET_LOGO, // <- sab cricket matches ka ek logo
+      combined_logo: sport.logo, // <- cricket ka apna logo, football ka apna
     },
     timing: buildTiming(isLive, startAt), // <- startTime
     streams: streams,
   };
 }
 
-// Sirf Cricket wale matches
+// Sirf Cricket aur Football wale matches
 function transformXo(data) {
-  return extractXoEvents(data)
-    .filter(isXoCricket)
-    .map((ev) => ({ live: isXoLive(ev), out: transformXoMatch(ev) }));
+  const result = [];
+  for (const ev of extractXoEvents(data)) {
+    const sport = getXoSport(ev);
+    if (!sport) continue;
+    result.push({ live: isXoLive(ev), out: transformXoMatch(ev, sport) });
+  }
+  return result;
 }
 
 // =====================================================
@@ -722,21 +743,27 @@ function transformPlaylist(ppvData, xoData) {
     : [];
 
 
-  // Source 2 (XO) - sirf cricket
+  // Source 2 (XO) - cricket aur football
   const xoAll = xoData ? transformXo(xoData) : [];
 
-  // XO se cricket mila -> ppv.st ka cricket hide
-  // XO fail ho gaya ya cricket nahi diya -> ppv.st ka cricket dikhao
-  const xoHasCricket = xoAll.length > 0;
-  const ppvFiltered =
-    HIDE_PPV_CRICKET && xoHasCricket
-      ? ppvAll.filter((x) => x.out.sport_id !== getSportId("cricket"))
-      : ppvAll;
-  console.log(
-    xoHasCricket
-      ? `[xo] ${xoAll.length} cricket match(es): cricket XO se, ppv.st ka cricket hide`
-      : "[xo] Cricket nahi mila: ppv.st ka cricket dikhaya ja raha hai",
-  );
+  // Har sport ka faisla alag:
+  // XO se us sport ka match mila -> ppv.st ka wo sport hide
+  // XO fail ho gaya ya wo sport nahi diya -> ppv.st ka wo sport dikhao
+  let ppvFiltered = ppvAll;
+  const rules = [
+    { name: "cricket", hide: HIDE_PPV_CRICKET },
+    { name: "football", hide: HIDE_PPV_FOOTBALL },
+  ];
+  for (const rule of rules) {
+    const id = getSportId(rule.name);
+    const count = xoAll.filter((x) => x.out.sport_id === id).length;
+    if (rule.hide && count > 0) {
+      ppvFiltered = ppvFiltered.filter((x) => x.out.sport_id !== id);
+      console.log(`[xo] ${count} ${rule.name} match(es): ${rule.name} XO se, ppv.st ka ${rule.name} hide`);
+    } else {
+      console.log(`[xo] ${rule.name} nahi mila: ppv.st ka ${rule.name} dikhaya ja raha hai`);
+    }
+  }
 
   const all = [...ppvFiltered, ...xoAll];
   const liveMatches = all
