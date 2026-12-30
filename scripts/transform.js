@@ -20,7 +20,7 @@ const HIDE_PPV_FOOTBALL = true;
 
 // XO ke cricket matches ka combined_logo (sirf cricket par)
 const CRICKET_LOGO =
-  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MheMFoNtBRqNeqnN9S5I_DgpodvZfeY2rKiSE3HbAiy86HI_ULlE1utu&s=10";
+  "https://media.istockphoto.com/id/2171292064/vector/triangle-shape-with-cricket-ball-logo-template-cricket-ball-vector-design-illustration.jpg?s=612x612&w=0&k=20&c=PwZQC0n8glR2AkOwEFxyqslYkX7xsFfLSNZeHM2M3cA=";
 
 // XO ke football matches ka combined_logo (sirf football par)
 const FOOTBALL_LOGO =
