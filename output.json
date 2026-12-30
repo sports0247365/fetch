@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-30T20:00:38.907Z"
+    "last_update_time": "2026-12-30T20:10:33.915Z"
   },
   "live_matches": [
     {
@@ -903,8 +903,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798660838,
-        "start_time_local": 1798660838,
+        "start_time_timestamp": 1798661433,
+        "start_time_local": 1798661433,
         "countdown_seconds": null
       },
       "streams": [
@@ -942,8 +942,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798660838,
-        "start_time_local": 1798660838,
+        "start_time_timestamp": 1798661433,
+        "start_time_local": 1798661433,
         "countdown_seconds": null
       },
       "streams": [
@@ -981,8 +981,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798660838,
-        "start_time_local": 1798660838,
+        "start_time_timestamp": 1798661433,
+        "start_time_local": 1798661433,
         "countdown_seconds": null
       },
       "streams": [
@@ -1025,6 +1025,13 @@
         "countdown_seconds": null
       },
       "streams": [
+        {
+          "server_name": "FUBO SPORTS FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "65f9ed4580a4af3c117a339c44cdfe3b",
+          "required_referer2": "3e7d40c4b2ca331fe48bd65acae439d7"
+        },
         {
           "server_name": "FUBO SPORTS ALT",
           "play_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
@@ -1072,7 +1079,14 @@
       },
       "streams": [
         {
-          "server_name": "LiveXo HD",
+          "server_name": "FUBO SPORTS FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "88276cdc89f2c4905d92e2d3d56daa16",
+          "required_referer2": "022ba2a0798a747a746999b0420382eb"
+        },
+        {
+          "server_name": "PEACOCK HD",
           "play_url": "https://chatgpt.hereisman.net/playlist/63702/load-playlist-multi?",
           "is_new_format": true,
           "required_referer": "no",
