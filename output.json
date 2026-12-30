@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-30T18:50:32.150Z"
+    "last_update_time": "2026-12-30T19:00:44.155Z"
   },
   "live_matches": [
     {
@@ -482,150 +482,16 @@
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-30/lou-aub/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-30/lou-aub/skycast",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
         }
       ]
     },
-    {
-      "match_id": 1590866482,
-      "sport_name": "American Football",
-      "sport_id": 10,
-      "slug": "nfl-network-1590866482",
-      "title": "NFL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798656632,
-        "start_time_local": 1798656632,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1617374809,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "nhl-network-1617374809",
-      "title": "NHL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798656632,
-        "start_time_local": 1798656632,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1854660510,
-      "sport_name": "24/7 Streams",
-      "sport_id": 99,
-      "slug": "24-7-south-park-1854660510",
-      "title": "24/7 South Park",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798656632,
-        "start_time_local": 1798656632,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    }
-  ],
-  "total_upcoming_matches": 88,
-  "upcoming_matches": [
     {
       "match_id": 1189857593,
       "sport_name": "Basketball",
       "sport_id": 2,
       "slug": "new-haven-chargers-at-nebraska-cornhuskers-1189857593",
       "title": "New Haven Chargers at Nebraska Cornhuskers",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "College Basketball",
         "league_logo": ""
@@ -664,7 +530,7 @@
       "sport_id": 13,
       "slug": "2026-27-world-championships-day-17-evening-session-1295820404",
       "title": "2026/27 World Championships | Day 17 - Evening Session",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Darts",
         "league_logo": ""
@@ -697,6 +563,126 @@
         }
       ]
     },
+    {
+      "match_id": 1590866482,
+      "sport_name": "American Football",
+      "sport_id": 10,
+      "slug": "nfl-network-1590866482",
+      "title": "NFL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798657244,
+        "start_time_local": 1798657244,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1617374809,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "nhl-network-1617374809",
+      "title": "NHL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798657244,
+        "start_time_local": 1798657244,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1854660510,
+      "sport_name": "24/7 Streams",
+      "sport_id": 99,
+      "slug": "24-7-south-park-1854660510",
+      "title": "24/7 South Park",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798657244,
+        "start_time_local": 1798657244,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 86,
+  "upcoming_matches": [
     {
       "match_id": 1834396589,
       "sport_name": "Football",
@@ -898,20 +884,6 @@
         {
           "server_name": "HD | ESPN",
           "play_url": "https://streamer.st/embed/cfb/2026-12-30/psu-uk",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-30/psu-uk/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-30/psu-uk/skycast",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -1884,20 +1856,6 @@
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-31/fla-neb/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-31/fla-neb/skycast",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
         }
       ]
     },
@@ -2212,20 +2170,6 @@
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-31/usc-miss/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-31/usc-miss/skycast",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
         }
       ]
     },
@@ -2432,20 +2376,6 @@
         {
           "server_name": "HD | ESPN",
           "play_url": "https://streamer.st/embed/cfb/2026-12-31/bay-miz",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-31/bay-miz/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2026-12-31/bay-miz/skycast",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -2928,20 +2858,6 @@
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-01/byu-uga/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-01/byu-uga/skycast",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
         }
       ]
     },
@@ -2978,20 +2894,6 @@
         {
           "server_name": "HD | ESPN",
           "play_url": "https://streamer.st/embed/cfb/2027-01-01/tex-wake",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-01/tex-wake/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-01/tex-wake/skycast",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -3073,20 +2975,6 @@
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-02/ou-wis/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-02/ou-wis/skycast",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
         }
       ]
     },
@@ -3162,20 +3050,6 @@
         {
           "server_name": "HD | ABC",
           "play_url": "https://streamer.st/embed/cfb/2027-01-02/mem-lt",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-02/mem-lt/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-02/mem-lt/skycast",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -3293,20 +3167,6 @@
         {
           "server_name": "HD | ABC",
           "play_url": "https://streamer.st/embed/cfb/2027-01-02/isu-lsu",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "SD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-02/isu-lsu/skycast_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | SkyCast",
-          "play_url": "https://streamer.st/embed/cfb/2027-01-02/isu-lsu/skycast",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
