@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-30T00:50:34.276Z"
+    "last_update_time": "2026-12-30T01:00:45.840Z"
   },
   "live_matches": [
     {
@@ -1024,132 +1024,12 @@
       ]
     },
     {
-      "match_id": 1590866482,
-      "sport_name": "American Football",
-      "sport_id": 10,
-      "slug": "nfl-network-1590866482",
-      "title": "NFL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798591834,
-        "start_time_local": 1798591834,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1617374809,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "nhl-network-1617374809",
-      "title": "NHL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798591834,
-        "start_time_local": 1798591834,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1854660510,
-      "sport_name": "24/7 Streams",
-      "sport_id": 99,
-      "slug": "24-7-south-park-1854660510",
-      "title": "24/7 South Park",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798591834,
-        "start_time_local": 1798591834,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    }
-  ],
-  "total_upcoming_matches": 86,
-  "upcoming_matches": [
-    {
       "match_id": 1875354511,
       "sport_name": "Basketball",
       "sport_id": 2,
       "slug": "miami-heat-vs-dallas-mavericks-1875354511",
       "title": "Miami Heat vs. Dallas Mavericks",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "NBA",
         "league_logo": ""
@@ -1188,7 +1068,7 @@
       "sport_id": 2,
       "slug": "san-antonio-spurs-vs-memphis-grizzlies-1136919885",
       "title": "San Antonio Spurs vs. Memphis Grizzlies",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "NBA",
         "league_logo": ""
@@ -1241,7 +1121,7 @@
       "sport_id": 2,
       "slug": "milwaukee-bucks-vs-oklahoma-city-thunder-1830351230",
       "title": "Milwaukee Bucks vs. Oklahoma City Thunder",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "NBA",
         "league_logo": ""
@@ -1294,7 +1174,7 @@
       "sport_id": 2,
       "slug": "east-texas-a-m-lions-at-texas-longhorns-1061684806",
       "title": "East Texas A&M Lions at Texas Longhorns",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "College Basketball",
         "league_logo": ""
@@ -1333,7 +1213,7 @@
       "sport_id": 2,
       "slug": "pennsylvania-quakers-at-michigan-state-spartans-1772771634",
       "title": "Pennsylvania Quakers at Michigan State Spartans",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "College Basketball",
         "league_logo": ""
@@ -1372,7 +1252,7 @@
       "sport_id": 2,
       "slug": "alcorn-state-braves-at-vanderbilt-commodores-1019529262",
       "title": "Alcorn State Braves at Vanderbilt Commodores",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "College Basketball",
         "league_logo": ""
@@ -1411,7 +1291,7 @@
       "sport_id": 2,
       "slug": "lsu-new-orleans-privateers-at-kansas-jayhawks-1634651578",
       "title": "LSU New Orleans Privateers at Kansas Jayhawks",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "College Basketball",
         "league_logo": ""
@@ -1450,7 +1330,7 @@
       "sport_id": 2,
       "slug": "nc-state-wolfpack-at-miami-hurricanes-1852135854",
       "title": "NC State Wolfpack at Miami Hurricanes",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "College Basketball",
         "league_logo": ""
@@ -1489,7 +1369,7 @@
       "sport_id": 2,
       "slug": "prairie-view-a-m-panthers-at-texas-a-m-aggies-1165355824",
       "title": "Prairie View A&M Panthers at Texas A&M Aggies",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "College Basketball",
         "league_logo": ""
@@ -1528,7 +1408,7 @@
       "sport_id": 4,
       "slug": "vegas-golden-knights-vs-chicago-blackhawks-1617534374",
       "title": "Vegas Golden Knights vs. Chicago Blackhawks",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "NHL",
         "league_logo": ""
@@ -1567,7 +1447,7 @@
       "sport_id": 4,
       "slug": "san-jose-sharks-vs-calgary-flames-1162406985",
       "title": "San Jose Sharks vs. Calgary Flames",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "NHL",
         "league_logo": ""
@@ -1606,7 +1486,7 @@
       "sport_id": 18,
       "slug": "wwe-nxt-1351778432",
       "title": "WWE NXT",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Wrestling",
         "league_logo": ""
@@ -1639,6 +1519,126 @@
         }
       ]
     },
+    {
+      "match_id": 1590866482,
+      "sport_name": "American Football",
+      "sport_id": 10,
+      "slug": "nfl-network-1590866482",
+      "title": "NFL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798592445,
+        "start_time_local": 1798592445,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1617374809,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "nhl-network-1617374809",
+      "title": "NHL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798592445,
+        "start_time_local": 1798592445,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1854660510,
+      "sport_name": "24/7 Streams",
+      "sport_id": 99,
+      "slug": "24-7-south-park-1854660510",
+      "title": "24/7 South Park",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798592445,
+        "start_time_local": 1798592445,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 74,
+  "upcoming_matches": [
     {
       "match_id": 1374638189,
       "sport_name": "Ice Hockey",
