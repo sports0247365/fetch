@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-31T14:50:25.863Z"
+    "last_update_time": "2026-12-31T15:00:46.287Z"
   },
   "live_matches": [
     {
@@ -387,45 +387,6 @@
       ]
     },
     {
-      "match_id": 1081724103,
-      "sport_name": "MMA",
-      "sport_id": 14,
-      "slug": "super-rizin-6-nagoya-s-year-end-underdog-festival-1081724103",
-      "title": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
-      "status": "LIVE",
-      "league": {
-        "league_name": "MMA",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4154aeee74da25f3ebf49bf934309a7d-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798689600,
-        "start_time_local": 1798689600,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | RIZIN.TV",
-          "play_url": "https://streamer.st/embed/super-rizin6-nagoyas-year-end-underdog-festival-34483_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | RIZIN.TV",
-          "play_url": "https://streamer.st/embed/super-rizin6-nagoyas-year-end-underdog-festival-34483",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
       "match_id": 1167659789,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -514,8 +475,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798728625,
-        "start_time_local": 1798728625,
+        "start_time_timestamp": 1798729246,
+        "start_time_local": 1798729246,
         "countdown_seconds": null
       },
       "streams": [
@@ -553,8 +514,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798728625,
-        "start_time_local": 1798728625,
+        "start_time_timestamp": 1798729246,
+        "start_time_local": 1798729246,
         "countdown_seconds": null
       },
       "streams": [
@@ -592,8 +553,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798728625,
-        "start_time_local": 1798728625,
+        "start_time_timestamp": 1798729246,
+        "start_time_local": 1798729246,
         "countdown_seconds": null
       },
       "streams": [
@@ -612,17 +573,14 @@
           "required_referer2": null
         }
       ]
-    }
-  ],
-  "total_upcoming_matches": 112,
-  "upcoming_matches": [
+    },
     {
       "match_id": 1274624416,
       "sport_name": "Football",
       "sport_id": 1,
       "slug": "al-kholood-vs-al-hazem-1274624416",
       "title": "Al-Kholood vs Al-Hazem",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Saudi Pro League",
         "league_logo": ""
@@ -638,8 +596,19 @@
         "start_time_local": 1798729800,
         "countdown_seconds": null
       },
-      "streams": []
-    },
+      "streams": [
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 118,
+  "upcoming_matches": [
     {
       "match_id": 1651924791,
       "sport_name": "American Football",
@@ -750,6 +719,45 @@
         {
           "server_name": "HD | Away",
           "play_url": "https://streamer.st/embed/nba/2026-12-31/sa-cha/away",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1384360742,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "latvia-vs-switzerland-1384360742",
+      "title": "Latvia vs. Switzerland",
+      "status": "NS",
+      "league": {
+        "league_name": "IIHF World Juniors",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Latvia",
+        "away_name": "Switzerland",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/fa9a5f93575ebbd73758365a9720fdcb-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798740000,
+        "start_time_local": 1798740000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | TSN",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/lat-sui_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | TSN",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/lat-sui",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -1150,6 +1158,45 @@
       ]
     },
     {
+      "match_id": 1564035817,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "finland-vs-slovakia-1564035817",
+      "title": "Finland vs. Slovakia",
+      "status": "NS",
+      "league": {
+        "league_name": "IIHF World Juniors",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Finland",
+        "away_name": "Slovakia",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798749000,
+        "start_time_local": 1798749000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | TSN",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/fin-svk_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | TSN",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/fin-svk",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1046866150,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -1313,6 +1360,45 @@
         {
           "server_name": "HD | TNT",
           "play_url": "https://streamer.st/embed/nhl/2026-12-31/col-uta",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1174628223,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "czechia-vs-canada-1174628223",
+      "title": "Czechia vs. Canada",
+      "status": "NS",
+      "league": {
+        "league_name": "IIHF World Juniors",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Czechia",
+        "away_name": "Canada",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798758000,
+        "start_time_local": 1798758000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | IIHF World Juniors",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/cze-can_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | IIHF World Juniors",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/cze-can",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -1643,6 +1729,45 @@
         "countdown_seconds": null
       },
       "streams": []
+    },
+    {
+      "match_id": 1224650458,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "united-states-vs-sweden-1224650458",
+      "title": "United States vs. Sweden",
+      "status": "NS",
+      "league": {
+        "league_name": "IIHF World Juniors",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "United States",
+        "away_name": "Sweden",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798767000,
+        "start_time_local": 1798767000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | IIHF World Juniors",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/usa-swe_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | IIHF World Juniors",
+          "play_url": "https://streamer.st/embed/iihf-world-juniors/2026-12-31/usa-swe",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
     },
     {
       "match_id": 1068609522,
@@ -2827,6 +2952,84 @@
       ]
     },
     {
+      "match_id": 1238750595,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "illawarra-hawks-vs-cairns-taipans-1238750595",
+      "title": "Illawarra Hawks vs. Cairns Taipans",
+      "status": "NS",
+      "league": {
+        "league_name": "NBL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Illawarra Hawks",
+        "away_name": "Cairns Taipans",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798871400,
+        "start_time_local": 1798871400,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2027-01-02/hwk-cns_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2027-01-02/hwk-cns",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1499047044,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "adelaide-36ers-vs-south-east-melbourne-phoenix-1499047044",
+      "title": "Adelaide 36ers vs. South East Melbourne Phoenix",
+      "status": "NS",
+      "league": {
+        "league_name": "NBL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Adelaide 36ers",
+        "away_name": "South East Melbourne Phoenix",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798878600,
+        "start_time_local": 1798878600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2027-01-02/adl-pnx_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2027-01-02/adl-pnx",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1809497434,
       "sport_name": "Football",
       "sport_id": 1,
@@ -3756,6 +3959,45 @@
         {
           "server_name": "HD | TNT",
           "play_url": "https://streamer.st/embed/aew/2027-01-02",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1648067587,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "new-zealand-breakers-vs-perth-wildcats-1648067587",
+      "title": "New Zealand Breakers vs. Perth Wildcats",
+      "status": "NS",
+      "league": {
+        "league_name": "NBL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "New Zealand Breakers",
+        "away_name": "Perth Wildcats",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798948800,
+        "start_time_local": 1798948800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2027-01-03/nzl-per_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2027-01-03/nzl-per",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
