@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2026-12-31T08:20:31.899Z"
+    "last_update_time": "2026-12-31T08:30:36.693Z"
   },
   "live_matches": [
     {
@@ -578,6 +578,45 @@
       ]
     },
     {
+      "match_id": 1364285887,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "cairns-taipans-vs-new-zealand-breakers-1364285887",
+      "title": "Cairns Taipans vs. New Zealand Breakers",
+      "status": "LIVE",
+      "league": {
+        "league_name": "NBL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Cairns Taipans",
+        "away_name": "New Zealand Breakers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/bbbc8092696c22a96adf3ba9de26f3df-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798705800,
+        "start_time_local": 1798705800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2026-12-31/cns-nzl_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/nbl/2026-12-31/cns-nzl",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -595,8 +634,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798705231,
-        "start_time_local": 1798705231,
+        "start_time_timestamp": 1798705836,
+        "start_time_local": 1798705836,
         "countdown_seconds": null
       },
       "streams": [
@@ -634,8 +673,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798705231,
-        "start_time_local": 1798705231,
+        "start_time_timestamp": 1798705836,
+        "start_time_local": 1798705836,
         "countdown_seconds": null
       },
       "streams": [
@@ -673,8 +712,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798705231,
-        "start_time_local": 1798705231,
+        "start_time_timestamp": 1798705836,
+        "start_time_local": 1798705836,
         "countdown_seconds": null
       },
       "streams": [
@@ -695,47 +734,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 72,
+  "total_upcoming_matches": 71,
   "upcoming_matches": [
-    {
-      "match_id": 1364285887,
-      "sport_name": "Basketball",
-      "sport_id": 2,
-      "slug": "cairns-taipans-vs-new-zealand-breakers-1364285887",
-      "title": "Cairns Taipans vs. New Zealand Breakers",
-      "status": "NS",
-      "league": {
-        "league_name": "NBL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Cairns Taipans",
-        "away_name": "New Zealand Breakers",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/bbbc8092696c22a96adf3ba9de26f3df-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798705800,
-        "start_time_local": 1798705800,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | ESPN",
-          "play_url": "https://streamer.st/embed/nbl/2026-12-31/cns-nzl_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | ESPN",
-          "play_url": "https://streamer.st/embed/nbl/2026-12-31/cns-nzl",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
     {
       "match_id": 1712897406,
       "sport_name": "Football",
