@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-01T14:40:29.562Z"
+    "last_update_time": "2027-01-01T14:50:27.952Z"
   },
   "live_matches": [
     {
@@ -465,38 +465,6 @@
       ]
     },
     {
-      "match_id": 1384240307,
-      "sport_name": "Football",
-      "sport_id": 1,
-      "slug": "abha-vs-al-fateh-1384240307",
-      "title": "Abha vs Al-Fateh",
-      "status": "LIVE",
-      "league": {
-        "league_name": "Saudi Pro League",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Abha",
-        "away_name": "Al-Fateh",
-        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798807800,
-        "start_time_local": 1798807800,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "LiveXo HD",
-          "play_url": "http://193.47.62.55/hls/BSSSAA.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        }
-      ]
-    },
-    {
       "match_id": 1594553440,
       "sport_name": "Football",
       "sport_id": 1,
@@ -553,8 +521,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798814429,
-        "start_time_local": 1798814429,
+        "start_time_timestamp": 1798815027,
+        "start_time_local": 1798815027,
         "countdown_seconds": null
       },
       "streams": [
@@ -592,8 +560,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798814429,
-        "start_time_local": 1798814429,
+        "start_time_timestamp": 1798815027,
+        "start_time_local": 1798815027,
         "countdown_seconds": null
       },
       "streams": [
@@ -631,8 +599,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798814429,
-        "start_time_local": 1798814429,
+        "start_time_timestamp": 1798815027,
+        "start_time_local": 1798815027,
         "countdown_seconds": null
       },
       "streams": [
@@ -651,17 +619,14 @@
           "required_referer2": null
         }
       ]
-    }
-  ],
-  "total_upcoming_matches": 117,
-  "upcoming_matches": [
+    },
     {
       "match_id": 1275094776,
       "sport_name": "Football",
       "sport_id": 1,
       "slug": "watford-vs-queens-park-rangers-1275094776",
       "title": "Watford vs Queens Park Rangers",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -677,7 +642,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.59/hls/LVVVAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1200991558,
@@ -685,7 +658,7 @@
       "sport_id": 1,
       "slug": "west-bromwich-albion-vs-stoke-city-1200991558",
       "title": "West Bromwich Albion vs Stoke City",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -701,7 +674,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.50/hls/IBBBAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1505408409,
@@ -709,7 +690,7 @@
       "sport_id": 1,
       "slug": "wrexham-vs-bolton-wanderers-1505408409",
       "title": "Wrexham vs Bolton Wanderers",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -725,7 +706,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "beIN ENGLISH FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "7995c724a13748ed970840a8ab5bb9b3",
+          "required_referer2": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        }
+      ]
     },
     {
       "match_id": 1050333244,
@@ -733,7 +722,7 @@
       "sport_id": 1,
       "slug": "norwich-city-vs-lincoln-city-1050333244",
       "title": "Norwich City vs Lincoln City",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -749,7 +738,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.59/hls/LVVVA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1216045614,
@@ -757,7 +754,7 @@
       "sport_id": 1,
       "slug": "southampton-vs-cardiff-city-1216045614",
       "title": "Southampton vs Cardiff City",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -773,7 +770,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.50/hls/IBBBA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1539219806,
@@ -781,7 +786,7 @@
       "sport_id": 1,
       "slug": "swansea-city-vs-charlton-athletic-1539219806",
       "title": "Swansea City vs Charlton Athletic",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -797,7 +802,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/J888AA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1550700201,
@@ -805,7 +818,7 @@
       "sport_id": 1,
       "slug": "middlesbrough-vs-preston-north-end-1550700201",
       "title": "Middlesbrough vs Preston North End",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -821,7 +834,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/J888A.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1105374922,
@@ -829,7 +850,7 @@
       "sport_id": 1,
       "slug": "derby-county-vs-blackburn-rovers-1105374922",
       "title": "Derby County vs Blackburn Rovers",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -845,7 +866,15 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.50/hls/IBBB.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1632793218,
@@ -853,7 +882,7 @@
       "sport_id": 1,
       "slug": "bristol-city-vs-west-ham-united-1632793218",
       "title": "Bristol City vs West Ham United",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -869,7 +898,22 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63821/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.59/hls/LVVV.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1330128935,
@@ -877,7 +921,7 @@
       "sport_id": 1,
       "slug": "birmingham-city-vs-portsmouth-1330128935",
       "title": "Birmingham City vs Portsmouth",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Championship",
         "league_logo": ""
@@ -893,8 +937,19 @@
         "start_time_local": 1798815600,
         "countdown_seconds": null
       },
-      "streams": []
-    },
+      "streams": [
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/J888.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 107,
+  "upcoming_matches": [
     {
       "match_id": 1853460875,
       "sport_name": "Football",
