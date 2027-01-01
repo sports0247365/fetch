@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-01T08:10:27.597Z"
+    "last_update_time": "2027-01-01T08:20:27.917Z"
   },
   "live_matches": [
     {
@@ -507,123 +507,6 @@
       ]
     },
     {
-      "match_id": 1590866482,
-      "sport_name": "American Football",
-      "sport_id": 10,
-      "slug": "nfl-network-1590866482",
-      "title": "NFL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798791027,
-        "start_time_local": 1798791027,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1617374809,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "nhl-network-1617374809",
-      "title": "NHL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798791027,
-        "start_time_local": 1798791027,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1854660510,
-      "sport_name": "24/7 Streams",
-      "sport_id": 99,
-      "slug": "24-7-south-park-1854660510",
-      "title": "24/7 South Park",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798791027,
-        "start_time_local": 1798791027,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
       "match_id": 1806621826,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -696,9 +579,126 @@
           "required_referer2": "no"
         }
       ]
+    },
+    {
+      "match_id": 1590866482,
+      "sport_name": "American Football",
+      "sport_id": 10,
+      "slug": "nfl-network-1590866482",
+      "title": "NFL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798791627,
+        "start_time_local": 1798791627,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1617374809,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "nhl-network-1617374809",
+      "title": "NHL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798791627,
+        "start_time_local": 1798791627,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1854660510,
+      "sport_name": "24/7 Streams",
+      "sport_id": 99,
+      "slug": "24-7-south-park-1854660510",
+      "title": "24/7 South Park",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798791627,
+        "start_time_local": 1798791627,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
     }
   ],
-  "total_upcoming_matches": 102,
+  "total_upcoming_matches": 120,
   "upcoming_matches": [
     {
       "match_id": 1344637973,
@@ -1351,6 +1351,45 @@
         {
           "server_name": "HD | ABC",
           "play_url": "https://streamer.st/embed/cfb/2027-01-01/byu-uga",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1369220645,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "westminster-ut-griffins-at-utah-state-aggies-1369220645",
+      "title": "Westminster (UT) Griffins at Utah State Aggies",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Westminster (UT) Griffins",
+        "away_name": "Utah State Aggies",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/0ffa30f331a9944aab038c9dc0534bce-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798837200,
+        "start_time_local": 1798837200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | YouTube",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-01/wuut-usu_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | YouTube",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-01/wuut-usu",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -2338,6 +2377,84 @@
       ]
     },
     {
+      "match_id": 1456938137,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "arizona-wildcats-at-iowa-state-cyclones-1456938137",
+      "title": "Arizona Wildcats at Iowa State Cyclones",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Arizona Wildcats",
+        "away_name": "Iowa State Cyclones",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/31012e8301578d00b580f4ddb5a22ae9-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798909200,
+        "start_time_local": 1798909200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ariz-isu_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ariz-isu",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1356398587,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "texas-tech-red-raiders-at-cincinnati-bearcats-1356398587",
+      "title": "Texas Tech Red Raiders at Cincinnati Bearcats",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Texas Tech Red Raiders",
+        "away_name": "Cincinnati Bearcats",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/97620a31793a0e5f5177a5d4c8b6f50f-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798909200,
+        "start_time_local": 1798909200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Fox",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ttu-cin_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Fox",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ttu-cin",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1067461963,
       "sport_name": "Football",
       "sport_id": 1,
@@ -2487,6 +2604,162 @@
       ]
     },
     {
+      "match_id": 1620509876,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "georgia-bulldogs-at-ole-miss-rebels-1620509876",
+      "title": "Georgia Bulldogs at Ole Miss Rebels",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Georgia Bulldogs",
+        "away_name": "Ole Miss Rebels",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/624c66ff49710e788d960bcb8195980c-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798912800,
+        "start_time_local": 1798912800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | SEC Network",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/uga-miss_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | SEC Network",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/uga-miss",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1259416644,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "west-virginia-mountaineers-at-kansas-jayhawks-1259416644",
+      "title": "West Virginia Mountaineers at Kansas Jayhawks",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "West Virginia Mountaineers",
+        "away_name": "Kansas Jayhawks",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/ef6dfcd6b97b0c0ff9fde080005fd566-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798914600,
+        "start_time_local": 1798914600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | CBS",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/wvu-ku_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | CBS",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/wvu-ku",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1242067748,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "usc-trojans-at-indiana-hoosiers-1242067748",
+      "title": "USC Trojans at Indiana Hoosiers",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "USC Trojans",
+        "away_name": "Indiana Hoosiers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/345fe3aa272ce68b3f499c982172ee94-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798916400,
+        "start_time_local": 1798916400,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NBCSN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/usc-iu_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NBCSN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/usc-iu",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1596101390,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "miami-hurricanes-at-pittsburgh-panthers-1596101390",
+      "title": "Miami Hurricanes at Pittsburgh Panthers",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Miami Hurricanes",
+        "away_name": "Pittsburgh Panthers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/a58a2d54365a079b28fcb8be1b606156-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798916400,
+        "start_time_local": 1798916400,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/mia-pitt_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/mia-pitt",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1525100559,
       "sport_name": "Darts",
       "sport_id": 13,
@@ -2519,6 +2792,45 @@
         {
           "server_name": "HD | PDC TV",
           "play_url": "https://streamer.st/embed/darts/2027-01-02/world-championships-day-19-evening-session",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1693672486,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "california-golden-bears-at-duke-blue-devils-1693672486",
+      "title": "California Golden Bears at Duke Blue Devils",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "California Golden Bears",
+        "away_name": "Duke Blue Devils",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/a96adaf24c5e5b497b8dfb36ddeed216-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798917300,
+        "start_time_local": 1798917300,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | CW",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/cal-duke_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | CW",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/cal-duke",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -2733,6 +3045,45 @@
       ]
     },
     {
+      "match_id": 1256130107,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "south-carolina-gamecocks-at-lsu-tigers-1256130107",
+      "title": "South Carolina Gamecocks at LSU Tigers",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "South Carolina Gamecocks",
+        "away_name": "LSU Tigers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/bdf879672fbd407e0c87e777e6e64510-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798921800,
+        "start_time_local": 1798921800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | SEC Network",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/sc-lsu_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | SEC Network",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/sc-lsu",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1792591960,
       "sport_name": "Football",
       "sport_id": 1,
@@ -2755,6 +3106,84 @@
         "countdown_seconds": null
       },
       "streams": []
+    },
+    {
+      "match_id": 1421423614,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "michigan-state-spartans-at-nebraska-cornhuskers-1421423614",
+      "title": "Michigan State Spartans at Nebraska Cornhuskers",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Michigan State Spartans",
+        "away_name": "Nebraska Cornhuskers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/b2b05e430ebd85f128f40892783a0727-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798922700,
+        "start_time_local": 1798922700,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | CBS",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/msu-neb_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | CBS",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/msu-neb",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1027621140,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "kentucky-wildcats-at-oklahoma-sooners-1027621140",
+      "title": "Kentucky Wildcats at Oklahoma Sooners",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Kentucky Wildcats",
+        "away_name": "Oklahoma Sooners",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/a6351e248a7ed300ad544619cc1c2cea-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798923600,
+        "start_time_local": 1798923600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/uk-ou_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/uk-ou",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
     },
     {
       "match_id": 1178904195,
@@ -2905,6 +3334,123 @@
         {
           "server_name": "HD | Away",
           "play_url": "https://streamer.st/embed/nba/2027-01-02/ny-den/away",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1478005110,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "florida-gators-at-texas-longhorns-1478005110",
+      "title": "Florida Gators at Texas Longhorns",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Florida Gators",
+        "away_name": "Texas Longhorns",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/0a376334c06aed1a15b1c160b75c16a9-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798930800,
+        "start_time_local": 1798930800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/fla-tex_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/fla-tex",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1202322112,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "smu-mustangs-at-virginia-cavaliers-1202322112",
+      "title": "SMU Mustangs at Virginia Cavaliers",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "SMU Mustangs",
+        "away_name": "Virginia Cavaliers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/7466008bbbe61a97efa664c82c547870-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798930800,
+        "start_time_local": 1798930800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN2",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/smu-uva_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN2",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/smu-uva",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1627805564,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "ucla-bruins-at-maryland-terrapins-1627805564",
+      "title": "UCLA Bruins at Maryland Terrapins",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "UCLA Bruins",
+        "away_name": "Maryland Terrapins",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/cc7223ccbfe59ce0010e7bfd6c724325-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798930800,
+        "start_time_local": 1798930800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | FS1",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ucla-md_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | FS1",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ucla-md",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -3255,6 +3801,123 @@
       ]
     },
     {
+      "match_id": 1531694037,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "illinois-fighting-illini-at-wisconsin-badgers-1531694037",
+      "title": "Illinois Fighting Illini at Wisconsin Badgers",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Illinois Fighting Illini",
+        "away_name": "Wisconsin Badgers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/361bb8822e5564c9ac216d455a081990-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798938000,
+        "start_time_local": 1798938000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | Fox",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ill-wis_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | Fox",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/ill-wis",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1045903900,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "tcu-horned-frogs-at-houston-cougars-1045903900",
+      "title": "TCU Horned Frogs at Houston Cougars",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "TCU Horned Frogs",
+        "away_name": "Houston Cougars",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/80910b22aff01fb466f22124c33bfe39-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798938000,
+        "start_time_local": 1798938000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN2",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/tcu-hou_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN2",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/tcu-hou",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1798580778,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "vanderbilt-commodores-at-tennessee-volunteers-1798580778",
+      "title": "Vanderbilt Commodores at Tennessee Volunteers",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Vanderbilt Commodores",
+        "away_name": "Tennessee Volunteers",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/f6b737897457ab2991f4551355515447-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798938000,
+        "start_time_local": 1798938000,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/van-tenn_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | ESPN",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/van-tenn",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1822526433,
       "sport_name": "Fight",
       "sport_id": 18,
@@ -3364,6 +4027,45 @@
         {
           "server_name": "HD | Away",
           "play_url": "https://streamer.st/embed/nba/2027-01-02/bkn-gs/away",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1243342645,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "auburn-tigers-at-texas-a-m-aggies-1243342645",
+      "title": "Auburn Tigers at Texas A&M Aggies",
+      "status": "NS",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Auburn Tigers",
+        "away_name": "Texas A&M Aggies",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/349477c5cbc3abb0ea724e22f69bdb4b-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798939800,
+        "start_time_local": 1798939800,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | SEC Network",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/aub-tam_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | SEC Network",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/aub-tam",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
