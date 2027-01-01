@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-01T08:30:42.042Z"
+    "last_update_time": "2027-01-01T08:40:28.178Z"
   },
   "live_matches": [
     {
@@ -387,87 +387,6 @@
       ]
     },
     {
-      "match_id": 1711416223,
-      "sport_name": "Cricket",
-      "sport_id": 3,
-      "slug": "melbourne-renegades-vs-sydney-sixers-1711416223",
-      "title": "Melbourne Renegades vs Sydney Sixers",
-      "status": "LIVE",
-      "league": {
-        "league_name": "Big Bash League",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Melbourne Renegades",
-        "away_name": "Sydney Sixers",
-        "combined_logo": "https://media.istockphoto.com/id/2171292064/vector/triangle-shape-with-cricket-ball-logo-template-cricket-ball-vector-design-illustration.jpg?s=612x612&w=0&k=20&c=PwZQC0n8glR2AkOwEFxyqslYkX7xsFfLSNZeHM2M3cA="
-      },
-      "timing": {
-        "start_time_timestamp": 1798779600,
-        "start_time_local": 1798779600,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "WILLOW FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "9eb0e46fb18a0c9ad5bdacfc07985698",
-          "required_referer2": "eefba0941cceb8419e7eabf5ad3b6831"
-        },
-        {
-          "server_name": "FOX SPORTS FHD",
-          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "3fde22d2acee6652aa6db76827cb9754",
-          "required_referer2": "820fe0ab0e825c9478fc783caee46f3e"
-        },
-        {
-          "server_name": "WILLOW ALT",
-          "play_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "9eb0e46fb18a0c9ad5bdacfc07985698",
-          "required_referer2": "eefba0941cceb8419e7eabf5ad3b6831"
-        },
-        {
-          "server_name": "TEN SPORTS HD",
-          "play_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "PTV SPORTS HD",
-          "play_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "EUROSPORT HD",
-          "play_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "TAPMAD FHD",
-          "play_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "LOW QUALITY",
-          "play_url": "http://193.47.62.50/hls/SSSSAA.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        }
-      ]
-    },
-    {
       "match_id": 1167659789,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -535,6 +454,13 @@
           "is_new_format": true,
           "required_referer": "8b54f8d471bb91db806cba9e6605fb57",
           "required_referer2": "9e23e4c5909d2b90a1426e984cd4e7fc"
+        },
+        {
+          "server_name": "FOX CRICKET FHD",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "3fde22d2acee6652aa6db76827cb9754",
+          "required_referer2": "820fe0ab0e825c9478fc783caee46f3e"
         },
         {
           "server_name": "WILLOW ALT",
@@ -644,8 +570,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798792242,
-        "start_time_local": 1798792242,
+        "start_time_timestamp": 1798792828,
+        "start_time_local": 1798792828,
         "countdown_seconds": null
       },
       "streams": [
@@ -683,8 +609,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798792242,
-        "start_time_local": 1798792242,
+        "start_time_timestamp": 1798792828,
+        "start_time_local": 1798792828,
         "countdown_seconds": null
       },
       "streams": [
@@ -722,8 +648,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798792242,
-        "start_time_local": 1798792242,
+        "start_time_timestamp": 1798792828,
+        "start_time_local": 1798792828,
         "countdown_seconds": null
       },
       "streams": [
@@ -744,7 +670,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 119,
+  "total_upcoming_matches": 121,
   "upcoming_matches": [
     {
       "match_id": 1792954889,
@@ -1968,6 +1894,30 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1736618992,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "sydney-thunder-vs-perth-scorchers-1736618992",
+      "title": "Sydney Thunder vs Perth Scorchers",
+      "status": "NS",
+      "league": {
+        "league_name": "Big Bash League",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Sydney Thunder",
+        "away_name": "Perth Scorchers",
+        "combined_logo": "https://media.istockphoto.com/id/2171292064/vector/triangle-shape-with-cricket-ball-logo-template-cricket-ball-vector-design-illustration.jpg?s=612x612&w=0&k=20&c=PwZQC0n8glR2AkOwEFxyqslYkX7xsFfLSNZeHM2M3cA="
+      },
+      "timing": {
+        "start_time_timestamp": 1798877700,
+        "start_time_local": 1798877700,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1499047044,
@@ -4237,6 +4187,30 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1233234449,
+      "sport_name": "Cricket",
+      "sport_id": 3,
+      "slug": "sydney-sixers-vs-adelaide-strikers-1233234449",
+      "title": "Sydney Sixers vs Adelaide Strikers",
+      "status": "NS",
+      "league": {
+        "league_name": "Big Bash League",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Sydney Sixers",
+        "away_name": "Adelaide Strikers",
+        "combined_logo": "https://media.istockphoto.com/id/2171292064/vector/triangle-shape-with-cricket-ball-logo-template-cricket-ball-vector-design-illustration.jpg?s=612x612&w=0&k=20&c=PwZQC0n8glR2AkOwEFxyqslYkX7xsFfLSNZeHM2M3cA="
+      },
+      "timing": {
+        "start_time_timestamp": 1798964100,
+        "start_time_local": 1798964100,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1788174787,
