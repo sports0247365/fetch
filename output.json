@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-01T04:10:28.197Z"
+    "last_update_time": "2027-01-01T04:20:48.181Z"
   },
   "live_matches": [
     {
@@ -504,66 +504,6 @@
       ]
     },
     {
-      "match_id": 1501901154,
-      "sport_name": "Football",
-      "sport_id": 1,
-      "slug": "cincinnati-bengals-vs-baltimore-ravens-1501901154",
-      "title": "Cincinnati Bengals vs Baltimore Ravens",
-      "status": "LIVE",
-      "league": {
-        "league_name": "NFL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Cincinnati Bengals",
-        "away_name": "Baltimore Ravens",
-        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798766100,
-        "start_time_local": 1798766100,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "TSN SPORTS 1 FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "14eeabf30c14b7fbf3008c03099ce011",
-          "required_referer2": "17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "server_name": "TSN SPORTS 4 FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "abc5b2883121012850ebda05b528c5ec",
-          "required_referer2": "e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "server_name": "TSN SPORTS 5 FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "385ceb9714b75e0cef61254f80b31002",
-          "required_referer2": "18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "server_name": "SKY TOP EVENT FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "368bd4ebe301406897324bc777650411",
-          "required_referer2": "69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "server_name": "LiveXo HD",
-          "play_url": "https://chatgpt.hereisman.net/playlist/63797/load-playlist?&.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        }
-      ]
-    },
-    {
       "match_id": 1068609522,
       "sport_name": "Basketball",
       "sport_id": 2,
@@ -726,8 +666,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798776628,
-        "start_time_local": 1798776628,
+        "start_time_timestamp": 1798777248,
+        "start_time_local": 1798777248,
         "countdown_seconds": null
       },
       "streams": [
@@ -765,8 +705,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798776628,
-        "start_time_local": 1798776628,
+        "start_time_timestamp": 1798777248,
+        "start_time_local": 1798777248,
         "countdown_seconds": null
       },
       "streams": [
@@ -804,8 +744,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798776628,
-        "start_time_local": 1798776628,
+        "start_time_timestamp": 1798777248,
+        "start_time_local": 1798777248,
         "countdown_seconds": null
       },
       "streams": [
@@ -826,8 +766,32 @@
       ]
     }
   ],
-  "total_upcoming_matches": 88,
+  "total_upcoming_matches": 89,
   "upcoming_matches": [
+    {
+      "match_id": 1501901154,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "cincinnati-bengals-vs-baltimore-ravens-1501901154",
+      "title": "Cincinnati Bengals vs Baltimore Ravens",
+      "status": "NS",
+      "league": {
+        "league_name": "NFL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Cincinnati Bengals",
+        "away_name": "Baltimore Ravens",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798766100,
+        "start_time_local": 1798766100,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
     {
       "match_id": 1711416223,
       "sport_name": "Cricket",
