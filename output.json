@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-01T05:10:29.608Z"
+    "last_update_time": "2027-01-01T05:20:45.543Z"
   },
   "live_matches": [
     {
@@ -426,45 +426,6 @@
       ]
     },
     {
-      "match_id": 1342301020,
-      "sport_name": "American Football",
-      "sport_id": 10,
-      "slug": "baltimore-ravens-at-cincinnati-bengals-1342301020",
-      "title": "Baltimore Ravens at Cincinnati Bengals",
-      "status": "LIVE",
-      "league": {
-        "league_name": "NFL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Baltimore Ravens",
-        "away_name": "Cincinnati Bengals",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/ee5dfed5167389888f0b7377f86f8f69-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798766100,
-        "start_time_local": 1798766100,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | Prime Video",
-          "play_url": "https://streamer.st/embed/nfl/2026-12-31/bal-cin_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | Prime Video",
-          "play_url": "https://streamer.st/embed/nfl/2026-12-31/bal-cin",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
       "match_id": 1711416223,
       "sport_name": "Cricket",
       "sport_id": 3,
@@ -489,24 +450,24 @@
       "streams": [
         {
           "server_name": "WILLOW FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
           "is_new_format": true,
-          "required_referer": "290e09c837da78d5cd961978d390515c",
-          "required_referer2": "b748836c71e6a4ca68ef5b5652db6247"
+          "required_referer": "9eb0e46fb18a0c9ad5bdacfc07985698",
+          "required_referer2": "eefba0941cceb8419e7eabf5ad3b6831"
+        },
+        {
+          "server_name": "FOX SPORTS FHD",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "3fde22d2acee6652aa6db76827cb9754",
+          "required_referer2": "820fe0ab0e825c9478fc783caee46f3e"
         },
         {
           "server_name": "WILLOW ALT",
-          "play_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "play_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
           "is_new_format": true,
-          "required_referer": "290e09c837da78d5cd961978d390515c",
-          "required_referer2": "b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "server_name": "SKY CRICKET FHD",
-          "play_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
+          "required_referer": "9eb0e46fb18a0c9ad5bdacfc07985698",
+          "required_referer2": "eefba0941cceb8419e7eabf5ad3b6831"
         },
         {
           "server_name": "TEN SPORTS HD",
@@ -531,7 +492,14 @@
         },
         {
           "server_name": "TAPMAD FHD",
-          "play_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "play_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.50/hls/SSSSAA.m3u8",
           "is_new_format": true,
           "required_referer": "no",
           "required_referer2": "no"
@@ -556,8 +524,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798780229,
-        "start_time_local": 1798780229,
+        "start_time_timestamp": 1798780845,
+        "start_time_local": 1798780845,
         "countdown_seconds": null
       },
       "streams": [
@@ -595,8 +563,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798780229,
-        "start_time_local": 1798780229,
+        "start_time_timestamp": 1798780845,
+        "start_time_local": 1798780845,
         "countdown_seconds": null
       },
       "streams": [
@@ -634,8 +602,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798780229,
-        "start_time_local": 1798780229,
+        "start_time_timestamp": 1798780845,
+        "start_time_local": 1798780845,
         "countdown_seconds": null
       },
       "streams": [
@@ -656,32 +624,8 @@
       ]
     }
   ],
-  "total_upcoming_matches": 103,
+  "total_upcoming_matches": 104,
   "upcoming_matches": [
-    {
-      "match_id": 1501901154,
-      "sport_name": "Football",
-      "sport_id": 1,
-      "slug": "cincinnati-bengals-vs-baltimore-ravens-1501901154",
-      "title": "Cincinnati Bengals vs Baltimore Ravens",
-      "status": "NS",
-      "league": {
-        "league_name": "NFL",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Cincinnati Bengals",
-        "away_name": "Baltimore Ravens",
-        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798766100,
-        "start_time_local": 1798766100,
-        "countdown_seconds": null
-      },
-      "streams": []
-    },
     {
       "match_id": 1167659789,
       "sport_name": "Cricket",
@@ -2865,6 +2809,30 @@
       ]
     },
     {
+      "match_id": 1651938583,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "jacksonville-jaguars-vs-washington-commanders-1651938583",
+      "title": "Jacksonville Jaguars vs Washington Commanders",
+      "status": "NS",
+      "league": {
+        "league_name": "NFL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Jacksonville Jaguars",
+        "away_name": "Washington Commanders",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798925400,
+        "start_time_local": 1798925400,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
       "match_id": 1369302153,
       "sport_name": "Basketball",
       "sport_id": 2,
@@ -3298,6 +3266,30 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1304267592,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "los-angeles-chargers-vs-kansas-city-chiefs-1304267592",
+      "title": "Los Angeles Chargers vs Kansas City Chiefs",
+      "status": "NS",
+      "league": {
+        "league_name": "NFL",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Los Angeles Chargers",
+        "away_name": "Kansas City Chiefs",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798938000,
+        "start_time_local": 1798938000,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1131275388,
