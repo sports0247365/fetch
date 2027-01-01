@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-01T14:50:27.952Z"
+    "last_update_time": "2027-01-01T15:00:42.988Z"
   },
   "live_matches": [
     {
@@ -504,123 +504,6 @@
       ]
     },
     {
-      "match_id": 1590866482,
-      "sport_name": "American Football",
-      "sport_id": 10,
-      "slug": "nfl-network-1590866482",
-      "title": "NFL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798815027,
-        "start_time_local": 1798815027,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1617374809,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "nhl-network-1617374809",
-      "title": "NHL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798815027,
-        "start_time_local": 1798815027,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1854660510,
-      "sport_name": "24/7 Streams",
-      "sport_id": 99,
-      "slug": "24-7-south-park-1854660510",
-      "title": "24/7 South Park",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798815027,
-        "start_time_local": 1798815027,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
       "match_id": 1275094776,
       "sport_name": "Football",
       "sport_id": 1,
@@ -676,6 +559,20 @@
       },
       "streams": [
         {
+          "server_name": "PARAMOUNT+ FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/egupqp9jy1/out/v1/56ea4b98c95a4ca2be4c5653171e57f0/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "97091001785e75a4ce2ad891e19060bf",
+          "required_referer2": "704cadddcf981e8df3c4191957928da0"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563800_gqzm.m3u8?auth_key=1798818796-0-0-1a5b5585ce436866438055ccc0b6f87c&token=3890d16fdc9a6099&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
           "server_name": "LOW QUALITY",
           "play_url": "http://193.47.62.50/hls/IBBBAA.m3u8",
           "is_new_format": true,
@@ -708,11 +605,32 @@
       },
       "streams": [
         {
+          "server_name": "PARAMOUNT+ FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrjbgp6nte/out/v1/1cad81791664437e915f50abf901d8eb/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "fd2e91bc92b95e8711b9ffa2b88c5138",
+          "required_referer2": "7d9579f83dc2d1b69baf9222e82ed6f0"
+        },
+        {
           "server_name": "beIN ENGLISH FHD",
           "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "is_new_format": true,
           "required_referer": "7995c724a13748ed970840a8ab5bb9b3",
           "required_referer2": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563803_gqzm.m3u8?auth_key=1798818671-0-0-faea9592e9637898cb3402f6dfdccc65&token=95b48a7a82da1741&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/J888AAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
         }
       ]
     },
@@ -836,6 +754,20 @@
       },
       "streams": [
         {
+          "server_name": "PARAMOUNT+ FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mcmh2oeeyv/out/v1/1b042d80e5d94c4ab94c9786ee8f16d2/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "75de2efc8c3f2e602f734eedf81f1015",
+          "required_referer2": "e95677e3e4aeaec6df331bbb1bb19a28"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563796_gqzm.m3u8?auth_key=1798818795-0-0-0dc2daf55421645e31a4e1a61be98010&token=53969f129a9c1626&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
           "server_name": "LOW QUALITY",
           "play_url": "http://193.47.62.44/hls/J888A.m3u8",
           "is_new_format": true,
@@ -867,6 +799,13 @@
         "countdown_seconds": null
       },
       "streams": [
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563795_gqzm.m3u8?auth_key=1798818795-0-0-8ee482a3afed90ad9ba9223d258689b8&token=f9d55730c918705b&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
         {
           "server_name": "LOW QUALITY",
           "play_url": "http://193.47.62.50/hls/IBBB.m3u8",
@@ -900,8 +839,22 @@
       },
       "streams": [
         {
+          "server_name": "PARAMOUNT+ FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmrsjgavc0/out/v1/0e188d8f888e451f965853629f2894df/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "39ef005742c0fcc14694012c8919b0bd",
+          "required_referer2": "26ec532728fa32f8f9c4be5db7ac9af3"
+        },
+        {
           "server_name": "LiveXo HD",
           "play_url": "https://chatgpt.hereisman.net/playlist/63821/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563793_gqzm.m3u8?auth_key=1798818919-0-0-8d8f6befe97284c542a48a67f844f09e&token=216f2e470f8c8c53&device=4&platform=rrty",
           "is_new_format": true,
           "required_referer": "no",
           "required_referer2": "no"
@@ -939,11 +892,181 @@
       },
       "streams": [
         {
+          "server_name": "PARAMOUNT+ FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8ro7gmaxl/out/v1/ab5dcb327b404af287f1576e7f31cfde/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d52895f390d9f127d6db635d66eb2f44",
+          "required_referer2": "d4e197b09733dba2531f2046dfb0e701"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563792_gqzm.m3u8?auth_key=1798818919-0-0-84dbfe53314b1497e0dbf4bf644072fe&token=0452345ebadbfeab&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
           "server_name": "LOW QUALITY",
           "play_url": "http://193.47.62.44/hls/J888.m3u8",
           "is_new_format": true,
           "required_referer": "no",
           "required_referer2": "no"
+        }
+      ]
+    },
+    {
+      "match_id": 1642530364,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "epl-championship-1642530364",
+      "title": "EPL Championship",
+      "status": "LIVE",
+      "league": {
+        "league_name": "EPL The Golazo Show",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "The Golazo Show",
+        "away_name": "The Golazo Show",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798815629,
+        "start_time_local": 1798815629,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "PARAMOUNT+ FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/byfrnkierd/out/v1/b19e1aebc92d42b0bc8091e77660a457/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d6994d3ea1c038e43574810f0edb7a7d",
+          "required_referer2": "2df19163ca0835af668d141a4af0d6e6"
+        },
+        {
+          "server_name": "PARAMOUNT+ ALT",
+          "play_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/byfrnkierd/out/v1/b19e1aebc92d42b0bc8091e77660a457/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d6994d3ea1c038e43574810f0edb7a7d",
+          "required_referer2": "2df19163ca0835af668d141a4af0d6e6"
+        }
+      ]
+    },
+    {
+      "match_id": 1590866482,
+      "sport_name": "American Football",
+      "sport_id": 10,
+      "slug": "nfl-network-1590866482",
+      "title": "NFL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798815642,
+        "start_time_local": 1798815642,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1617374809,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "nhl-network-1617374809",
+      "title": "NHL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798815642,
+        "start_time_local": 1798815642,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1854660510,
+      "sport_name": "24/7 Streams",
+      "sport_id": 99,
+      "slug": "24-7-south-park-1854660510",
+      "title": "24/7 South Park",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798815642,
+        "start_time_local": 1798815642,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
         }
       ]
     }
