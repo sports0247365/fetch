@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-01T14:10:27.992Z"
+    "last_update_time": "2027-01-01T14:20:29.209Z"
   },
   "live_matches": [
     {
@@ -580,25 +580,18 @@
       },
       "streams": [
         {
-          "server_name": "FOX SPORTS FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "8836fb04d62dc64c9f8a39ef8640d5eb",
-          "required_referer2": "d4f05ce56c5231b7cdf53455bea58621"
-        },
-        {
-          "server_name": "FOX DEPORTES FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "d1a163914db8ffad2c3e94f979896a0d",
-          "required_referer2": "9728800a3959aafdd5b0bcfbf3768811"
-        },
-        {
           "server_name": "SportDigital Fussball",
           "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
           "is_new_format": true,
           "required_referer": "0ad4080cdff8c60b1233b22087f0b340",
           "required_referer2": "285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.55/hls/BSSSAAAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
         }
       ]
     },
@@ -620,8 +613,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798812627,
-        "start_time_local": 1798812627,
+        "start_time_timestamp": 1798813229,
+        "start_time_local": 1798813229,
         "countdown_seconds": null
       },
       "streams": [
@@ -659,8 +652,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798812627,
-        "start_time_local": 1798812627,
+        "start_time_timestamp": 1798813229,
+        "start_time_local": 1798813229,
         "countdown_seconds": null
       },
       "streams": [
@@ -698,8 +691,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798812627,
-        "start_time_local": 1798812627,
+        "start_time_timestamp": 1798813229,
+        "start_time_local": 1798813229,
         "countdown_seconds": null
       },
       "streams": [
