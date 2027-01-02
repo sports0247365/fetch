@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-02T19:20:25.418Z"
+    "last_update_time": "2027-01-02T19:30:33.780Z"
   },
   "live_matches": [
     {
@@ -1017,6 +1017,45 @@
       ]
     },
     {
+      "match_id": 1525100559,
+      "sport_name": "Darts",
+      "sport_id": 13,
+      "slug": "2026-27-world-championships-semifinals-1525100559",
+      "title": "2026/27 World Championships | Semifinals",
+      "status": "LIVE",
+      "league": {
+        "league_name": "Darts",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798918200,
+        "start_time_local": 1798918200,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | PDC TV",
+          "play_url": "https://streamer.st/embed/darts/2027-01-02/world-championships-semifinals_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | PDC TV",
+          "play_url": "https://streamer.st/embed/darts/2027-01-02/world-championships-semifinals",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -1034,8 +1073,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798917625,
-        "start_time_local": 1798917625,
+        "start_time_timestamp": 1798918233,
+        "start_time_local": 1798918233,
         "countdown_seconds": null
       },
       "streams": [
@@ -1073,8 +1112,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798917625,
-        "start_time_local": 1798917625,
+        "start_time_timestamp": 1798918233,
+        "start_time_local": 1798918233,
         "countdown_seconds": null
       },
       "streams": [
@@ -1112,8 +1151,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798917625,
-        "start_time_local": 1798917625,
+        "start_time_timestamp": 1798918233,
+        "start_time_local": 1798918233,
         "countdown_seconds": null
       },
       "streams": [
@@ -1132,48 +1171,6 @@
           "required_referer2": null
         }
       ]
-    }
-  ],
-  "total_upcoming_matches": 86,
-  "upcoming_matches": [
-    {
-      "match_id": 1525100559,
-      "sport_name": "Darts",
-      "sport_id": 13,
-      "slug": "2026-27-world-championships-semifinals-1525100559",
-      "title": "2026/27 World Championships | Semifinals",
-      "status": "NS",
-      "league": {
-        "league_name": "Darts",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798918200,
-        "start_time_local": 1798918200,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | PDC TV",
-          "play_url": "https://streamer.st/embed/darts/2027-01-02/world-championships-semifinals_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | PDC TV",
-          "play_url": "https://streamer.st/embed/darts/2027-01-02/world-championships-semifinals",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
     },
     {
       "match_id": 1248737330,
@@ -1181,7 +1178,7 @@
       "sport_id": 1,
       "slug": "monza-vs-ac-milan-1248737330",
       "title": "Monza vs AC Milan",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Serie A",
         "league_logo": ""
@@ -1197,8 +1194,33 @@
         "start_time_local": 1798919100,
         "countdown_seconds": null
       },
-      "streams": []
-    },
+      "streams": [
+        {
+          "server_name": "TNT SPORTS FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "f3df7843080ae743bf865dc5fdf64c68",
+          "required_referer2": "567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "server_name": "beIN ENGLISH FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "7995c724a13748ed970840a8ab5bb9b3",
+          "required_referer2": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "server_name": "SPORT 1 CZ FHD",
+          "play_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "11223344556677889900112233445566",
+          "required_referer2": "4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 106,
+  "upcoming_matches": [
     {
       "match_id": 1467417871,
       "sport_name": "Football",
@@ -3368,6 +3390,30 @@
       "streams": []
     },
     {
+      "match_id": 1834377084,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "inter-vs-sassuolo-1834377084",
+      "title": "Inter vs Sassuolo",
+      "status": "NS",
+      "league": {
+        "league_name": "Serie A",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Inter",
+        "away_name": "Sassuolo",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798975800,
+        "start_time_local": 1798975800,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
       "match_id": 1009766651,
       "sport_name": "Football",
       "sport_id": 1,
@@ -3387,6 +3433,414 @@
       "timing": {
         "start_time_timestamp": 1798975854,
         "start_time_local": 1798975854,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1603363737,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "rangers-vs-celtic-1603363737",
+      "title": "Rangers vs Celtic",
+      "status": "NS",
+      "league": {
+        "league_name": "Scottish Premiership",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Rangers",
+        "away_name": "Celtic",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798977600,
+        "start_time_local": 1798977600,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1771241177,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "villarreal-vs-sevilla-1771241177",
+      "title": "Villarreal vs Sevilla",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Villarreal",
+        "away_name": "Sevilla",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798981200,
+        "start_time_local": 1798981200,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1833823321,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "c-rdoba-vs-fc-andorra-1833823321",
+      "title": "Córdoba vs FC Andorra",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga 2",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Córdoba",
+        "away_name": "FC Andorra",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798981200,
+        "start_time_local": 1798981200,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1551306304,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "como-vs-lecce-1551306304",
+      "title": "Como vs Lecce",
+      "status": "NS",
+      "league": {
+        "league_name": "Serie A",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Como",
+        "away_name": "Lecce",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798984800,
+        "start_time_local": 1798984800,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1107023096,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "udinese-vs-atalanta-1107023096",
+      "title": "Udinese vs Atalanta",
+      "status": "NS",
+      "league": {
+        "league_name": "Serie A",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Udinese",
+        "away_name": "Atalanta",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798984800,
+        "start_time_local": 1798984800,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1512582657,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "le-mans-vs-olympique-lyonnais-1512582657",
+      "title": "Le Mans vs Olympique Lyonnais",
+      "status": "NS",
+      "league": {
+        "league_name": "Ligue 1",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Le Mans",
+        "away_name": "Olympique Lyonnais",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798984800,
+        "start_time_local": 1798984800,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1888656076,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "chelsea-vs-newcastle-united-1888656076",
+      "title": "Chelsea vs Newcastle United",
+      "status": "NS",
+      "league": {
+        "league_name": "Premier League",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Chelsea",
+        "away_name": "Newcastle United",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798984800,
+        "start_time_local": 1798984800,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1897852024,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "real-madrid-vs-getafe-1897852024",
+      "title": "Real Madrid vs Getafe",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Real Madrid",
+        "away_name": "Getafe",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798989300,
+        "start_time_local": 1798989300,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1050457288,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "c-diz-vs-albacete-balompi-1050457288",
+      "title": "Cádiz vs Albacete Balompié",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga 2",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Cádiz",
+        "away_name": "Albacete Balompié",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798989300,
+        "start_time_local": 1798989300,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1672027956,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "losc-lille-vs-rc-strasbourg-1672027956",
+      "title": "LOSC Lille vs RC Strasbourg",
+      "status": "NS",
+      "league": {
+        "league_name": "Ligue 1",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "LOSC Lille",
+        "away_name": "RC Strasbourg",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798992900,
+        "start_time_local": 1798992900,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1723274046,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "paris-fc-vs-le-havre-1723274046",
+      "title": "Paris FC vs Le Havre",
+      "status": "NS",
+      "league": {
+        "league_name": "Ligue 1",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Paris FC",
+        "away_name": "Le Havre",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798992900,
+        "start_time_local": 1798992900,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1662219083,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "manchester-city-vs-tottenham-hotspur-1662219083",
+      "title": "Manchester City vs Tottenham Hotspur",
+      "status": "NS",
+      "league": {
+        "league_name": "Premier League",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Manchester City",
+        "away_name": "Tottenham Hotspur",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798993800,
+        "start_time_local": 1798993800,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1455413592,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "parma-vs-ssc-napoli-1455413592",
+      "title": "Parma vs SSC Napoli",
+      "status": "NS",
+      "league": {
+        "league_name": "Serie A",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Parma",
+        "away_name": "SSC Napoli",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798995600,
+        "start_time_local": 1798995600,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1531675361,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "real-racing-club-vs-athletic-club-1531675361",
+      "title": "Real Racing Club vs Athletic Club",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Real Racing Club",
+        "away_name": "Athletic Club",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798997400,
+        "start_time_local": 1798997400,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1368345496,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "m-laga-cf-vs-elche-1368345496",
+      "title": "Málaga CF vs Elche",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Málaga CF",
+        "away_name": "Elche",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798997400,
+        "start_time_local": 1798997400,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1373610409,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "ud-las-palmas-vs-cd-tenerife-1373610409",
+      "title": "UD Las Palmas vs CD Tenerife",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga 2",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "UD Las Palmas",
+        "away_name": "CD Tenerife",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798997400,
+        "start_time_local": 1798997400,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1178542187,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "real-oviedo-vs-cd-castell-n-1178542187",
+      "title": "Real Oviedo vs CD Castellón",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga 2",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Real Oviedo",
+        "away_name": "CD Castellón",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798997400,
+        "start_time_local": 1798997400,
         "countdown_seconds": null
       },
       "streams": []
@@ -3780,6 +4234,102 @@
           "required_referer2": null
         }
       ]
+    },
+    {
+      "match_id": 1357692243,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "bologna-vs-juventus-1357692243",
+      "title": "Bologna vs Juventus",
+      "status": "NS",
+      "league": {
+        "league_name": "Serie A",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Bologna",
+        "away_name": "Juventus",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1799005500,
+        "start_time_local": 1799005500,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1284604056,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "rc-lens-vs-paris-saint-germain-1284604056",
+      "title": "RC Lens vs Paris Saint-Germain",
+      "status": "NS",
+      "league": {
+        "league_name": "Ligue 1",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "RC Lens",
+        "away_name": "Paris Saint-Germain",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1799005500,
+        "start_time_local": 1799005500,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1187981889,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "celta-vigo-vs-deportivo-de-a-coru-a-1187981889",
+      "title": "Celta Vigo vs Deportivo de A Coruña",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Celta Vigo",
+        "away_name": "Deportivo de A Coruña",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1799006400,
+        "start_time_local": 1799006400,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
+    {
+      "match_id": 1695885404,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "mallorca-vs-sporting-gij-n-1695885404",
+      "title": "Mallorca vs Sporting Gijón",
+      "status": "NS",
+      "league": {
+        "league_name": "LaLiga 2",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Mallorca",
+        "away_name": "Sporting Gijón",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1799006400,
+        "start_time_local": 1799006400,
+        "countdown_seconds": null
+      },
+      "streams": []
     },
     {
       "match_id": 1124004342,
