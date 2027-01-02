@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-02T12:50:35.239Z"
+    "last_update_time": "2027-01-02T13:00:41.805Z"
   },
   "live_matches": [
     {
@@ -549,123 +549,6 @@
       ]
     },
     {
-      "match_id": 1590866482,
-      "sport_name": "American Football",
-      "sport_id": 10,
-      "slug": "nfl-network-1590866482",
-      "title": "NFL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798894235,
-        "start_time_local": 1798894235,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NFL Network (ESPN)",
-          "play_url": "https://streamer.st/embed/nfl-network",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1617374809,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "nhl-network-1617374809",
-      "title": "NHL Network",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798894235,
-        "start_time_local": 1798894235,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | NHL Network",
-          "play_url": "https://streamer.st/embed/nhl-network-29780",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1854660510,
-      "sport_name": "24/7 Streams",
-      "sport_id": 99,
-      "slug": "24-7-south-park-1854660510",
-      "title": "24/7 South Park",
-      "status": "LIVE",
-      "league": {
-        "league_name": "24/7 channel",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Unknown",
-        "away_name": "Unknown",
-        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798894235,
-        "start_time_local": 1798894235,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | 24/7 channel",
-          "play_url": "https://streamer.st/embed/247-south-park",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
       "match_id": 1647674691,
       "sport_name": "Football",
       "sport_id": 1,
@@ -688,6 +571,13 @@
         "countdown_seconds": null
       },
       "streams": [
+        {
+          "server_name": "DAZN Multi Commentary",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "42abe3670cb60a0360df0701e990ff55",
+          "required_referer2": "3c0c1d28a3e78d1339832a51b03bc3a5"
+        },
         {
           "server_name": "beIN ENGLISH FHD",
           "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
@@ -719,6 +609,13 @@
         {
           "server_name": "LiveXo HD",
           "play_url": "https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897591-0-0-5b6cf793f44204c0a628ad41b664a8cf&token=16b0cb0bcdd6bda8&device=4&platform=rrty",
           "is_new_format": true,
           "required_referer": "no",
           "required_referer2": "no"
@@ -761,6 +658,123 @@
           "is_new_format": true,
           "required_referer": "a88617e904504ee291f49f0e60a51d49",
           "required_referer2": "17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
+    },
+    {
+      "match_id": 1590866482,
+      "sport_name": "American Football",
+      "sport_id": 10,
+      "slug": "nfl-network-1590866482",
+      "title": "NFL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798894841,
+        "start_time_local": 1798894841,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NFL Network (ESPN)",
+          "play_url": "https://streamer.st/embed/nfl-network",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1617374809,
+      "sport_name": "Ice Hockey",
+      "sport_id": 4,
+      "slug": "nhl-network-1617374809",
+      "title": "NHL Network",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798894841,
+        "start_time_local": 1798894841,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | NHL Network",
+          "play_url": "https://streamer.st/embed/nhl-network-29780",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
+      "match_id": 1854660510,
+      "sport_name": "24/7 Streams",
+      "sport_id": 99,
+      "slug": "24-7-south-park-1854660510",
+      "title": "24/7 South Park",
+      "status": "LIVE",
+      "league": {
+        "league_name": "24/7 channel",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Unknown",
+        "away_name": "Unknown",
+        "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798894841,
+        "start_time_local": 1798894841,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | 24/7 channel",
+          "play_url": "https://streamer.st/embed/247-south-park",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
         }
       ]
     }
