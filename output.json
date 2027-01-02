@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-02T11:20:29.865Z"
+    "last_update_time": "2027-01-02T11:30:32.481Z"
   },
   "live_matches": [
     {
@@ -461,41 +461,83 @@
       ]
     },
     {
-      "match_id": 1499047044,
-      "sport_name": "Basketball",
-      "sport_id": 2,
-      "slug": "adelaide-36ers-vs-south-east-melbourne-phoenix-1499047044",
-      "title": "Adelaide 36ers vs. South East Melbourne Phoenix",
+      "match_id": 1809497434,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "cagliari-vs-genoa-1809497434",
+      "title": "Cagliari vs Genoa",
       "status": "LIVE",
       "league": {
-        "league_name": "NBL",
+        "league_name": "Serie A",
         "league_logo": ""
       },
       "venue": "TBA",
       "teams": {
-        "home_name": "Adelaide 36ers",
-        "away_name": "South East Melbourne Phoenix",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg"
+        "home_name": "Cagliari",
+        "away_name": "Genoa",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798878600,
-        "start_time_local": 1798878600,
+        "start_time_timestamp": 1798889400,
+        "start_time_local": 1798889400,
         "countdown_seconds": null
       },
       "streams": [
         {
-          "server_name": "SD | ESPN",
-          "play_url": "https://streamer.st/embed/nbl/2027-01-02/adl-pnx_540p",
+          "server_name": "PARAMOUNT+ FHD",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd",
           "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
+          "required_referer": "39ecca626783815e0d2734a9bed10a91",
+          "required_referer2": "7cd5dd8e3100b325fe2c6e57c3d0c2b1"
         },
         {
-          "server_name": "HD | ESPN",
-          "play_url": "https://streamer.st/embed/nbl/2027-01-02/adl-pnx",
+          "server_name": "FUBO SPORTS FHD",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
           "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
+          "required_referer": "e09a0900100e5ac77d4adb45a602a86b",
+          "required_referer2": "7da511a38053d3e150d38f47ac7d8298"
+        },
+        {
+          "server_name": "DAZN ITALIA FHD",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "0698e130502b18e4622e5fb781756ee8",
+          "required_referer2": "c75066664d70fd50efe7e34379eef6ce"
+        },
+        {
+          "server_name": "beIN ENGLISH FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "7995c724a13748ed970840a8ab5bb9b3",
+          "required_referer2": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "server_name": "SPORT 1 CZ FHD",
+          "play_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "11223344556677889900112233445566",
+          "required_referer2": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "server_name": "CBS SPORTS FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d9623774ac5c8c351aafe97c5fe70267",
+          "required_referer2": "5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.55/hls/J111AA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
         }
       ]
     },
@@ -517,8 +559,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798888829,
-        "start_time_local": 1798888829,
+        "start_time_timestamp": 1798889432,
+        "start_time_local": 1798889432,
         "countdown_seconds": null
       },
       "streams": [
@@ -556,8 +598,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798888829,
-        "start_time_local": 1798888829,
+        "start_time_timestamp": 1798889432,
+        "start_time_local": 1798889432,
         "countdown_seconds": null
       },
       "streams": [
@@ -595,8 +637,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798888829,
-        "start_time_local": 1798888829,
+        "start_time_timestamp": 1798889432,
+        "start_time_local": 1798889432,
         "countdown_seconds": null
       },
       "streams": [
@@ -613,66 +655,6 @@
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1809497434,
-      "sport_name": "Football",
-      "sport_id": 1,
-      "slug": "cagliari-vs-genoa-1809497434",
-      "title": "Cagliari vs Genoa",
-      "status": "LIVE",
-      "league": {
-        "league_name": "Serie A",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Cagliari",
-        "away_name": "Genoa",
-        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798889400,
-        "start_time_local": 1798889400,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "beIN ENGLISH FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "7995c724a13748ed970840a8ab5bb9b3",
-          "required_referer2": "67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "server_name": "SPORT 1 CZ FHD",
-          "play_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "11223344556677889900112233445566",
-          "required_referer2": "4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "server_name": "CBS SPORTS FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "d9623774ac5c8c351aafe97c5fe70267",
-          "required_referer2": "5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "server_name": "LiveXo HD",
-          "play_url": "https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi?",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "LOW QUALITY",
-          "play_url": "http://193.47.62.55/hls/J111AA.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
         }
       ]
     }
