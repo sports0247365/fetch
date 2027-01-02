@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-02T14:40:24.746Z"
+    "last_update_time": "2027-01-02T14:50:28.495Z"
   },
   "live_matches": [
     {
@@ -658,8 +658,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798900824,
-        "start_time_local": 1798900824,
+        "start_time_timestamp": 1798901428,
+        "start_time_local": 1798901428,
         "countdown_seconds": null
       },
       "streams": [
@@ -697,8 +697,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798900824,
-        "start_time_local": 1798900824,
+        "start_time_timestamp": 1798901428,
+        "start_time_local": 1798901428,
         "countdown_seconds": null
       },
       "streams": [
@@ -736,8 +736,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798900824,
-        "start_time_local": 1798900824,
+        "start_time_timestamp": 1798901428,
+        "start_time_local": 1798901428,
         "countdown_seconds": null
       },
       "streams": [
@@ -756,17 +756,14 @@
           "required_referer2": null
         }
       ]
-    }
-  ],
-  "total_upcoming_matches": 111,
-  "upcoming_matches": [
+    },
     {
       "match_id": 1021561365,
       "sport_name": "Football",
       "sport_id": 1,
       "slug": "arsenal-vs-ipswich-town-1021561365",
       "title": "Arsenal vs Ipswich Town",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Premier League",
         "league_logo": ""
@@ -782,7 +779,36 @@
         "start_time_local": 1798902000,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "FUBO SPORTS FHD",
+          "play_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d54be49ae8088afee19683b987733854",
+          "required_referer2": "c36e7d08e1021e89ecd127a6a934842e"
+        },
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63875/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/GFFFA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1783497196,
@@ -790,7 +816,7 @@
       "sport_id": 1,
       "slug": "sunderland-vs-hull-city-1783497196",
       "title": "Sunderland vs Hull City",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Premier League",
         "league_logo": ""
@@ -806,7 +832,29 @@
         "start_time_local": 1798902000,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63872/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/GFFFAAAAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1408614429,
@@ -814,7 +862,7 @@
       "sport_id": 1,
       "slug": "nottingham-forest-vs-fulham-1408614429",
       "title": "Nottingham Forest vs Fulham",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Premier League",
         "league_logo": ""
@@ -830,7 +878,29 @@
         "start_time_local": 1798902000,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63874/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.50/hls/GFFFAAAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1378518147,
@@ -838,7 +908,7 @@
       "sport_id": 1,
       "slug": "brentford-vs-crystal-palace-1378518147",
       "title": "Brentford vs Crystal Palace",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Premier League",
         "league_logo": ""
@@ -854,7 +924,29 @@
         "start_time_local": 1798902000,
         "countdown_seconds": null
       },
-      "streams": []
+      "streams": [
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63876/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.41/hls/GFFFAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
     },
     {
       "match_id": 1020766282,
@@ -862,7 +954,7 @@
       "sport_id": 1,
       "slug": "liverpool-fc-vs-coventry-city-1020766282",
       "title": "Liverpool FC vs Coventry City",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Premier League",
         "league_logo": ""
@@ -878,8 +970,33 @@
         "start_time_local": 1798902000,
         "countdown_seconds": null
       },
-      "streams": []
-    },
+      "streams": [
+        {
+          "server_name": "USA NETWORK HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63873/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "HD QUALITY",
+          "play_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.44/hls/GFFFAAA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 106,
+  "upcoming_matches": [
     {
       "match_id": 1777752991,
       "sport_name": "Football",
