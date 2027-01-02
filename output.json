@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-02T18:10:28.648Z"
+    "last_update_time": "2027-01-02T18:20:27.097Z"
   },
   "live_matches": [
     {
@@ -422,66 +422,6 @@
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1811061551,
-      "sport_name": "Football",
-      "sport_id": 1,
-      "slug": "stade-brestois-vs-olympique-de-marseille-1811061551",
-      "title": "Stade Brestois vs Olympique de Marseille",
-      "status": "LIVE",
-      "league": {
-        "league_name": "Ligue 1",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Stade Brestois",
-        "away_name": "Olympique de Marseille",
-        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798905600,
-        "start_time_local": 1798905600,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "beIN SPORTS FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "is_new_format": true,
-          "required_referer": "27759a440e8ad821b800b3de00cd5851",
-          "required_referer2": "1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "server_name": "beIN Español FHD",
-          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-          "is_new_format": true,
-          "required_referer": "74cbe15488783fab07ff8c702fabafcd",
-          "required_referer2": "bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "server_name": "NOVA SPORTS FHD",
-          "play_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "is_new_format": true,
-          "required_referer": "11223344556677889900112233445566",
-          "required_referer2": "4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "server_name": "HD QUALITY",
-          "play_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550968_gqzm.m3u8?auth_key=1798907975-0-0-503b8dffd54e1d6ff3baf351417dd100&token=bb5420b86d71bbd0&device=4&platform=rrty",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
-        },
-        {
-          "server_name": "LOW QUALITY",
-          "play_url": "http://193.47.62.55/hls/J999AAAQQQ.m3u8",
-          "is_new_format": true,
-          "required_referer": "no",
-          "required_referer2": "no"
         }
       ]
     },
@@ -1090,8 +1030,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798913428,
-        "start_time_local": 1798913428,
+        "start_time_timestamp": 1798914027,
+        "start_time_local": 1798914027,
         "countdown_seconds": null
       },
       "streams": [
@@ -1129,8 +1069,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798913428,
-        "start_time_local": 1798913428,
+        "start_time_timestamp": 1798914027,
+        "start_time_local": 1798914027,
         "countdown_seconds": null
       },
       "streams": [
@@ -1168,8 +1108,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798913428,
-        "start_time_local": 1798913428,
+        "start_time_timestamp": 1798914027,
+        "start_time_local": 1798914027,
         "countdown_seconds": null
       },
       "streams": [
@@ -1190,8 +1130,32 @@
       ]
     }
   ],
-  "total_upcoming_matches": 90,
+  "total_upcoming_matches": 91,
   "upcoming_matches": [
+    {
+      "match_id": 1811061551,
+      "sport_name": "Football",
+      "sport_id": 1,
+      "slug": "stade-brestois-vs-olympique-de-marseille-1811061551",
+      "title": "Stade Brestois vs Olympique de Marseille",
+      "status": "NS",
+      "league": {
+        "league_name": "Ligue 1",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "Stade Brestois",
+        "away_name": "Olympique de Marseille",
+        "combined_logo": "https://i.pinimg.com/564x/19/13/cc/1913ccce9ec75befa579af95663d61ee.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798905600,
+        "start_time_local": 1798905600,
+        "countdown_seconds": null
+      },
+      "streams": []
+    },
     {
       "match_id": 1259416644,
       "sport_name": "Basketball",
