@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-02T11:10:27.562Z"
+    "last_update_time": "2027-01-02T11:20:29.865Z"
   },
   "live_matches": [
     {
@@ -517,8 +517,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798888227,
-        "start_time_local": 1798888227,
+        "start_time_timestamp": 1798888829,
+        "start_time_local": 1798888829,
         "countdown_seconds": null
       },
       "streams": [
@@ -556,8 +556,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798888227,
-        "start_time_local": 1798888227,
+        "start_time_timestamp": 1798888829,
+        "start_time_local": 1798888829,
         "countdown_seconds": null
       },
       "streams": [
@@ -595,8 +595,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798888227,
-        "start_time_local": 1798888227,
+        "start_time_timestamp": 1798888829,
+        "start_time_local": 1798888829,
         "countdown_seconds": null
       },
       "streams": [
@@ -615,17 +615,14 @@
           "required_referer2": null
         }
       ]
-    }
-  ],
-  "total_upcoming_matches": 117,
-  "upcoming_matches": [
+    },
     {
       "match_id": 1809497434,
       "sport_name": "Football",
       "sport_id": 1,
       "slug": "cagliari-vs-genoa-1809497434",
       "title": "Cagliari vs Genoa",
-      "status": "NS",
+      "status": "LIVE",
       "league": {
         "league_name": "Serie A",
         "league_logo": ""
@@ -641,8 +638,47 @@
         "start_time_local": 1798889400,
         "countdown_seconds": null
       },
-      "streams": []
-    },
+      "streams": [
+        {
+          "server_name": "beIN ENGLISH FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "7995c724a13748ed970840a8ab5bb9b3",
+          "required_referer2": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "server_name": "SPORT 1 CZ FHD",
+          "play_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "11223344556677889900112233445566",
+          "required_referer2": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "server_name": "CBS SPORTS FHD",
+          "play_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "is_new_format": true,
+          "required_referer": "d9623774ac5c8c351aafe97c5fe70267",
+          "required_referer2": "5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
+          "server_name": "LiveXo HD",
+          "play_url": "https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi?",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        },
+        {
+          "server_name": "LOW QUALITY",
+          "play_url": "http://193.47.62.55/hls/J111AA.m3u8",
+          "is_new_format": true,
+          "required_referer": "no",
+          "required_referer2": "no"
+        }
+      ]
+    }
+  ],
+  "total_upcoming_matches": 116,
+  "upcoming_matches": [
     {
       "match_id": 1233361937,
       "sport_name": "Football",
