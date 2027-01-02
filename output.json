@@ -1,6 +1,6 @@
 {
   "playlist_info": {
-    "last_update_time": "2027-01-02T18:20:27.097Z"
+    "last_update_time": "2027-01-02T18:30:36.540Z"
   },
   "live_matches": [
     {
@@ -380,45 +380,6 @@
         {
           "server_name": "HD | Fox News",
           "play_url": "https://streamer.st/embed/fox-news-31730",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
-    },
-    {
-      "match_id": 1659981205,
-      "sport_name": "Ice Hockey",
-      "sport_id": 4,
-      "slug": "germany-vs-norway-1659981205",
-      "title": "Germany vs. Norway",
-      "status": "LIVE",
-      "league": {
-        "league_name": "IIHF World Juniors",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "Germany",
-        "away_name": "Norway",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/403aa82cd91a012903a7795cdb964119-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798905600,
-        "start_time_local": 1798905600,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | IIHF World Juniors",
-          "play_url": "https://streamer.st/embed/iihf-world-juniors/2027-01-02/ger-nor_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | IIHF World Juniors",
-          "play_url": "https://streamer.st/embed/iihf-world-juniors/2027-01-02/ger-nor",
           "is_new_format": true,
           "required_referer": "https://streamer.st/",
           "required_referer2": null
@@ -1013,6 +974,45 @@
       ]
     },
     {
+      "match_id": 1259416644,
+      "sport_name": "Basketball",
+      "sport_id": 2,
+      "slug": "west-virginia-mountaineers-at-kansas-jayhawks-1259416644",
+      "title": "West Virginia Mountaineers at Kansas Jayhawks",
+      "status": "LIVE",
+      "league": {
+        "league_name": "College Basketball",
+        "league_logo": ""
+      },
+      "venue": "TBA",
+      "teams": {
+        "home_name": "West Virginia Mountaineers",
+        "away_name": "Kansas Jayhawks",
+        "combined_logo": "https://static.ppvservices.st/assets/thumb/ef6dfcd6b97b0c0ff9fde080005fd566-thumbnail.jpg"
+      },
+      "timing": {
+        "start_time_timestamp": 1798914600,
+        "start_time_local": 1798914600,
+        "countdown_seconds": null
+      },
+      "streams": [
+        {
+          "server_name": "SD | CBS",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/wvu-ku_540p",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        },
+        {
+          "server_name": "HD | CBS",
+          "play_url": "https://streamer.st/embed/cbb/2027-01-02/wvu-ku",
+          "is_new_format": true,
+          "required_referer": "https://streamer.st/",
+          "required_referer2": null
+        }
+      ]
+    },
+    {
       "match_id": 1590866482,
       "sport_name": "American Football",
       "sport_id": 10,
@@ -1030,8 +1030,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798914027,
-        "start_time_local": 1798914027,
+        "start_time_timestamp": 1798914636,
+        "start_time_local": 1798914636,
         "countdown_seconds": null
       },
       "streams": [
@@ -1069,8 +1069,8 @@
         "combined_logo": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798914027,
-        "start_time_local": 1798914027,
+        "start_time_timestamp": 1798914636,
+        "start_time_local": 1798914636,
         "countdown_seconds": null
       },
       "streams": [
@@ -1108,8 +1108,8 @@
         "combined_logo": "https://thumbs.poocloud.in/southpark/preview.jpg"
       },
       "timing": {
-        "start_time_timestamp": 1798914027,
-        "start_time_local": 1798914027,
+        "start_time_timestamp": 1798914636,
+        "start_time_local": 1798914636,
         "countdown_seconds": null
       },
       "streams": [
@@ -1130,7 +1130,7 @@
       ]
     }
   ],
-  "total_upcoming_matches": 91,
+  "total_upcoming_matches": 90,
   "upcoming_matches": [
     {
       "match_id": 1811061551,
@@ -1155,45 +1155,6 @@
         "countdown_seconds": null
       },
       "streams": []
-    },
-    {
-      "match_id": 1259416644,
-      "sport_name": "Basketball",
-      "sport_id": 2,
-      "slug": "west-virginia-mountaineers-at-kansas-jayhawks-1259416644",
-      "title": "West Virginia Mountaineers at Kansas Jayhawks",
-      "status": "NS",
-      "league": {
-        "league_name": "College Basketball",
-        "league_logo": ""
-      },
-      "venue": "TBA",
-      "teams": {
-        "home_name": "West Virginia Mountaineers",
-        "away_name": "Kansas Jayhawks",
-        "combined_logo": "https://static.ppvservices.st/assets/thumb/ef6dfcd6b97b0c0ff9fde080005fd566-thumbnail.jpg"
-      },
-      "timing": {
-        "start_time_timestamp": 1798914600,
-        "start_time_local": 1798914600,
-        "countdown_seconds": null
-      },
-      "streams": [
-        {
-          "server_name": "SD | CBS",
-          "play_url": "https://streamer.st/embed/cbb/2027-01-02/wvu-ku_540p",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        },
-        {
-          "server_name": "HD | CBS",
-          "play_url": "https://streamer.st/embed/cbb/2027-01-02/wvu-ku",
-          "is_new_format": true,
-          "required_referer": "https://streamer.st/",
-          "required_referer2": null
-        }
-      ]
     },
     {
       "match_id": 1242067748,
